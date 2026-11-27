@@ -86,7 +86,7 @@ function menu(view, vocab) {
     </div>
     <a class="card" href="#/vocab/learn"><h3>1. Học từ mới <span class="badge">${fresh ? fresh + ' từ' : 'Xong ✓'}</span></h3>
       <div class="meta">Xem từ kèm nghĩa và cách nhớ, rồi luyện chọn nghĩa và viết lại từ.</div></a>
-    <a class="card" href="#/vocab/review"><h3>2. Ôn thẻ đến hạn <span class="badge">${due} thẻ</span></h3>
+    <a class="card" href="${CONFIG.aio ? '#/flash' : '#/vocab/review'}"><h3>2. Ôn thẻ đến hạn <span class="badge">${due} thẻ</span></h3>
       <div class="meta">Lật thẻ nhớ lại nghĩa, tự chấm Quên, Khó hoặc Nhớ.</div></a>
     <a class="card" href="#/vocab/dictation"><h3>3. Nghe và gõ chính tả</h3>
       <div class="meta">Nghe 10 từ em đã ôn ít nhất hai lần rồi gõ lại. ${CONFIG.ielts ? 'Dùng để sửa lỗi chính tả và thiếu "s" khi làm Listening.' : 'Luyện tai nhận ra từ đã học khi nghe.'}</div></a>

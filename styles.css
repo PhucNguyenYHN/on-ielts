@@ -543,3 +543,71 @@ a.card:hover { transform: none; box-shadow: var(--shadow-lg); border-color: colo
 .weekplan span b { display: block; font-size: .78rem; color: var(--ink, inherit); }
 .weekplan span.on { background: var(--accent); color: var(--accent-ink); }
 .weekplan span.on b { color: #fff; }
+
+/* ---- Lộ trình kiểu AIO (hồ sơ Phúc 2): lộ trình, gõ câu, nạp sâu, flashcard 4 mức ---- */
+.aio-big { font-size: 2.4rem; font-weight: 800; line-height: 1; letter-spacing: -0.03em; }
+.aio-head h1 { font-size: 1.5rem; }
+.aio-levels { display: flex; gap: 6px; flex-wrap: wrap; }
+.aio-levels span { padding: 4px 12px; border-radius: 999px; font-weight: 700; font-size: 0.85rem; border: 1px solid var(--line); }
+.aio-levels .on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.aio-levels .off { color: var(--muted); }
+.aio-levels small { font-weight: 500; font-size: 0.7rem; }
+.aio-ch summary { cursor: pointer; list-style: none; display: grid; gap: 2px; }
+.aio-ch summary::-webkit-details-marker { display: none; }
+.aio-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px; margin-top: 12px; }
+.aio-lesson { display: grid; gap: 2px; padding: 10px 12px 10px 14px; border: 1px solid var(--line); border-radius: 14px; color: var(--ink); text-decoration: none; position: relative; background: var(--card); }
+.aio-lesson::before { content: ""; position: absolute; inset: 8px auto 8px 0; width: 4px; border-radius: 4px; background: var(--c, var(--accent)); }
+.aio-lesson.next { border-color: var(--c, var(--accent)); box-shadow: 0 0 0 2px color-mix(in srgb, var(--c, var(--accent)) 25%, transparent); }
+.aio-lesson.done { opacity: 0.72; }
+.aio-tag { font-size: 0.72rem; font-weight: 700; color: var(--c, var(--accent)); }
+.aio-lesson.done .aio-tag { color: var(--good); }
+
+.aio-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+.aio-top .btn { margin: 0; }
+.aio-title { flex: 1; min-width: 150px; display: grid; line-height: 1.2; }
+.aio-stats { display: flex; justify-content: flex-end; gap: 8px; margin: -4px 0 8px; }
+.aio-ball { width: 62px; height: 62px; border-radius: 50%; display: grid; place-content: center; text-align: center; font-size: 0.55rem; font-weight: 800; letter-spacing: 0.05em; background: var(--bad-soft); color: var(--bad); }
+.aio-ball b { font-size: 1.05rem; letter-spacing: 0; }
+.aio-ball.hot { background: var(--bad); color: #fff; }
+.aio-stage { text-align: center; padding: 26px 16px 18px; min-height: 230px; display: grid; gap: 14px; align-content: center; justify-items: center; }
+.aio-vi { font-size: 1.35rem; color: var(--muted); }
+.aio-slots { font-size: 1.6rem; line-height: 2.2; max-width: 100%; }
+.aio-slot { font: inherit; font-size: 1.5rem; text-align: center; border: 0; border-bottom: 2px solid var(--line); background: transparent; color: var(--accent); padding: 0 2px; outline: none; border-radius: 0; }
+.aio-slot:focus { border-bottom-color: var(--accent); }
+.aio-slot.ok { color: var(--good); border-bottom-color: var(--good); }
+.aio-slot.bad { color: var(--bad); border-bottom-color: var(--bad); text-decoration: underline wavy var(--bad); }
+.aio-mask { display: inline-block; border-bottom: 2px solid var(--line); min-height: 1.3em; vertical-align: bottom; color: var(--good); }
+.aio-mask.bad { border-bottom-color: var(--bad); background: var(--bad-soft); }
+.aio-word { display: inline-grid; justify-items: center; background: var(--ink); color: var(--card); padding: 6px 16px; border-radius: 12px; line-height: 1.3; }
+.aio-word small { font-size: 0.8rem; opacity: 0.8; font-weight: 500; }
+.aio-done { font-size: 1.5rem; }
+.aio-msg { font-size: 0.9rem; color: var(--muted); }
+.aio-keys { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; margin: 10px 0; }
+.aio-keys button, .aio-3btn button, .aio-opts button, .aio-grades button { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 12px; padding: 8px 12px; font: inherit; font-weight: 600; cursor: pointer; box-shadow: var(--shadow); }
+.aio-keys button.main, .aio-3btn button.main { border-color: var(--accent); }
+kbd { display: inline-block; font: 600 0.68rem/1 inherit; padding: 3px 5px; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; color: var(--muted); background: var(--bg); margin-right: 3px; }
+.aio-opt { display: grid; text-align: left; width: 100%; gap: 2px; margin: 0 0 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--ink); font: inherit; cursor: pointer; }
+.aio-opt span { font-size: 0.8rem; color: var(--muted); }
+.aio-opt.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.aio-opt.on span { color: #fff; opacity: 0.85; }
+.aio-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 560px) { .aio-2col { grid-template-columns: 1fr; } }
+.aio-sw { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 0.9rem; cursor: pointer; }
+.aio-card { text-align: left; }
+.aio-card .word, .aio-card .vn { text-align: center; }
+.aio-card .pos { text-align: center; }
+.aio-ex { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin-top: 10px; }
+.aio-3btn { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.aio-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.aio-opts button { text-align: left; }
+.aio-opts button.ok { background: var(--good-soft); border-color: var(--good); }
+.aio-opts button.bad { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); }
+.aio-in { font-size: 1.3rem; text-align: center; }
+.aio-cloze { font-size: 1.2rem; font-weight: 600; text-align: center; }
+.aio-blank { color: var(--accent); letter-spacing: 0.1em; }
+.aio-list { display: grid; gap: 6px; text-align: left; margin: 10px 0; }
+.aio-grades { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.aio-grades button { display: grid; justify-items: center; gap: 2px; padding: 10px 6px; }
+.aio-grades small { color: var(--muted); font-size: 0.72rem; }
+.aio-grades .g0 { border-color: var(--bad); } .aio-grades .g1 { border-color: var(--warn); } .aio-grades .g2 { border-color: var(--good); } .aio-grades .g3 { border-color: var(--accent); }
+@media (max-width: 480px) { .aio-grades, .aio-opts { grid-template-columns: 1fr 1fr; } .aio-slots, .aio-slot { font-size: 1.2rem; } }

@@ -22,6 +22,14 @@ export function review(card, grade, now = Date.now()) {
   return c;
 }
 
+// "Biết rồi" / "Quá dễ": đưa thẳng vào lịch ôn với khoảng cách dài (ít nhất 4 ngày)
+export function known(card, now = Date.now()) {
+  const c = review(card, 2, now);
+  c.ivl = Math.max(c.ivl, 4);
+  c.due = startOfDay(now) + c.ivl * DAY;
+  return c;
+}
+
 export function dueIds(srs, now = Date.now()) {
   return Object.keys(srs).filter(k => srs[k].due <= now).sort((a, b) => srs[a].due - srs[b].due);
 }

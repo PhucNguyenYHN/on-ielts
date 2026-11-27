@@ -11,6 +11,11 @@ import writing from './screens/writing.js';
 import listen from './screens/listen.js';
 import exam from './screens/exam.js';
 import book from './screens/book.js';
+import home2 from './screens/home2.js';
+import path from './screens/path.js';
+import type from './screens/type.js';
+import deep from './screens/deep.js';
+import flash from './screens/flash.js';
 
 import { icon } from './icons.js';
 import { CONFIG } from './config.js';
@@ -21,13 +26,14 @@ import { unlock } from './lock.js';
 import('./audio.js').then(m => m.mountAudio(document.querySelector('header.top')));
 document.querySelector('.brand').insertAdjacentHTML('beforeend', ` <span class="badge">${CONFIG.learner}</span>`);
 
-const routes = { home, vocab, grammar, placement, mic, settings, speak, writing, listen, exam, book };
+// Hồ sơ học theo lộ trình kiểu AIO (Phúc 2) có màn Hôm nay riêng
+const routes = { home: CONFIG.aio ? home2 : home, path, type, deep, flash, vocab, grammar, placement, mic, settings, speak, writing, listen, exam, book };
 
 // Thanh tab dưới: biểu tượng + nhãn
-const TAB = { home: ['#/', 'home', 'Hôm nay'], vocab: ['#/vocab', 'cards', 'Từ vựng'], grammar: ['#/grammar', 'grammar', 'Ngữ pháp'], listen: ['#/listen', 'headphones', 'Nghe'], speak: ['#/speak', 'mic', 'Luyện nói'], settings: ['#/settings', 'gear', 'Cài đặt'] };
+const TAB = { home: ['#/', 'home', 'Hôm nay'], vocab: ['#/vocab', 'cards', 'Từ vựng'], grammar: ['#/grammar', 'grammar', 'Ngữ pháp'], listen: ['#/listen', 'headphones', 'Nghe'], speak: ['#/speak', 'mic', 'Luyện nói'], path: ['#/path', 'target', 'Lộ trình'], settings: ['#/settings', 'gear', 'Cài đặt'] };
 const TABS = CONFIG.tabs.map(r => [r, ...TAB[r]]);
 document.getElementById('tabs').innerHTML = TABS.map(([r, href, ic, label]) => `<a href="${href}" data-r="${r}">${icon(ic)}<span>${label}</span></a>`).join('');
-const LEARNING = new Set(['vocab', 'grammar', 'placement', 'mic', 'speak', 'listen', 'exam', 'book']);
+const LEARNING = new Set(['path', 'type', 'deep', 'flash', 'vocab', 'grammar', 'placement', 'mic', 'speak', 'listen', 'exam', 'book']);
 const root = document.getElementById('app');
 let cleanup = null, current = 'home', token = 0;
 
@@ -37,7 +43,7 @@ async function render() {
   if (cleanup) { try { cleanup(); } catch { /* bỏ qua */ } cleanup = null; }
   stopTTS();
   const my = ++token;
-  const tabOf = { placement: 'home', mic: 'settings', writing: 'home', exam: 'home', book: CONFIG.tabs.includes('speak') ? 'speak' : 'home', grammar: CONFIG.tabs.includes('grammar') ? 'grammar' : 'home' };
+  const tabOf = { type: 'path', deep: 'path', flash: 'path', placement: 'home', mic: 'settings', writing: 'home', exam: 'home', book: CONFIG.tabs.includes('speak') ? 'speak' : 'home', grammar: CONFIG.tabs.includes('grammar') ? 'grammar' : 'home' };
   document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('on', a.dataset.r === (tabOf[current] || current)));
   // Mỗi màn dựng vào một khung riêng, xong mới gắn vào trang, để màn cũ tải chậm không đè màn mới
   const view = document.createElement('div');
