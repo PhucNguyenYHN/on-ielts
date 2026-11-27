@@ -8,6 +8,12 @@ export const USERS = {
     tabs: ['home', 'vocab', 'listen', 'speak', 'settings'],
     focusTopics: ['Hội thảo y khoa', 'Sức khỏe', 'Khoa học và Dược'],
     laterTopics: ['Xu hướng (Task 1)', 'Từ dùng cho Writing', 'Từ học thuật'] },
+  // Phúc 2: hồ sơ riêng cho bản học dự phòng theo kiểu AIO English, tách dữ liệu khỏi hồ sơ Phúc.
+  // like: dùng chung nội dung soạn riêng cho Phúc (câu hỏi nói part1_phuc)
+  phuc2: { learner: 'Phúc 2', xung: 'anh', examDate: '', target: '', ielts: false, goal: 'B1 giao tiếp', pin: true, like: 'phuc',
+    tabs: ['home', 'vocab', 'listen', 'speak', 'settings'],
+    focusTopics: ['Hội thảo y khoa', 'Sức khỏe', 'Khoa học và Dược'],
+    laterTopics: ['Xu hướng (Task 1)', 'Từ dùng cho Writing', 'Từ học thuật'] },
 };
 
 // Chọn người học: link có ?u=phuc thì nhớ luôn trên máy này; không có thì dùng lần chọn trước, mặc định Thảo

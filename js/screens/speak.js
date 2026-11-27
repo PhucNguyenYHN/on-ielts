@@ -4,7 +4,7 @@ import { CONFIG } from '../config.js';
 import { esc, bi, shuffle, wordCount, loadContent, xung } from '../util.js';
 
 // Bộ câu hỏi nói theo người học (Phúc: giao tiếp công việc bác sĩ, hội thảo)
-const qset = data => data['part1_' + CONFIG.user] || data.part1;
+const qset = data => data['part1_' + (CONFIG.like || CONFIG.user)] || data.part1;
 import { say, stop as stopTTS } from '../tts.js';
 import { sttSupport, sttError, listen, compare, tokens } from '../speech.js';
 import { recorderWidget, blobToBase64 } from '../recorder.js';
