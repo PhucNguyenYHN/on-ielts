@@ -1,10 +1,9 @@
 // Màn Lộ trình (hồ sơ CONFIG.aio): cấp → chương → bài, có "Tiếp theo", % chặng và dự báo số tuần.
 import * as store from '../store.js';
 import { esc } from '../util.js';
-import { loadPath, lessonMins, isDone, nextLessons, summary, DAILY_MINUTES } from '../path.js';
+import { loadPath, lessonMins, isDone, nextLessons, summary, DAILY_MINUTES, KINDS as KIND, lessonHref } from '../path.js';
 
-export const lessonHref = l => l.type === 'words' ? `#/path/w/${l.id}` : `#/type/${l.id}`;
-const KIND = { words: ['Từ vựng', 'vocab'], type: ['Gõ câu', 'listen'] };
+export { lessonHref };
 
 export default async function pathScreen(view, [sub, id]) {
   const P = await loadPath();

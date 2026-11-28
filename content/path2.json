@@ -1,0 +1,162 @@
+{
+  "_note": "Bài Ngữ pháp và Đọc & dịch của lộ trình (nội dung tự soạn). loadPath() chèn bài ngữ pháp sau bài từ vựng của chương, bài dịch ở cuối chương.",
+  "c1": {
+    "grammar": {
+      "id": "c1-g", "type": "grammar", "title": "Hiện tại đơn: to be và động từ thường", "en": "Present simple",
+      "def": "Thì hiện tại đơn dùng để nói về sự thật, thói quen và việc lặp lại hằng ngày: anh là ai, làm ở đâu, thường làm gì.",
+      "rules": [
+        { "t": "To be: am / is / are", "f": "I am · he/she/it is · you/we/they are",
+          "ex": [["I am a cardiologist.", "Tôi là bác sĩ tim mạch."], ["She is a nurse on my ward.", "Cô ấy là điều dưỡng ở khoa tôi."]] },
+        { "t": "Động từ thường: ngôi thứ ba số ít thêm -s/-es", "f": "I/you/we/they work · he/she/it works",
+          "ex": [["I work in the cardiology department.", "Tôi làm ở khoa tim mạch."], ["He works night shifts.", "Anh ấy làm ca đêm."]] },
+        { "t": "Phủ định: do not / does not + động từ nguyên mẫu", "f": "I don't work · she doesn't work",
+          "ex": [["I don't work on Sundays.", "Tôi không làm vào Chủ nhật."], ["She doesn't like night shifts.", "Cô ấy không thích ca đêm."]] },
+        { "t": "Trạng từ tần suất: trước động từ thường, sau to be", "f": "I usually start… · The ward is always…",
+          "ex": [["I usually start work at seven.", "Tôi thường bắt đầu làm lúc bảy giờ."], ["The ward is always busy.", "Khoa lúc nào cũng bận."]] }
+      ],
+      "model": { "task": "Viết câu: \"Bác sĩ Lan khám khoảng hai mươi bệnh nhân mỗi buổi sáng.\"",
+        "steps": ["Chủ ngữ \"Dr Lan\" là ngôi thứ ba số ít.", "Việc lặp lại mỗi sáng nên dùng hiện tại đơn.", "Động từ \"see\" thêm -s thành \"sees\".", "Cụm thời gian \"every morning\" để cuối câu."],
+        "answer": "Dr Lan sees about twenty patients every morning.", "hl": ["sees", "every morning"] },
+      "mistakes": [
+        { "bad": "He work in the ICU.", "good": "He works in the ICU.", "why": "Chủ ngữ ngôi thứ ba số ít thì động từ thêm -s." },
+        { "bad": "She don't work today.", "good": "She doesn't work today.", "why": "Ngôi thứ ba số ít dùng does not, không dùng do not." },
+        { "bad": "I am work in a hospital.", "good": "I work in a hospital.", "why": "Không dùng to be cùng động từ thường ở hiện tại đơn." },
+        { "bad": "He doesn't works here.", "good": "He doesn't work here.", "why": "Sau does/doesn't, động từ về nguyên mẫu, bỏ -s." }
+      ],
+      "practice": [
+        { "q": "My colleague ___ in the emergency department.", "o": ["work", "works", "is work"], "a": 1, "hint": "Chủ ngữ \"my colleague\" là mấy người?", "why": "Một người → ngôi thứ ba số ít → works." },
+        { "q": "We ___ nurses on this ward.", "o": ["is", "am", "are"], "a": 2, "hint": "\"We\" đi với dạng nào của to be?", "why": "We/you/they đi với are." },
+        { "q": "She ___ work on Sundays.", "o": ["don't", "doesn't", "isn't"], "a": 1, "hint": "Phủ định của động từ thường, chủ ngữ ngôi thứ ba số ít.", "why": "She → doesn't + động từ nguyên mẫu." },
+        { "q": "I ___ start work at seven.", "o": ["usually", "am usually", "usual"], "a": 0, "hint": "Trạng từ tần suất đứng ở đâu so với động từ thường?", "why": "Trạng từ tần suất đứng trước động từ thường: I usually start." },
+        { "q": "Viết đúng dạng động từ: He (finish) ___ his shift at six.", "a": ["finishes"], "hint": "Động từ tận cùng -sh thêm gì?", "why": "Động từ tận cùng -sh, -ch, -s, -x, -o thêm -es: finishes." },
+        { "q": "Viết câu phủ định: \"I work at night.\" → I ___ at night.", "a": ["don't work", "do not work"], "hint": "Dùng do not + động từ nguyên mẫu.", "why": "I don't work at night." }
+      ],
+      "check": [
+        { "q": "The ward ___ very busy in winter.", "o": ["are", "is", "be"], "a": 1, "why": "The ward là số ít → is." },
+        { "q": "Dr Minh ___ about thirty patients a day.", "o": ["see", "sees", "seeing"], "a": 1, "why": "Ngôi thứ ba số ít → sees." },
+        { "q": "My colleagues ___ like long shifts.", "o": ["doesn't", "don't", "aren't"], "a": 1, "why": "Colleagues số nhiều → don't." },
+        { "q": "Viết đúng dạng động từ: She (go) ___ to the ward after lunch.", "a": ["goes"], "why": "go → goes." },
+        { "q": "Sửa lỗi: \"He are a cardiologist.\" → He ___ a cardiologist.", "a": ["is"], "why": "He đi với is." },
+        { "q": "Chọn câu đúng.", "o": ["I always am tired after a night shift.", "I am always tired after a night shift.", "I am tired always after a night shift."], "a": 1, "why": "Trạng từ tần suất đứng sau to be." }
+      ]
+    },
+    "read": {
+      "id": "c1-r", "type": "read", "title": "Dịch: Tôi và công việc của tôi",
+      "text": "Một bác sĩ tự giới thiệu với đồng nghiệp nước ngoài tại hội thảo.",
+      "items": [
+        { "vi": "Tôi là bác sĩ tim mạch.", "en": ["I am a cardiologist.", "I'm a cardiologist."], "keys": [["cardiologist", "bác sĩ tim mạch"]], "frame": "I am a …" },
+        { "vi": "Tôi làm việc ở một bệnh viện lớn ở Hà Nội.", "en": ["I work in a big hospital in Hanoi.", "I work at a big hospital in Hanoi.", "I work in a large hospital in Hanoi.", "I work at a large hospital in Hanoi."], "keys": [["work", "làm việc"], ["big / large", "lớn"]], "frame": "I work in a … hospital in …" },
+        { "vi": "Khoa của tôi có ba mươi giường.", "en": ["My department has thirty beds.", "My ward has thirty beds.", "There are thirty beds in my department.", "There are thirty beds in my ward.", "My department has 30 beds.", "My ward has 30 beds."], "keys": [["department / ward", "khoa"], ["bed", "giường"]], "frame": "My … has … beds." },
+        { "vi": "Tôi thường bắt đầu làm việc lúc bảy giờ sáng.", "en": ["I usually start work at seven in the morning.", "I usually start work at 7 a.m.", "I usually start work at 7am.", "I usually start working at seven in the morning.", "I usually begin work at seven in the morning."], "keys": [["usually", "thường"], ["start work", "bắt đầu làm việc"]], "frame": "I usually … at … in the morning." },
+        { "vi": "Đồng nghiệp của tôi làm ca đêm.", "en": ["My colleague works night shifts.", "My colleague works the night shift.", "My colleague works on the night shift.", "My colleagues work night shifts."], "keys": [["colleague", "đồng nghiệp"], ["night shift", "ca đêm"]], "frame": "My colleague works …" },
+        { "vi": "Tôi không làm việc vào Chủ nhật.", "en": ["I don't work on Sundays.", "I do not work on Sundays.", "I don't work on Sunday."], "keys": [["Sunday", "Chủ nhật"]], "frame": "I don't … on …" }
+      ]
+    }
+  },
+  "c2": {
+    "grammar": {
+      "id": "c2-g", "type": "grammar", "title": "Câu hỏi: Do/Does và từ để hỏi", "en": "Questions in the present simple",
+      "def": "Muốn hỏi ở hiện tại đơn, đưa trợ động từ do/does lên trước chủ ngữ; muốn hỏi thông tin thì đặt từ để hỏi (what, where, when, how…) lên đầu câu.",
+      "rules": [
+        { "t": "Câu hỏi Có/Không: Do/Does + chủ ngữ + động từ nguyên mẫu?", "f": "Do you smoke? · Does it hurt?",
+          "ex": [["Do you have a fever?", "Anh có bị sốt không?"], ["Does it hurt when you breathe?", "Thở có đau không?"]] },
+        { "t": "Câu có to be: đảo am/is/are lên trước chủ ngữ", "f": "Are you dizzy? · Is the pain bad?",
+          "ex": [["Are you allergic to anything?", "Anh có dị ứng gì không?"], ["Is the pain worse at night?", "Ban đêm có đau hơn không?"]] },
+        { "t": "Câu hỏi thông tin: Từ để hỏi + do/does + chủ ngữ + động từ?", "f": "Where does it hurt? · What do you take?",
+          "ex": [["Where does it hurt?", "Đau ở đâu?"], ["How often do you get headaches?", "Anh có hay bị đau đầu không?"]] },
+        { "t": "Lời dặn lịch sự: động từ nguyên mẫu, thêm please", "f": "Please lie down. · Breathe in, please.",
+          "ex": [["Please sit down here.", "Mời anh ngồi xuống đây."], ["Take a deep breath, please.", "Anh hít sâu vào."]] }
+      ],
+      "model": { "task": "Hỏi bệnh nhân: \"Cơn đau lan đi đâu?\"",
+        "steps": ["Hỏi về vị trí nên mở đầu bằng \"Where\".", "Chủ ngữ \"the pain\" là ngôi thứ ba số ít nên dùng \"does\".", "Động từ \"go\" giữ nguyên mẫu sau does."],
+        "answer": "Where does the pain go?", "hl": ["Where", "does", "go"] },
+      "mistakes": [
+        { "bad": "Where it hurts?", "good": "Where does it hurt?", "why": "Câu hỏi cần trợ động từ does đứng trước chủ ngữ." },
+        { "bad": "Does it hurts?", "good": "Does it hurt?", "why": "Sau does, động từ về nguyên mẫu." },
+        { "bad": "Do you are dizzy?", "good": "Are you dizzy?", "why": "Câu có to be thì đảo to be, không thêm do." },
+        { "bad": "What medicine you take?", "good": "What medicine do you take?", "why": "Thiếu trợ động từ do." }
+      ],
+      "practice": [
+        { "q": "___ you have a cough?", "o": ["Are", "Do", "Does"], "a": 1, "hint": "Câu có động từ thường \"have\", chủ ngữ \"you\".", "why": "You + động từ thường → Do." },
+        { "q": "___ the pain worse at night?", "o": ["Does", "Is", "Do"], "a": 1, "hint": "\"worse\" là tính từ, câu cần động từ nào?", "why": "Tính từ đi với to be → Is the pain worse…?" },
+        { "q": "Where ___ it hurt?", "o": ["do", "is", "does"], "a": 2, "hint": "Chủ ngữ \"it\" là ngôi thứ mấy?", "why": "It → does." },
+        { "q": "How long ___ the headache last?", "o": ["does", "do", "is"], "a": 0, "hint": "Chủ ngữ là \"the headache\", động từ \"last\" là động từ thường.", "why": "Ngôi thứ ba số ít + động từ thường → does." },
+        { "q": "Viết câu hỏi: (you / smoke) → ___", "a": ["Do you smoke?"], "hint": "Do + chủ ngữ + động từ nguyên mẫu.", "why": "Do you smoke?" },
+        { "q": "Viết câu hỏi: (it / hurt / when you cough) → ___", "a": ["Does it hurt when you cough?"], "hint": "Chủ ngữ \"it\" đi với trợ động từ nào?", "why": "Does it hurt when you cough?" }
+      ],
+      "check": [
+        { "q": "___ you allergic to penicillin?", "o": ["Do", "Are", "Does"], "a": 1, "why": "Allergic là tính từ → Are you…?" },
+        { "q": "What ___ you take for the pain?", "o": ["do", "does", "are"], "a": 0, "why": "You + động từ thường → do." },
+        { "q": "Chọn câu đúng.", "o": ["Does she has a fever?", "Does she have a fever?", "Do she have a fever?"], "a": 1, "why": "She → Does + have (nguyên mẫu)." },
+        { "q": "Sửa lỗi: \"Where it hurts?\" → ___", "a": ["Where does it hurt?"], "why": "Thêm does, động từ về nguyên mẫu." },
+        { "q": "Viết lời dặn: (lie down / here) → Please ___", "a": ["lie down here"], "why": "Lời dặn dùng động từ nguyên mẫu." },
+        { "q": "How often ___ he get headaches?", "o": ["do", "does", "is"], "a": 1, "why": "He → does." }
+      ]
+    },
+    "read": {
+      "id": "c2-r", "type": "read", "title": "Dịch: Hỏi bệnh ở phòng khám",
+      "text": "Bác sĩ hỏi một bệnh nhân bị đau đầu và chóng mặt.",
+      "items": [
+        { "vi": "Hôm nay anh thấy thế nào?", "en": ["How do you feel today?", "How are you feeling today?", "How are you today?"], "keys": [["feel", "cảm thấy"]], "frame": "How … today?" },
+        { "vi": "Tôi bị đau đầu ba ngày nay rồi.", "en": ["I have had a headache for three days.", "I've had a headache for three days.", "I have had headaches for three days.", "I've had a headache for 3 days."], "keys": [["headache", "đau đầu"], ["for three days", "ba ngày nay"]], "frame": "I've had a … for …" },
+        { "vi": "Anh có bị sốt không?", "en": ["Do you have a fever?", "Have you got a fever?", "Do you have a temperature?"], "keys": [["fever", "sốt"]], "frame": "Do you have …?" },
+        { "vi": "Đau ở đâu?", "en": ["Where does it hurt?", "Where is the pain?"], "keys": [["hurt", "đau"]], "frame": "Where does …?" },
+        { "vi": "Anh có thấy chóng mặt khi đứng dậy không?", "en": ["Do you feel dizzy when you stand up?", "Do you get dizzy when you stand up?", "Are you dizzy when you stand up?"], "keys": [["dizzy", "chóng mặt"], ["stand up", "đứng dậy"]], "frame": "Do you feel … when you …?" },
+        { "vi": "Mời anh nằm xuống đây.", "en": ["Please lie down here.", "Lie down here, please.", "Can you lie down here, please?", "Could you lie down here, please?"], "keys": [["lie down", "nằm xuống"]], "frame": "Please … here." }
+      ]
+    }
+  },
+  "c3": {
+    "grammar": {
+      "id": "c3-g", "type": "grammar", "title": "Quá khứ đơn: kể lại một ca bệnh", "en": "Past simple",
+      "def": "Thì quá khứ đơn dùng để kể việc đã xảy ra và đã kết thúc: bệnh nhân vào viện lúc nào, đã làm xét nghiệm gì, kết quả ra sao.",
+      "rules": [
+        { "t": "To be: was / were", "f": "I/he/she/it was · you/we/they were",
+          "ex": [["He was sixty years old.", "Ông ấy sáu mươi tuổi."], ["His tests were normal.", "Các xét nghiệm của ông ấy bình thường."]] },
+        { "t": "Động từ có quy tắc: thêm -ed", "f": "admit → admitted · stay → stayed · arrive → arrived",
+          "ex": [["We admitted him to the ward.", "Chúng tôi cho ông ấy nhập khoa."], ["He stayed for five days.", "Ông ấy nằm viện năm ngày."]] },
+        { "t": "Động từ bất quy tắc: học thuộc dạng quá khứ", "f": "come → came · do → did · send → sent · feel → felt",
+          "ex": [["A man came to the hospital.", "Một người đàn ông đến bệnh viện."], ["We did an ECG.", "Chúng tôi làm điện tâm đồ."]] },
+        { "t": "Phủ định và câu hỏi: did + động từ nguyên mẫu", "f": "He didn't smoke · Did he have chest pain?",
+          "ex": [["He didn't have a fever.", "Ông ấy không sốt."], ["When did the pain start?", "Cơn đau bắt đầu khi nào?"]] }
+      ],
+      "model": { "task": "Viết câu: \"Hôm qua chúng tôi chụp CT cho bệnh nhân.\"",
+        "steps": ["Việc đã xong vào \"hôm qua\" nên dùng quá khứ đơn.", "\"Chụp CT\" là \"do a CT scan\"; \"do\" là động từ bất quy tắc, quá khứ là \"did\".", "Cụm \"yesterday\" để cuối câu."],
+        "answer": "We did a CT scan on the patient yesterday.", "hl": ["did", "yesterday"] },
+      "mistakes": [
+        { "bad": "He come to the hospital yesterday.", "good": "He came to the hospital yesterday.", "why": "Việc đã xảy ra → quá khứ; come là động từ bất quy tắc: came." },
+        { "bad": "He didn't had a fever.", "good": "He didn't have a fever.", "why": "Sau didn't, động từ về nguyên mẫu." },
+        { "bad": "When the pain started?", "good": "When did the pain start?", "why": "Câu hỏi quá khứ cần did, động từ về nguyên mẫu." },
+        { "bad": "They was very worried.", "good": "They were very worried.", "why": "They đi với were." }
+      ],
+      "practice": [
+        { "q": "The patient ___ very tired when he arrived.", "o": ["is", "was", "were"], "a": 1, "hint": "Chủ ngữ số ít, chuyện đã qua.", "why": "Số ít + quá khứ → was." },
+        { "q": "We ___ him to the cath lab.", "o": ["send", "sended", "sent"], "a": 2, "hint": "\"send\" là động từ bất quy tắc.", "why": "send → sent." },
+        { "q": "___ he have any chest pain?", "o": ["Does", "Did", "Was"], "a": 1, "hint": "Hỏi về chuyện đã xảy ra, động từ thường.", "why": "Quá khứ → Did + động từ nguyên mẫu." },
+        { "q": "He ___ smoke.", "o": ["didn't", "wasn't", "doesn't"], "a": 0, "hint": "Phủ định quá khứ của động từ thường.", "why": "didn't + smoke." },
+        { "q": "Viết dạng quá khứ: The scan (show) ___ a small bleed.", "a": ["showed"], "hint": "Động từ có quy tắc.", "why": "show → showed." },
+        { "q": "Viết dạng quá khứ: He (feel) ___ much better after two days.", "a": ["felt"], "hint": "Động từ bất quy tắc.", "why": "feel → felt." }
+      ],
+      "check": [
+        { "q": "His blood tests ___ normal.", "o": ["was", "were", "are"], "a": 1, "why": "Tests số nhiều + quá khứ → were." },
+        { "q": "We ___ him on Friday.", "o": ["discharge", "discharged", "did discharge"], "a": 1, "why": "Động từ có quy tắc → discharged." },
+        { "q": "Chọn câu đúng.", "o": ["When did the pain started?", "When did the pain start?", "When the pain started?"], "a": 1, "why": "Did + động từ nguyên mẫu." },
+        { "q": "Viết dạng quá khứ: An ambulance (bring) ___ him to the hospital.", "a": ["brought"], "why": "bring → brought." },
+        { "q": "Sửa lỗi: \"He didn't had a fever.\" → He didn't ___ a fever.", "a": ["have"], "why": "Sau didn't dùng nguyên mẫu." },
+        { "q": "He ___ in hospital for five days.", "o": ["stays", "stayed", "staied"], "a": 1, "why": "stay → stayed." }
+      ]
+    },
+    "read": {
+      "id": "c3-r", "type": "read", "title": "Dịch: Kể lại một ca nhồi máu cơ tim",
+      "text": "Bác sĩ kể lại ca cấp cứu tuần trước trong buổi giao ban.",
+      "items": [
+        { "vi": "Một người đàn ông đến khoa cấp cứu tuần trước.", "en": ["A man came to the emergency department last week.", "A man came to the ED last week.", "A man came to A&E last week.", "A man arrived at the emergency department last week.", "A man came to the emergency room last week."], "keys": [["emergency department", "khoa cấp cứu"], ["last week", "tuần trước"]], "frame": "A man came to … last week." },
+        { "vi": "Ông ấy bị đau ngực dữ dội.", "en": ["He had severe chest pain.", "He had bad chest pain.", "He had a severe chest pain."], "keys": [["severe", "dữ dội"], ["chest pain", "đau ngực"]], "frame": "He had … chest pain." },
+        { "vi": "Chúng tôi làm điện tâm đồ ngay lập tức.", "en": ["We did an ECG immediately.", "We did an ECG straight away.", "We did an ECG right away.", "We performed an ECG immediately."], "keys": [["ECG", "điện tâm đồ"], ["immediately / straight away", "ngay lập tức"]], "frame": "We did … straight away." },
+        { "vi": "Điện tâm đồ cho thấy một cơn nhồi máu cơ tim.", "en": ["The ECG showed a heart attack.", "The ECG showed a myocardial infarction.", "It showed a heart attack."], "keys": [["show", "cho thấy"], ["heart attack", "nhồi máu cơ tim"]], "frame": "The ECG showed …" },
+        { "vi": "Ông ấy nằm viện năm ngày.", "en": ["He stayed in hospital for five days.", "He stayed in the hospital for five days.", "He was in hospital for five days.", "He stayed in hospital for 5 days."], "keys": [["stay in hospital", "nằm viện"]], "frame": "He stayed in … for …" },
+        { "vi": "Chúng tôi cho ông ấy ra viện vào thứ Sáu.", "en": ["We discharged him on Friday.", "He was discharged on Friday.", "We sent him home on Friday."], "keys": [["discharge", "cho ra viện"]], "frame": "We … him on Friday." }
+      ]
+    }
+  }
+}

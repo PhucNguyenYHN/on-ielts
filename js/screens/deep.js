@@ -7,6 +7,7 @@ import { say, stop } from '../tts.js';
 import { review, known } from '../srs.js';
 import { sttSupport, sttError, listen, compare } from '../speech.js';
 import { confetti } from '../fx.js';
+import { addXP } from '../xp.js';
 import { loadPath, saveLesson, nextLessons } from '../path.js';
 import { lessonHref } from './path.js';
 
@@ -178,6 +179,7 @@ export default async function deep(view, [id]) {
     // Điểm nhớ: không sai lần nào = Nhớ, sai 1 lần = Khó, sai từ 2 lần = Quên (gặp lại sớm)
     store.update(s => { list.forEach(w => { s.srs[w] = review(s.srs[w], err[w] === 0 ? 2 : err[w] === 1 ? 1 : 0); }); });
     list.forEach(w => store.logAttempt({ item: w, skill: 'V', type: 'V-deep', correct: err[w] === 0 }));
+    addXP(store, 3 * list.length);
     const s = store.get();
     const left = lesson.words.filter(w => W(w) && !s.srs[w]);
     if (!left.length) saveLesson(store, lesson.id, list.length ? Math.round(list.filter(w => err[w] === 0).length / list.length * 100) : 100);

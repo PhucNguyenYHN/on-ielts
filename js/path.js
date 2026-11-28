@@ -4,8 +4,24 @@ import { loadContent } from './util.js';
 
 export const DAILY_MINUTES = 30;
 
+// Dạng bài: tên hiển thị, màu (data-skill), đường dẫn
+export const KINDS = {
+  words: ['Từ vựng', 'vocab', l => `#/path/w/${l.id}`],
+  type: ['Gõ câu', 'listen', l => `#/type/${l.id}`],
+  grammar: ['Ngữ pháp', 'grammar', l => `#/gram/${l.id}`],
+  read: ['Đọc & dịch', 'read', l => `#/trans/${l.id}`],
+};
+export const lessonHref = l => KINDS[l.type][2](l);
+
 export async function loadPath() {
-  const [path, vocab] = await Promise.all([loadContent('path'), loadContent('vocab')]);
+  const [path0, vocab, extra] = await Promise.all([loadContent('path'), loadContent('vocab'), loadContent('path2').catch(() => ({}))]);
+  // Thêm bài ngữ pháp (sau bài từ vựng) và bài đọc & dịch (cuối chương) từ path2.json
+  const path = { ...path0, chapters: path0.chapters.map(c => {
+    const x = extra[c.id] || {}, ls = [...c.lessons];
+    if (x.grammar) ls.splice(1, 0, x.grammar);
+    if (x.read) ls.push(x.read);
+    return { ...c, lessons: ls };
+  }) };
   // Kho từ chung: từ của lộ trình bổ sung phiên âm, nghĩa, ví dụ cho từ trùng trong vocab.json
   const byW = Object.fromEntries(vocab.map(v => [v.w, v]));
   for (const [w, v] of Object.entries(path.words || {})) byW[w] = { ...(byW[w] || {}), ...v, t: byW[w]?.t || 'Lộ trình' };
@@ -14,7 +30,8 @@ export async function loadPath() {
 }
 
 // Phút ước tính cho một bài
-export const lessonMins = l => l.type === 'words' ? Math.max(5, Math.round(l.words.length * 1.4)) : Math.max(5, Math.round(l.items.length * 0.6));
+export const lessonMins = l => l.type === 'words' ? Math.max(5, Math.round(l.words.length * 1.4))
+  : l.type === 'grammar' ? 12 : l.type === 'read' ? Math.max(5, l.items.length * 2) : Math.max(5, Math.round(l.items.length * 0.6));
 
 export const isDone = (s, l) => !!s.path?.[l.id]?.done;
 

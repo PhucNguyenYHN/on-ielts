@@ -16,6 +16,11 @@ import path from './screens/path.js';
 import type from './screens/type.js';
 import deep from './screens/deep.js';
 import flash from './screens/flash.js';
+import gram from './screens/gram.js';
+import xp from './screens/xp.js';
+import hub from './screens/hub.js';
+import trans from './screens/trans.js';
+import video from './screens/video.js';
 
 import { icon } from './icons.js';
 import { CONFIG } from './config.js';
@@ -27,13 +32,37 @@ import('./audio.js').then(m => m.mountAudio(document.querySelector('header.top')
 document.querySelector('.brand').insertAdjacentHTML('beforeend', ` <span class="badge">${CONFIG.learner}</span>`);
 
 // Hồ sơ học theo lộ trình kiểu AIO (Phúc 2) có màn Hôm nay riêng
-const routes = { home: CONFIG.aio ? home2 : home, path, type, deep, flash, vocab, grammar, placement, mic, settings, speak, writing, listen, exam, book };
+const routes = { home: CONFIG.aio ? home2 : home, path, type, deep, flash, gram, xp, hub, trans, video, vocab, grammar, placement, mic, settings, speak, writing, listen, exam, book };
 
 // Thanh tab dưới: biểu tượng + nhãn
-const TAB = { home: ['#/', 'home', 'Hôm nay'], vocab: ['#/vocab', 'cards', 'Từ vựng'], grammar: ['#/grammar', 'grammar', 'Ngữ pháp'], listen: ['#/listen', 'headphones', 'Nghe'], speak: ['#/speak', 'mic', 'Luyện nói'], path: ['#/path', 'target', 'Lộ trình'], settings: ['#/settings', 'gear', 'Cài đặt'] };
+const TAB = { home: ['#/', 'home', 'Hôm nay'], vocab: ['#/vocab', 'cards', 'Từ vựng'], grammar: ['#/grammar', 'grammar', 'Ngữ pháp'], listen: ['#/listen', 'headphones', 'Nghe'], speak: ['#/speak', 'mic', 'Luyện nói'], path: ['#/path', 'target', 'Lộ trình'], video: ['#/video', 'video', 'Video'], settings: ['#/settings', 'gear', 'Cài đặt'] };
 const TABS = CONFIG.tabs.map(r => [r, ...TAB[r]]);
 document.getElementById('tabs').innerHTML = TABS.map(([r, href, ic, label]) => `<a href="${href}" data-r="${r}">${icon(ic)}<span>${label}</span></a>`).join('');
-const LEARNING = new Set(['path', 'type', 'deep', 'flash', 'vocab', 'grammar', 'placement', 'mic', 'speak', 'listen', 'exam', 'book']);
+// Hồ sơ kiểu AIO: nạp giao diện riêng và menu trái (máy tính)
+const SEC_OF = { type: 'type', deep: 'vocab', flash: 'vocab', vocab: 'vocab', gram: 'grammar', trans: 'read', video: 'video', speak: 'speak', xp: 'test' };
+const NAV = [['home', '#/', 'home', 'Trang chủ', 'path'], ['type', '#/hub/type', 'keyboard', 'Học qua gõ câu', 'listen'], ['vocab', '#/hub/words', 'cards', 'Từ vựng', 'vocab'],
+  ['grammar', '#/hub/grammar', 'grammar', 'Ngữ pháp', 'grammar'], ['read', '#/hub/read', 'translate', 'Đọc & dịch', 'read'], ['video', '#/video', 'video', 'Video luyện tập', 'video'],
+  ['speak', '#/speak', 'mic', 'Luyện nói', 'speak'], null, ['xp', '#/xp', 'trophy', 'Tiến độ & XP', 'test'], ['path', '#/path', 'route', 'Lộ trình học tập', 'path'], ['settings', '#/settings', 'gear', 'Cài đặt', 'path']];
+if (CONFIG.aio) {
+  document.body.classList.add('aio');
+  document.head.insertAdjacentHTML('beforeend', '<link rel="stylesheet" href="aio.css?v=20261128a">');
+  document.body.insertAdjacentHTML('afterbegin', `<aside class="aio-nav"><a class="brand2" href="#/"><img src="icons/icon-180.png?v=1" alt="">Hi-English</a>
+    ${NAV.map(n => n ? `<a class="it" data-n="${n[0]}" data-skill="${n[4]}" href="${n[1]}"><span class="ico">${icon(n[2], 16)}</span>${n[3]}</a>` : '<hr>').join('')}
+    <div class="me" data-me></div></aside>`);
+}
+const navOf = (name, args) => name === 'hub' ? ({ type: 'type', words: 'vocab', grammar: 'grammar', read: 'read' })[args[0]]
+  : ({ type: 'type', deep: 'vocab', flash: 'vocab', vocab: 'vocab', gram: 'grammar', trans: 'read', video: 'video', speak: 'speak', book: 'speak', xp: 'xp', path: 'path', settings: 'settings', mic: 'settings' })[name] || 'home';
+function aioChrome(name, args) {
+  const n = navOf(name, args);
+  document.body.dataset.sec = name === 'hub' ? SEC_OF[{ words: 'vocab', read: 'trans', grammar: 'gram' }[args[0]] || args[0]] || 'path' : SEC_OF[name] || 'path';
+  document.querySelectorAll('.aio-nav a.it').forEach(a => a.classList.toggle('on', a.dataset.n === n));
+  const me = document.querySelector('[data-me]');
+  if (me) import('./xp.js').then(({ levelOf, xpMonth }) => import('./util.js').then(({ streak }) => {
+    const s = store.get(), lv = levelOf(s.xp?.total || 0);
+    me.innerHTML = `<b>${CONFIG.learner}</b> · Cấp ${lv.level}<div class="row"><span>🔥 <b>${streak(s.days)}</b> ngày liền</span><span><b>${xpMonth(s)}</b> XP tháng</span></div>`;
+  }));
+}
+const LEARNING = new Set(['path', 'trans', 'video', 'hub', 'type', 'deep', 'flash', 'gram', 'vocab', 'grammar', 'placement', 'mic', 'speak', 'listen', 'exam', 'book']);
 const root = document.getElementById('app');
 let cleanup = null, current = 'home', token = 0;
 
@@ -43,8 +72,9 @@ async function render() {
   if (cleanup) { try { cleanup(); } catch { /* bỏ qua */ } cleanup = null; }
   stopTTS();
   const my = ++token;
-  const tabOf = { type: 'path', deep: 'path', flash: 'path', placement: 'home', mic: 'settings', writing: 'home', exam: 'home', book: CONFIG.tabs.includes('speak') ? 'speak' : 'home', grammar: CONFIG.tabs.includes('grammar') ? 'grammar' : 'home' };
+  const tabOf = { type: 'path', deep: 'path', flash: 'path', gram: 'path', trans: 'path', hub: 'path', video: 'home', xp: 'home', placement: 'home', mic: 'settings', writing: 'home', exam: 'home', book: CONFIG.tabs.includes('speak') ? 'speak' : 'home', grammar: CONFIG.tabs.includes('grammar') ? 'grammar' : 'home' };
   document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('on', a.dataset.r === (tabOf[current] || current)));
+  if (CONFIG.aio) aioChrome(current, args);
   // Mỗi màn dựng vào một khung riêng, xong mới gắn vào trang, để màn cũ tải chậm không đè màn mới
   const view = document.createElement('div');
   try {

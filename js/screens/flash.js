@@ -6,6 +6,7 @@ import { esc, shuffle, mmss } from '../util.js';
 import { say, stop } from '../tts.js';
 import { review, known, dueIds } from '../srs.js';
 import { confetti } from '../fx.js';
+import { addXP } from '../xp.js';
 import { loadPath, saveLesson } from '../path.js';
 
 const GRADES = [['Quên rồi', '1 phút', 60e3], ['Mơ hồ', '5 phút', 300e3], ['Đã nhớ', '10 phút', 600e3], ['Quá dễ', 'Đã biết', 0]];
@@ -102,6 +103,7 @@ export default async function flash(view, [id]) {
       s.srs[c.w] = c.worst === 3 ? known(card) : c.worst === 0 ? review(review(card, 0), 1) : review(card, c.worst === 1 ? 1 : 2);
     });
     store.logAttempt({ item: c.w, skill: 'V', type: 'V-flash', correct: c.worst >= 2 });
+    addXP(store, 1);
   }
 
   function waiting() {

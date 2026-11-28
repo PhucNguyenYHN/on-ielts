@@ -611,3 +611,39 @@ kbd { display: inline-block; font: 600 0.68rem/1 inherit; padding: 3px 5px; bord
 .aio-grades small { color: var(--muted); font-size: 0.72rem; }
 .aio-grades .g0 { border-color: var(--bad); } .aio-grades .g1 { border-color: var(--warn); } .aio-grades .g2 { border-color: var(--good); } .aio-grades .g3 { border-color: var(--accent); }
 @media (max-width: 480px) { .aio-grades, .aio-opts { grid-template-columns: 1fr 1fr; } .aio-slots, .aio-slot { font-size: 1.2rem; } }
+
+/* Đợt 2: XP, ngữ pháp theo bước */
+.xp-toast { position: fixed; left: 50%; bottom: 90px; transform: translate(-50%, 20px); opacity: 0; transition: .25s; background: var(--c-test, #2563eb); color: #fff; padding: 6px 14px; border-radius: 99px; font-weight: 700; z-index: 99; pointer-events: none; }
+.xp-toast.on { opacity: 1; transform: translate(-50%, 0); }
+.aio-xp { display: flex; gap: 12px; align-items: center; }
+.aio-xp .body { flex: 1; }
+.aio-lv { display: grid; place-items: center; min-width: 64px; padding: 8px; border-radius: 12px; background: #fef3c7; font-size: .8rem; }
+.aio-lv b { font-size: 1.4rem; }
+.aio-bars { display: flex; gap: 4px; align-items: flex-end; height: 110px; }
+.aio-bars div { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; text-align: center; font-size: .7rem; }
+.aio-bars i { display: block; background: #93c5fd; border-radius: 4px 4px 0 0; min-height: 2px; }
+.aio-bars .now i { background: #2563eb; }
+.aio-table { width: 100%; border-collapse: collapse; }
+.aio-table td { padding: 5px 0; border-bottom: 1px solid #eee; }
+.aio-table td:last-child { text-align: right; }
+.aio-steps { display: flex; gap: 6px; overflow-x: auto; margin: 8px 0; }
+.aio-steps button { flex: 1; min-width: 92px; border: 1px solid #ddd; background: #fff; border-radius: 10px; padding: 6px; font-size: .8rem; }
+.aio-steps button b { display: block; }
+.aio-steps .on { border-color: var(--c-grammar, #ea580c); background: #fff7ed; }
+.aio-steps .past { color: #16a34a; }
+.aio-rule { margin-bottom: 14px; }
+.aio-rule code { display: block; margin: 4px 0; padding: 4px 8px; background: #fff7ed; border-radius: 6px; }
+.aio-answer { font-size: 1.15rem; font-weight: 600; }
+.aio-answer mark { background: #fed7aa; border-radius: 4px; padding: 0 2px; }
+.aio-mis { padding: 8px 0; border-bottom: 1px solid #eee; }
+.aio-mis .bad { color: #dc2626; text-decoration: line-through; }
+.aio-mis .good { color: #16a34a; font-weight: 600; }
+.aio-q { font-size: 1.15rem; font-weight: 600; }
+.aio-hint { background: #fefce8; border-radius: 8px; padding: 8px 10px; }
+.aio-in { flex: 1; font-size: 1rem; padding: 8px; }
+.aio-opts button.ok { border-color: #16a34a; background: #dcfce7; }
+.aio-opts button.bad { border-color: #dc2626; background: #fee2e2; }
+.bad-t { color: #dc2626; }
+.aio-levels { display: flex; gap: 6px; justify-content: center; margin-top: 8px; }
+.aio-levels span { padding: 4px 10px; border-radius: 99px; background: #eee; font-size: .8rem; }
+.aio-levels span.on { background: #16a34a; color: #fff; }

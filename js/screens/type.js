@@ -6,6 +6,7 @@ import { esc, mmss } from '../util.js';
 import { say, stop, audioPrefs, setAudioPrefs } from '../tts.js';
 import { sttSupport, sttError, listen, compare } from '../speech.js';
 import { confetti } from '../fx.js';
+import { addXP } from '../xp.js';
 import { loadPath, saveLesson, nextLessons } from '../path.js';
 import { lessonHref } from './path.js';
 
@@ -158,6 +159,7 @@ export default async function typeScreen(view, [id]) {
       const first = !wrongOnce && !revealed;
       if (first) { firstOK++; combo++; best = Math.max(best, combo); } else combo = 0;
       store.logAttempt({ item: `${lesson.id}#${lesson.items.indexOf(it)}`, skill: speakMode ? 'S' : 'V', type: `T-${it.k}`, correct: first });
+      addXP(store, first ? 2 : revealed ? 0 : 1);
       const showIpa = o.ipa && it.k === 'w';
       view.querySelector('.aio-slots').innerHTML = showIpa
         ? `<span class="aio-word">${it.i ? `<small>/${esc(it.i)}/</small>` : ''}<b>${esc(it.en)}</b>${it.p ? `<small>${esc(it.p)}</small>` : ''}</span>`
@@ -230,6 +232,7 @@ export default async function typeScreen(view, [id]) {
       clearInterval(clock);
       const a = acc() ?? 0, secs = (Date.now() - t0) / 1000;
       saveLesson(store, lesson.id, a);
+      addXP(store, 10);
       const [nx] = nextLessons(store.get(), P.lessons);
       view.innerHTML = `<div class="card result-big"><h2>Xong bài 🎉</h2><p class="meta">${esc(lesson.title)}</p>
         <div class="kpis"><div class="kpi"><b>${a}%</b><span>Đúng lần đầu</span></div><div class="kpi"><b>${best}</b><span>Combo dài nhất</span></div><div class="kpi"><b>${mmss(secs)}</b><span>Thời gian</span></div></div>

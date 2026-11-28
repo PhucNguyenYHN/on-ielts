@@ -11,7 +11,7 @@ export const USERS = {
   // Phúc 2: hồ sơ riêng cho bản học dự phòng theo kiểu AIO English, tách dữ liệu khỏi hồ sơ Phúc.
   // like: dùng chung nội dung soạn riêng cho Phúc (câu hỏi nói part1_phuc)
   phuc2: { learner: 'Phúc 2', xung: 'anh', examDate: '', target: '', ielts: false, goal: 'B1 giao tiếp', pin: true, like: 'phuc', aio: true,
-    tabs: ['home', 'path', 'vocab', 'speak', 'settings'],
+    tabs: ['home', 'path', 'vocab', 'video', 'settings'],
     focusTopics: ['Hội thảo y khoa', 'Sức khỏe', 'Khoa học và Dược'],
     laterTopics: ['Xu hướng (Task 1)', 'Từ dùng cho Writing', 'Từ học thuật'] },
 };
