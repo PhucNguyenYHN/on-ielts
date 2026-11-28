@@ -1,201 +1,3162 @@
 {
-  "level": "A2",
-  "levels": ["A1", "A2", "B1", "B2"],
-  "goal": "Hoàn thành A2: giới thiệu bản thân, hỏi bệnh, kể lại một ca bệnh",
-  "chapters": [
+ "level": "A2",
+ "levels": [
+  "A1",
+  "A2",
+  "B1",
+  "B2"
+ ],
+ "goal": "Hoàn thành A2: giới thiệu bản thân, hỏi bệnh, khám, dặn thuốc, giải thích kết quả và kế hoạch điều trị",
+ "chapters": [
+  {
+   "id": "c1",
+   "title": "Giới thiệu bản thân và công việc",
+   "note": "to be, hiện tại đơn",
+   "lessons": [
     {
-      "id": "c1", "title": "Giới thiệu bản thân và công việc", "note": "to be, hiện tại đơn",
-      "lessons": [
-        { "id": "c1-w", "type": "words", "title": "Từ: khoa phòng và đồng nghiệp",
-          "words": ["department", "cardiologist", "colleague", "shift", "ward", "patient"] },
-        { "id": "c1-t1", "type": "type", "title": "To be: tên, quê, nghề", "items": [
-          { "k": "w", "en": "doctor", "vi": "bác sĩ", "i": "ˈdɒktə(r)", "p": "danh từ" },
-          { "k": "p", "en": "a doctor", "vi": "một bác sĩ" },
-          { "k": "s", "en": "I am a doctor.", "vi": "Tôi là bác sĩ." },
-          { "k": "w", "en": "name", "vi": "tên", "i": "neɪm", "p": "danh từ" },
-          { "k": "p", "en": "my name", "vi": "tên tôi" },
-          { "k": "s", "en": "My name is Phuc.", "vi": "Tên tôi là Phúc." },
-          { "k": "w", "en": "from", "vi": "từ (nơi nào đến)", "i": "frɒm", "p": "giới từ" },
-          { "k": "p", "en": "from Vietnam", "vi": "từ Việt Nam" },
-          { "k": "s", "en": "I am from Vietnam.", "vi": "Tôi đến từ Việt Nam." },
-          { "k": "w", "en": "work", "vi": "làm việc", "i": "wɜːk", "p": "động từ" },
-          { "k": "p", "en": "work at a hospital", "vi": "làm việc ở một bệnh viện" },
-          { "k": "s", "en": "I work at a hospital in Hanoi.", "vi": "Tôi làm việc ở một bệnh viện tại Hà Nội." },
-          { "k": "w", "en": "cardiologist", "vi": "bác sĩ tim mạch", "i": "ˌkɑːdiˈɒlədʒɪst", "p": "danh từ" },
-          { "k": "p", "en": "a cardiologist", "vi": "một bác sĩ tim mạch" },
-          { "k": "s", "en": "I am a cardiologist.", "vi": "Tôi là bác sĩ tim mạch." }
-        ] },
-        { "id": "c1-t2", "type": "type", "title": "Hiện tại đơn: một ngày làm việc", "items": [
-          { "k": "w", "en": "usually", "vi": "thường thường", "i": "ˈjuːʒuəli", "p": "trạng từ" },
-          { "k": "p", "en": "usually start", "vi": "thường bắt đầu" },
-          { "k": "s", "en": "I usually start work at seven.", "vi": "Tôi thường bắt đầu làm việc lúc bảy giờ." },
-          { "k": "w", "en": "see", "vi": "khám, gặp", "i": "siː", "p": "động từ" },
-          { "k": "p", "en": "see patients", "vi": "khám bệnh nhân" },
-          { "k": "s", "en": "I see about thirty patients a day.", "vi": "Mỗi ngày tôi khám khoảng ba mươi bệnh nhân." },
-          { "k": "w", "en": "ward", "vi": "khu điều trị nội trú", "i": "wɔːd", "p": "danh từ" },
-          { "k": "p", "en": "on the ward", "vi": "ở khu điều trị" },
-          { "k": "s", "en": "In the afternoon, I work on the ward.", "vi": "Buổi chiều tôi làm ở khu điều trị." },
-          { "k": "w", "en": "shift", "vi": "ca trực", "i": "ʃɪft", "p": "danh từ" },
-          { "k": "p", "en": "a night shift", "vi": "một ca đêm" },
-          { "k": "s", "en": "I have a night shift every week.", "vi": "Mỗi tuần tôi có một ca trực đêm." },
-          { "k": "w", "en": "finish", "vi": "kết thúc, xong", "i": "ˈfɪnɪʃ", "p": "động từ" },
-          { "k": "p", "en": "finish work", "vi": "tan làm" },
-          { "k": "s", "en": "I finish work at five.", "vi": "Tôi tan làm lúc năm giờ." }
-        ] },
-        { "id": "c1-t3", "type": "type", "title": "Hỏi và trả lời về công việc", "items": [
-          { "k": "w", "en": "what", "vi": "gì, cái gì", "i": "wɒt", "p": "đại từ" },
-          { "k": "p", "en": "what do you do", "vi": "anh làm nghề gì" },
-          { "k": "s", "en": "What do you do?", "vi": "Anh làm nghề gì?" },
-          { "k": "w", "en": "where", "vi": "ở đâu", "i": "weə(r)", "p": "trạng từ" },
-          { "k": "p", "en": "where do you work", "vi": "anh làm việc ở đâu" },
-          { "k": "s", "en": "Where do you work?", "vi": "Anh làm việc ở đâu?" },
-          { "k": "w", "en": "department", "vi": "khoa (trong bệnh viện)", "i": "dɪˈpɑːtmənt", "p": "danh từ" },
-          { "k": "p", "en": "which department", "vi": "khoa nào" },
-          { "k": "s", "en": "Which department are you in?", "vi": "Anh ở khoa nào?" },
-          { "k": "w", "en": "like", "vi": "thích", "i": "laɪk", "p": "động từ" },
-          { "k": "p", "en": "like your job", "vi": "thích công việc của mình" },
-          { "k": "s", "en": "Do you like your job?", "vi": "Anh có thích công việc của mình không?" },
-          { "k": "w", "en": "busy", "vi": "bận", "i": "ˈbɪzi", "p": "tính từ" },
-          { "k": "p", "en": "very busy", "vi": "rất bận" },
-          { "k": "s", "en": "Yes, but it is very busy.", "vi": "Có, nhưng rất bận." }
-        ] }
-      ]
+     "id": "c1-w",
+     "type": "words",
+     "title": "Từ: khoa phòng và đồng nghiệp",
+     "words": [
+      "department",
+      "cardiologist",
+      "colleague",
+      "shift",
+      "ward",
+      "patient"
+     ]
     },
     {
-      "id": "c2", "title": "Ở phòng khám: hỏi bệnh", "note": "câu hỏi Wh, have, câu mệnh lệnh",
-      "lessons": [
-        { "id": "c2-w", "type": "words", "title": "Từ: triệu chứng thường gặp",
-          "words": ["symptom", "headache", "fever", "cough", "dizzy", "chest pain"] },
-        { "id": "c2-t1", "type": "type", "title": "Hỏi lý do đến khám", "items": [
-          { "k": "w", "en": "problem", "vi": "vấn đề", "i": "ˈprɒbləm", "p": "danh từ" },
-          { "k": "p", "en": "the problem", "vi": "vấn đề" },
-          { "k": "s", "en": "What's the problem today?", "vi": "Hôm nay anh chị bị sao?" },
-          { "k": "w", "en": "feel", "vi": "cảm thấy", "i": "fiːl", "p": "động từ" },
-          { "k": "p", "en": "how do you feel", "vi": "anh chị thấy thế nào" },
-          { "k": "s", "en": "How do you feel now?", "vi": "Bây giờ anh chị thấy thế nào?" },
-          { "k": "w", "en": "headache", "vi": "đau đầu", "i": "ˈhedeɪk", "p": "danh từ" },
-          { "k": "p", "en": "a bad headache", "vi": "đau đầu nhiều" },
-          { "k": "s", "en": "I have a bad headache.", "vi": "Tôi bị đau đầu nhiều." },
-          { "k": "w", "en": "fever", "vi": "sốt", "i": "ˈfiːvə(r)", "p": "danh từ" },
-          { "k": "p", "en": "a high fever", "vi": "sốt cao" },
-          { "k": "s", "en": "She has a high fever.", "vi": "Cô ấy bị sốt cao." },
-          { "k": "w", "en": "cough", "vi": "ho", "i": "kɒf", "p": "danh từ" },
-          { "k": "p", "en": "a dry cough", "vi": "ho khan" },
-          { "k": "s", "en": "He has a dry cough at night.", "vi": "Anh ấy ho khan về đêm." }
-        ] },
-        { "id": "c2-t2", "type": "type", "title": "Hỏi thời gian và vị trí đau", "items": [
-          { "k": "w", "en": "start", "vi": "bắt đầu", "i": "stɑːt", "p": "động từ" },
-          { "k": "p", "en": "when did it start", "vi": "nó bắt đầu khi nào" },
-          { "k": "s", "en": "When did the pain start?", "vi": "Cơn đau bắt đầu khi nào?" },
-          { "k": "w", "en": "ago", "vi": "cách đây, trước", "i": "əˈɡəʊ", "p": "trạng từ" },
-          { "k": "p", "en": "three days ago", "vi": "ba ngày trước" },
-          { "k": "s", "en": "It started three days ago.", "vi": "Nó bắt đầu từ ba ngày trước." },
-          { "k": "w", "en": "hurt", "vi": "đau", "i": "hɜːt", "p": "động từ" },
-          { "k": "p", "en": "where does it hurt", "vi": "đau ở đâu" },
-          { "k": "s", "en": "Where does it hurt?", "vi": "Anh chị đau ở đâu?" },
-          { "k": "w", "en": "chest", "vi": "ngực", "i": "tʃest", "p": "danh từ" },
-          { "k": "p", "en": "chest pain", "vi": "đau ngực" },
-          { "k": "s", "en": "I have chest pain when I walk.", "vi": "Tôi bị đau ngực khi đi bộ." },
-          { "k": "w", "en": "scale", "vi": "thang điểm", "i": "skeɪl", "p": "danh từ" },
-          { "k": "p", "en": "on a scale of one to ten", "vi": "theo thang từ một đến mười" },
-          { "k": "s", "en": "On a scale of one to ten, how bad is it?", "vi": "Theo thang từ một đến mười, nó đau mức nào?" }
-        ] },
-        { "id": "c2-t3", "type": "type", "title": "Khám và dặn dò", "items": [
-          { "k": "w", "en": "breathe", "vi": "thở", "i": "briːð", "p": "động từ" },
-          { "k": "p", "en": "breathe in", "vi": "hít vào" },
-          { "k": "s", "en": "Please breathe in deeply.", "vi": "Anh chị hít vào thật sâu nhé." },
-          { "k": "w", "en": "lie", "vi": "nằm", "i": "laɪ", "p": "động từ" },
-          { "k": "p", "en": "lie down", "vi": "nằm xuống" },
-          { "k": "s", "en": "Can you lie down here, please?", "vi": "Anh chị nằm xuống đây được không?" },
-          { "k": "w", "en": "blood pressure", "vi": "huyết áp", "i": "ˈblʌd preʃə(r)", "p": "danh từ" },
-          { "k": "p", "en": "check your blood pressure", "vi": "đo huyết áp cho anh chị" },
-          { "k": "s", "en": "I need to check your blood pressure.", "vi": "Tôi cần đo huyết áp cho anh chị." },
-          { "k": "w", "en": "tablet", "vi": "viên thuốc", "i": "ˈtæblət", "p": "danh từ" },
-          { "k": "p", "en": "one tablet twice a day", "vi": "một viên, ngày hai lần" },
-          { "k": "s", "en": "Take one tablet twice a day.", "vi": "Uống một viên, ngày hai lần." },
-          { "k": "w", "en": "come back", "vi": "quay lại", "i": "kʌm ˈbæk", "p": "cụm động từ" },
-          { "k": "p", "en": "come back next week", "vi": "tuần sau quay lại" },
-          { "k": "s", "en": "Please come back next week.", "vi": "Tuần sau anh chị quay lại khám nhé." }
-        ] }
-      ]
+     "id": "c1-t1",
+     "type": "type",
+     "title": "To be: tên, quê, nghề",
+     "items": [
+      {
+       "k": "w",
+       "en": "doctor",
+       "vi": "bác sĩ",
+       "i": "ˈdɒktə(r)",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a doctor",
+       "vi": "một bác sĩ"
+      },
+      {
+       "k": "s",
+       "en": "I am a doctor.",
+       "vi": "Tôi là bác sĩ."
+      },
+      {
+       "k": "w",
+       "en": "name",
+       "vi": "tên",
+       "i": "neɪm",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "my name",
+       "vi": "tên tôi"
+      },
+      {
+       "k": "s",
+       "en": "My name is Phuc.",
+       "vi": "Tên tôi là Phúc."
+      },
+      {
+       "k": "w",
+       "en": "from",
+       "vi": "từ (nơi nào đến)",
+       "i": "frɒm",
+       "p": "giới từ"
+      },
+      {
+       "k": "p",
+       "en": "from Vietnam",
+       "vi": "từ Việt Nam"
+      },
+      {
+       "k": "s",
+       "en": "I am from Vietnam.",
+       "vi": "Tôi đến từ Việt Nam."
+      },
+      {
+       "k": "w",
+       "en": "work",
+       "vi": "làm việc",
+       "i": "wɜːk",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "work at a hospital",
+       "vi": "làm việc ở một bệnh viện"
+      },
+      {
+       "k": "s",
+       "en": "I work at a hospital in Hanoi.",
+       "vi": "Tôi làm việc ở một bệnh viện tại Hà Nội."
+      },
+      {
+       "k": "w",
+       "en": "cardiologist",
+       "vi": "bác sĩ tim mạch",
+       "i": "ˌkɑːdiˈɒlədʒɪst",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a cardiologist",
+       "vi": "một bác sĩ tim mạch"
+      },
+      {
+       "k": "s",
+       "en": "I am a cardiologist.",
+       "vi": "Tôi là bác sĩ tim mạch."
+      }
+     ]
     },
     {
-      "id": "c3", "title": "Kể lại một ca bệnh", "note": "quá khứ đơn",
-      "lessons": [
-        { "id": "c3-w", "type": "words", "title": "Từ: cấp cứu và nằm viện",
-          "words": ["emergency", "ambulance", "admit", "scan", "recover", "discharge"] },
-        { "id": "c3-t1", "type": "type", "title": "Quá khứ đơn: một ca cấp cứu", "items": [
-          { "k": "w", "en": "yesterday", "vi": "hôm qua", "i": "ˈjestədeɪ", "p": "trạng từ" },
-          { "k": "p", "en": "yesterday morning", "vi": "sáng hôm qua" },
-          { "k": "s", "en": "A man came to the hospital yesterday morning.", "vi": "Sáng hôm qua có một người đàn ông đến bệnh viện." },
-          { "k": "w", "en": "old", "vi": "tuổi; già", "i": "əʊld", "p": "tính từ" },
-          { "k": "p", "en": "sixty years old", "vi": "sáu mươi tuổi" },
-          { "k": "s", "en": "He was sixty years old.", "vi": "Ông ấy sáu mươi tuổi." },
-          { "k": "w", "en": "ambulance", "vi": "xe cấp cứu", "i": "ˈæmbjələns", "p": "danh từ" },
-          { "k": "p", "en": "by ambulance", "vi": "bằng xe cấp cứu" },
-          { "k": "s", "en": "He arrived by ambulance.", "vi": "Ông ấy đến bằng xe cấp cứu." },
-          { "k": "w", "en": "sudden", "vi": "đột ngột", "i": "ˈsʌdn", "p": "tính từ" },
-          { "k": "p", "en": "sudden chest pain", "vi": "đau ngực đột ngột" },
-          { "k": "s", "en": "He had sudden chest pain.", "vi": "Ông ấy bị đau ngực đột ngột." },
-          { "k": "w", "en": "breath", "vi": "hơi thở", "i": "breθ", "p": "danh từ" },
-          { "k": "p", "en": "short of breath", "vi": "khó thở" },
-          { "k": "s", "en": "He was also short of breath.", "vi": "Ông ấy cũng bị khó thở." }
-        ] },
-        { "id": "c3-t2", "type": "type", "title": "Quá khứ đơn: chẩn đoán và điều trị", "items": [
-          { "k": "w", "en": "did", "vi": "đã làm (quá khứ của do)", "i": "dɪd", "p": "động từ" },
-          { "k": "p", "en": "did an ECG", "vi": "đã làm điện tâm đồ" },
-          { "k": "s", "en": "We did an ECG straight away.", "vi": "Chúng tôi làm điện tâm đồ ngay lập tức." },
-          { "k": "w", "en": "showed", "vi": "đã cho thấy (quá khứ của show)", "i": "ʃəʊd", "p": "động từ" },
-          { "k": "p", "en": "showed a heart attack", "vi": "cho thấy nhồi máu cơ tim" },
-          { "k": "s", "en": "It showed a heart attack.", "vi": "Kết quả cho thấy nhồi máu cơ tim." },
-          { "k": "w", "en": "sent", "vi": "đã chuyển, đã gửi (quá khứ của send)", "i": "sent", "p": "động từ" },
-          { "k": "p", "en": "sent him to the cath lab", "vi": "chuyển ông ấy lên phòng thông tim" },
-          { "k": "s", "en": "We sent him to the cath lab.", "vi": "Chúng tôi chuyển ông ấy lên phòng thông tim." },
-          { "k": "w", "en": "stent", "vi": "stent (giá đỡ mạch vành)", "i": "stent", "p": "danh từ" },
-          { "k": "p", "en": "put in a stent", "vi": "đặt một stent" },
-          { "k": "s", "en": "The team put in a stent.", "vi": "Kíp can thiệp đặt một stent." },
-          { "k": "w", "en": "went", "vi": "đã đi, đã diễn ra (quá khứ của go)", "i": "went", "p": "động từ" },
-          { "k": "p", "en": "went well", "vi": "diễn ra tốt" },
-          { "k": "s", "en": "Everything went well.", "vi": "Mọi việc diễn ra tốt." }
-        ] },
-        { "id": "c3-t3", "type": "type", "title": "Kể kết quả và hỏi tiếp", "items": [
-          { "k": "w", "en": "stayed", "vi": "đã ở lại (quá khứ của stay)", "i": "steɪd", "p": "động từ" },
-          { "k": "p", "en": "stayed in hospital", "vi": "nằm viện" },
-          { "k": "s", "en": "He stayed in hospital for five days.", "vi": "Ông ấy nằm viện năm ngày." },
-          { "k": "w", "en": "recovered", "vi": "đã hồi phục", "i": "rɪˈkʌvəd", "p": "động từ" },
-          { "k": "p", "en": "recovered well", "vi": "hồi phục tốt" },
-          { "k": "s", "en": "He recovered well.", "vi": "Ông ấy hồi phục tốt." },
-          { "k": "w", "en": "discharged", "vi": "đã cho xuất viện", "i": "dɪsˈtʃɑːdʒd", "p": "động từ" },
-          { "k": "p", "en": "discharged on Friday", "vi": "cho xuất viện hôm thứ Sáu" },
-          { "k": "s", "en": "We discharged him on Friday.", "vi": "Chúng tôi cho ông ấy xuất viện hôm thứ Sáu." },
-          { "k": "w", "en": "happen", "vi": "xảy ra", "i": "ˈhæpən", "p": "động từ" },
-          { "k": "p", "en": "what happened", "vi": "chuyện gì đã xảy ra" },
-          { "k": "s", "en": "What happened next?", "vi": "Sau đó chuyện gì xảy ra?" },
-          { "k": "w", "en": "follow-up", "vi": "tái khám", "i": "ˈfɒləʊ ʌp", "p": "danh từ" },
-          { "k": "p", "en": "a follow-up visit", "vi": "một lần tái khám" },
-          { "k": "s", "en": "He had a follow-up visit a month later.", "vi": "Một tháng sau ông ấy đến tái khám." }
-        ] }
-      ]
+     "id": "c1-t2",
+     "type": "type",
+     "title": "Hiện tại đơn: một ngày làm việc",
+     "items": [
+      {
+       "k": "w",
+       "en": "usually",
+       "vi": "thường thường",
+       "i": "ˈjuːʒuəli",
+       "p": "trạng từ"
+      },
+      {
+       "k": "p",
+       "en": "usually start",
+       "vi": "thường bắt đầu"
+      },
+      {
+       "k": "s",
+       "en": "I usually start work at seven.",
+       "vi": "Tôi thường bắt đầu làm việc lúc bảy giờ."
+      },
+      {
+       "k": "w",
+       "en": "see",
+       "vi": "khám, gặp",
+       "i": "siː",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "see patients",
+       "vi": "khám bệnh nhân"
+      },
+      {
+       "k": "s",
+       "en": "I see about thirty patients a day.",
+       "vi": "Mỗi ngày tôi khám khoảng ba mươi bệnh nhân."
+      },
+      {
+       "k": "w",
+       "en": "ward",
+       "vi": "khu điều trị nội trú",
+       "i": "wɔːd",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "on the ward",
+       "vi": "ở khu điều trị"
+      },
+      {
+       "k": "s",
+       "en": "In the afternoon, I work on the ward.",
+       "vi": "Buổi chiều tôi làm ở khu điều trị."
+      },
+      {
+       "k": "w",
+       "en": "shift",
+       "vi": "ca trực",
+       "i": "ʃɪft",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a night shift",
+       "vi": "một ca đêm"
+      },
+      {
+       "k": "s",
+       "en": "I have a night shift every week.",
+       "vi": "Mỗi tuần tôi có một ca trực đêm."
+      },
+      {
+       "k": "w",
+       "en": "finish",
+       "vi": "kết thúc, xong",
+       "i": "ˈfɪnɪʃ",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "finish work",
+       "vi": "tan làm"
+      },
+      {
+       "k": "s",
+       "en": "I finish work at five.",
+       "vi": "Tôi tan làm lúc năm giờ."
+      }
+     ]
+    },
+    {
+     "id": "c1-t3",
+     "type": "type",
+     "title": "Hỏi và trả lời về công việc",
+     "items": [
+      {
+       "k": "w",
+       "en": "what",
+       "vi": "gì, cái gì",
+       "i": "wɒt",
+       "p": "đại từ"
+      },
+      {
+       "k": "p",
+       "en": "what do you do",
+       "vi": "anh làm nghề gì"
+      },
+      {
+       "k": "s",
+       "en": "What do you do?",
+       "vi": "Anh làm nghề gì?"
+      },
+      {
+       "k": "w",
+       "en": "where",
+       "vi": "ở đâu",
+       "i": "weə(r)",
+       "p": "trạng từ"
+      },
+      {
+       "k": "p",
+       "en": "where do you work",
+       "vi": "anh làm việc ở đâu"
+      },
+      {
+       "k": "s",
+       "en": "Where do you work?",
+       "vi": "Anh làm việc ở đâu?"
+      },
+      {
+       "k": "w",
+       "en": "department",
+       "vi": "khoa (trong bệnh viện)",
+       "i": "dɪˈpɑːtmənt",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "which department",
+       "vi": "khoa nào"
+      },
+      {
+       "k": "s",
+       "en": "Which department are you in?",
+       "vi": "Anh ở khoa nào?"
+      },
+      {
+       "k": "w",
+       "en": "like",
+       "vi": "thích",
+       "i": "laɪk",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "like your job",
+       "vi": "thích công việc của mình"
+      },
+      {
+       "k": "s",
+       "en": "Do you like your job?",
+       "vi": "Anh có thích công việc của mình không?"
+      },
+      {
+       "k": "w",
+       "en": "busy",
+       "vi": "bận",
+       "i": "ˈbɪzi",
+       "p": "tính từ"
+      },
+      {
+       "k": "p",
+       "en": "very busy",
+       "vi": "rất bận"
+      },
+      {
+       "k": "s",
+       "en": "Yes, but it is very busy.",
+       "vi": "Có, nhưng rất bận."
+      }
+     ]
     }
-  ],
-  "words": {
-    "department": { "w": "department", "p": "n", "i": "dɪˈpɑːtmənt", "vn": "khoa, phòng (trong bệnh viện)", "en": "a section of a large organisation such as a hospital", "ex": "She works in the emergency department.", "exvn": "Cô ấy làm ở khoa cấp cứu." },
-    "cardiologist": { "w": "cardiologist", "p": "n", "i": "ˌkɑːdiˈɒlədʒɪst", "vn": "bác sĩ tim mạch", "en": "a doctor who treats heart problems", "ex": "The cardiologist read the ECG.", "exvn": "Bác sĩ tim mạch đọc điện tâm đồ." },
-    "colleague": { "w": "colleague", "p": "n", "i": "ˈkɒliːɡ", "vn": "đồng nghiệp", "en": "a person you work with", "ex": "I asked a colleague for a second opinion.", "exvn": "Tôi hỏi ý kiến thêm của một đồng nghiệp." },
-    "shift": { "w": "shift", "p": "n", "i": "ʃɪft", "vn": "ca trực, ca làm", "en": "a period of work in a day", "ex": "My night shift starts at eight.", "exvn": "Ca đêm của tôi bắt đầu lúc tám giờ." },
-    "ward": { "w": "ward", "p": "n", "i": "wɔːd", "vn": "khu điều trị nội trú, buồng bệnh", "en": "a room or area in a hospital with beds for patients", "ex": "There are twenty beds on this ward.", "exvn": "Khu điều trị này có hai mươi giường." },
-    "patient": { "w": "patient", "p": "n", "i": "ˈpeɪʃnt", "vn": "bệnh nhân", "en": "a person who is receiving medical care", "ex": "The patient feels better today.", "exvn": "Hôm nay bệnh nhân thấy khá hơn." },
-    "symptom": { "w": "symptom", "p": "n", "i": "ˈsɪmptəm", "vn": "triệu chứng", "en": "a sign that someone has an illness", "ex": "What are your symptoms?", "exvn": "Anh chị có những triệu chứng gì?" },
-    "headache": { "w": "headache", "p": "n", "i": "ˈhedeɪk", "vn": "đau đầu", "en": "a pain in the head", "ex": "I have had a headache since this morning.", "exvn": "Tôi bị đau đầu từ sáng nay." },
-    "fever": { "w": "fever", "p": "n", "i": "ˈfiːvə(r)", "vn": "sốt", "en": "a high body temperature", "ex": "The child has a fever.", "exvn": "Đứa trẻ bị sốt." },
-    "cough": { "w": "cough", "p": "n/v", "i": "kɒf", "vn": "ho; cơn ho", "en": "to push air out of your throat with a sudden noise", "ex": "Please cover your mouth when you cough.", "exvn": "Khi ho anh chị nhớ che miệng." },
-    "dizzy": { "w": "dizzy", "p": "adj", "i": "ˈdɪzi", "vn": "chóng mặt", "en": "feeling that everything is spinning", "ex": "I feel dizzy when I stand up.", "exvn": "Tôi thấy chóng mặt khi đứng dậy." },
-    "chest pain": { "w": "chest pain", "p": "n", "i": "ˈtʃest peɪn", "vn": "đau ngực", "en": "pain in the front part of the body", "ex": "Chest pain can be a sign of a heart attack.", "exvn": "Đau ngực có thể là dấu hiệu của nhồi máu cơ tim." },
-    "emergency": { "w": "emergency", "p": "n", "i": "ɪˈmɜːdʒənsi", "vn": "cấp cứu; tình huống khẩn cấp", "en": "a sudden serious situation that needs quick action", "ex": "Call an ambulance, this is an emergency.", "exvn": "Gọi xe cấp cứu đi, đây là ca khẩn cấp." },
-    "ambulance": { "w": "ambulance", "p": "n", "i": "ˈæmbjələns", "vn": "xe cấp cứu", "en": "a vehicle that takes sick people to hospital", "ex": "The ambulance arrived in ten minutes.", "exvn": "Xe cấp cứu đến sau mười phút." },
-    "admit": { "w": "admit", "p": "v", "i": "ədˈmɪt", "vn": "cho nhập viện", "en": "to let someone stay in hospital for treatment", "ex": "We admitted him to the cardiology ward.", "exvn": "Chúng tôi cho ông ấy nhập khoa tim mạch." },
-    "scan": { "w": "scan", "p": "n/v", "i": "skæn", "vn": "chụp chiếu (CT, MRI...)", "en": "a medical test that makes a picture of the inside of the body", "ex": "The scan showed a small clot.", "exvn": "Phim chụp cho thấy một cục máu đông nhỏ." },
-    "recover": { "w": "recover", "p": "v", "i": "rɪˈkʌvə(r)", "vn": "hồi phục", "en": "to become healthy again after an illness", "ex": "Most patients recover in two weeks.", "exvn": "Phần lớn bệnh nhân hồi phục sau hai tuần." },
-    "discharge": { "w": "discharge", "p": "v", "i": "dɪsˈtʃɑːdʒ", "vn": "cho xuất viện", "en": "to allow a patient to leave hospital", "ex": "We can discharge her tomorrow.", "exvn": "Ngày mai chúng ta có thể cho cô ấy xuất viện." }
+   ]
+  },
+  {
+   "id": "c2",
+   "title": "Ở phòng khám: hỏi bệnh",
+   "note": "câu hỏi Wh, have, câu mệnh lệnh",
+   "lessons": [
+    {
+     "id": "c2-w",
+     "type": "words",
+     "title": "Từ: triệu chứng thường gặp",
+     "words": [
+      "symptom",
+      "headache",
+      "fever",
+      "cough",
+      "dizzy",
+      "chest pain"
+     ]
+    },
+    {
+     "id": "c2-t1",
+     "type": "type",
+     "title": "Hỏi lý do đến khám",
+     "items": [
+      {
+       "k": "w",
+       "en": "problem",
+       "vi": "vấn đề",
+       "i": "ˈprɒbləm",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "the problem",
+       "vi": "vấn đề"
+      },
+      {
+       "k": "s",
+       "en": "What's the problem today?",
+       "vi": "Hôm nay anh chị bị sao?"
+      },
+      {
+       "k": "w",
+       "en": "feel",
+       "vi": "cảm thấy",
+       "i": "fiːl",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "how do you feel",
+       "vi": "anh chị thấy thế nào"
+      },
+      {
+       "k": "s",
+       "en": "How do you feel now?",
+       "vi": "Bây giờ anh chị thấy thế nào?"
+      },
+      {
+       "k": "w",
+       "en": "headache",
+       "vi": "đau đầu",
+       "i": "ˈhedeɪk",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a bad headache",
+       "vi": "đau đầu nhiều"
+      },
+      {
+       "k": "s",
+       "en": "I have a bad headache.",
+       "vi": "Tôi bị đau đầu nhiều."
+      },
+      {
+       "k": "w",
+       "en": "fever",
+       "vi": "sốt",
+       "i": "ˈfiːvə(r)",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a high fever",
+       "vi": "sốt cao"
+      },
+      {
+       "k": "s",
+       "en": "She has a high fever.",
+       "vi": "Cô ấy bị sốt cao."
+      },
+      {
+       "k": "w",
+       "en": "cough",
+       "vi": "ho",
+       "i": "kɒf",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a dry cough",
+       "vi": "ho khan"
+      },
+      {
+       "k": "s",
+       "en": "He has a dry cough at night.",
+       "vi": "Anh ấy ho khan về đêm."
+      }
+     ]
+    },
+    {
+     "id": "c2-t2",
+     "type": "type",
+     "title": "Hỏi thời gian và vị trí đau",
+     "items": [
+      {
+       "k": "w",
+       "en": "start",
+       "vi": "bắt đầu",
+       "i": "stɑːt",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "when did it start",
+       "vi": "nó bắt đầu khi nào"
+      },
+      {
+       "k": "s",
+       "en": "When did the pain start?",
+       "vi": "Cơn đau bắt đầu khi nào?"
+      },
+      {
+       "k": "w",
+       "en": "ago",
+       "vi": "cách đây, trước",
+       "i": "əˈɡəʊ",
+       "p": "trạng từ"
+      },
+      {
+       "k": "p",
+       "en": "three days ago",
+       "vi": "ba ngày trước"
+      },
+      {
+       "k": "s",
+       "en": "It started three days ago.",
+       "vi": "Nó bắt đầu từ ba ngày trước."
+      },
+      {
+       "k": "w",
+       "en": "hurt",
+       "vi": "đau",
+       "i": "hɜːt",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "where does it hurt",
+       "vi": "đau ở đâu"
+      },
+      {
+       "k": "s",
+       "en": "Where does it hurt?",
+       "vi": "Anh chị đau ở đâu?"
+      },
+      {
+       "k": "w",
+       "en": "chest",
+       "vi": "ngực",
+       "i": "tʃest",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "chest pain",
+       "vi": "đau ngực"
+      },
+      {
+       "k": "s",
+       "en": "I have chest pain when I walk.",
+       "vi": "Tôi bị đau ngực khi đi bộ."
+      },
+      {
+       "k": "w",
+       "en": "scale",
+       "vi": "thang điểm",
+       "i": "skeɪl",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "on a scale of one to ten",
+       "vi": "theo thang từ một đến mười"
+      },
+      {
+       "k": "s",
+       "en": "On a scale of one to ten, how bad is it?",
+       "vi": "Theo thang từ một đến mười, nó đau mức nào?"
+      }
+     ]
+    },
+    {
+     "id": "c2-t3",
+     "type": "type",
+     "title": "Khám và dặn dò",
+     "items": [
+      {
+       "k": "w",
+       "en": "breathe",
+       "vi": "thở",
+       "i": "briːð",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "breathe in",
+       "vi": "hít vào"
+      },
+      {
+       "k": "s",
+       "en": "Please breathe in deeply.",
+       "vi": "Anh chị hít vào thật sâu nhé."
+      },
+      {
+       "k": "w",
+       "en": "lie",
+       "vi": "nằm",
+       "i": "laɪ",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "lie down",
+       "vi": "nằm xuống"
+      },
+      {
+       "k": "s",
+       "en": "Can you lie down here, please?",
+       "vi": "Anh chị nằm xuống đây được không?"
+      },
+      {
+       "k": "w",
+       "en": "blood pressure",
+       "vi": "huyết áp",
+       "i": "ˈblʌd preʃə(r)",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "check your blood pressure",
+       "vi": "đo huyết áp cho anh chị"
+      },
+      {
+       "k": "s",
+       "en": "I need to check your blood pressure.",
+       "vi": "Tôi cần đo huyết áp cho anh chị."
+      },
+      {
+       "k": "w",
+       "en": "tablet",
+       "vi": "viên thuốc",
+       "i": "ˈtæblət",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "one tablet twice a day",
+       "vi": "một viên, ngày hai lần"
+      },
+      {
+       "k": "s",
+       "en": "Take one tablet twice a day.",
+       "vi": "Uống một viên, ngày hai lần."
+      },
+      {
+       "k": "w",
+       "en": "come back",
+       "vi": "quay lại",
+       "i": "kʌm ˈbæk",
+       "p": "cụm động từ"
+      },
+      {
+       "k": "p",
+       "en": "come back next week",
+       "vi": "tuần sau quay lại"
+      },
+      {
+       "k": "s",
+       "en": "Please come back next week.",
+       "vi": "Tuần sau anh chị quay lại khám nhé."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "title": "Kể lại một ca bệnh",
+   "note": "quá khứ đơn",
+   "lessons": [
+    {
+     "id": "c3-w",
+     "type": "words",
+     "title": "Từ: cấp cứu và nằm viện",
+     "words": [
+      "emergency",
+      "ambulance",
+      "admit",
+      "scan",
+      "recover",
+      "discharge"
+     ]
+    },
+    {
+     "id": "c3-t1",
+     "type": "type",
+     "title": "Quá khứ đơn: một ca cấp cứu",
+     "items": [
+      {
+       "k": "w",
+       "en": "yesterday",
+       "vi": "hôm qua",
+       "i": "ˈjestədeɪ",
+       "p": "trạng từ"
+      },
+      {
+       "k": "p",
+       "en": "yesterday morning",
+       "vi": "sáng hôm qua"
+      },
+      {
+       "k": "s",
+       "en": "A man came to the hospital yesterday morning.",
+       "vi": "Sáng hôm qua có một người đàn ông đến bệnh viện."
+      },
+      {
+       "k": "w",
+       "en": "old",
+       "vi": "tuổi; già",
+       "i": "əʊld",
+       "p": "tính từ"
+      },
+      {
+       "k": "p",
+       "en": "sixty years old",
+       "vi": "sáu mươi tuổi"
+      },
+      {
+       "k": "s",
+       "en": "He was sixty years old.",
+       "vi": "Ông ấy sáu mươi tuổi."
+      },
+      {
+       "k": "w",
+       "en": "ambulance",
+       "vi": "xe cấp cứu",
+       "i": "ˈæmbjələns",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "by ambulance",
+       "vi": "bằng xe cấp cứu"
+      },
+      {
+       "k": "s",
+       "en": "He arrived by ambulance.",
+       "vi": "Ông ấy đến bằng xe cấp cứu."
+      },
+      {
+       "k": "w",
+       "en": "sudden",
+       "vi": "đột ngột",
+       "i": "ˈsʌdn",
+       "p": "tính từ"
+      },
+      {
+       "k": "p",
+       "en": "sudden chest pain",
+       "vi": "đau ngực đột ngột"
+      },
+      {
+       "k": "s",
+       "en": "He had sudden chest pain.",
+       "vi": "Ông ấy bị đau ngực đột ngột."
+      },
+      {
+       "k": "w",
+       "en": "breath",
+       "vi": "hơi thở",
+       "i": "breθ",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "short of breath",
+       "vi": "khó thở"
+      },
+      {
+       "k": "s",
+       "en": "He was also short of breath.",
+       "vi": "Ông ấy cũng bị khó thở."
+      }
+     ]
+    },
+    {
+     "id": "c3-t2",
+     "type": "type",
+     "title": "Quá khứ đơn: chẩn đoán và điều trị",
+     "items": [
+      {
+       "k": "w",
+       "en": "did",
+       "vi": "đã làm (quá khứ của do)",
+       "i": "dɪd",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "did an ECG",
+       "vi": "đã làm điện tâm đồ"
+      },
+      {
+       "k": "s",
+       "en": "We did an ECG straight away.",
+       "vi": "Chúng tôi làm điện tâm đồ ngay lập tức."
+      },
+      {
+       "k": "w",
+       "en": "showed",
+       "vi": "đã cho thấy (quá khứ của show)",
+       "i": "ʃəʊd",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "showed a heart attack",
+       "vi": "cho thấy nhồi máu cơ tim"
+      },
+      {
+       "k": "s",
+       "en": "It showed a heart attack.",
+       "vi": "Kết quả cho thấy nhồi máu cơ tim."
+      },
+      {
+       "k": "w",
+       "en": "sent",
+       "vi": "đã chuyển, đã gửi (quá khứ của send)",
+       "i": "sent",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "sent him to the cath lab",
+       "vi": "chuyển ông ấy lên phòng thông tim"
+      },
+      {
+       "k": "s",
+       "en": "We sent him to the cath lab.",
+       "vi": "Chúng tôi chuyển ông ấy lên phòng thông tim."
+      },
+      {
+       "k": "w",
+       "en": "stent",
+       "vi": "stent (giá đỡ mạch vành)",
+       "i": "stent",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "put in a stent",
+       "vi": "đặt một stent"
+      },
+      {
+       "k": "s",
+       "en": "The team put in a stent.",
+       "vi": "Kíp can thiệp đặt một stent."
+      },
+      {
+       "k": "w",
+       "en": "went",
+       "vi": "đã đi, đã diễn ra (quá khứ của go)",
+       "i": "went",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "went well",
+       "vi": "diễn ra tốt"
+      },
+      {
+       "k": "s",
+       "en": "Everything went well.",
+       "vi": "Mọi việc diễn ra tốt."
+      }
+     ]
+    },
+    {
+     "id": "c3-t3",
+     "type": "type",
+     "title": "Kể kết quả và hỏi tiếp",
+     "items": [
+      {
+       "k": "w",
+       "en": "stayed",
+       "vi": "đã ở lại (quá khứ của stay)",
+       "i": "steɪd",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "stayed in hospital",
+       "vi": "nằm viện"
+      },
+      {
+       "k": "s",
+       "en": "He stayed in hospital for five days.",
+       "vi": "Ông ấy nằm viện năm ngày."
+      },
+      {
+       "k": "w",
+       "en": "recovered",
+       "vi": "đã hồi phục",
+       "i": "rɪˈkʌvəd",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "recovered well",
+       "vi": "hồi phục tốt"
+      },
+      {
+       "k": "s",
+       "en": "He recovered well.",
+       "vi": "Ông ấy hồi phục tốt."
+      },
+      {
+       "k": "w",
+       "en": "discharged",
+       "vi": "đã cho xuất viện",
+       "i": "dɪsˈtʃɑːdʒd",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "discharged on Friday",
+       "vi": "cho xuất viện hôm thứ Sáu"
+      },
+      {
+       "k": "s",
+       "en": "We discharged him on Friday.",
+       "vi": "Chúng tôi cho ông ấy xuất viện hôm thứ Sáu."
+      },
+      {
+       "k": "w",
+       "en": "happen",
+       "vi": "xảy ra",
+       "i": "ˈhæpən",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "what happened",
+       "vi": "chuyện gì đã xảy ra"
+      },
+      {
+       "k": "s",
+       "en": "What happened next?",
+       "vi": "Sau đó chuyện gì xảy ra?"
+      },
+      {
+       "k": "w",
+       "en": "follow-up",
+       "vi": "tái khám",
+       "i": "ˈfɒləʊ ʌp",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a follow-up visit",
+       "vi": "một lần tái khám"
+      },
+      {
+       "k": "s",
+       "en": "He had a follow-up visit a month later.",
+       "vi": "Một tháng sau ông ấy đến tái khám."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "title": "Lịch làm việc và hẹn khám",
+   "note": "hiện tại tiếp diễn (đang làm, kế hoạch đã xếp) và so với hiện tại đơn",
+   "lessons": [
+    {
+     "id": "c4-w",
+     "type": "words",
+     "title": "Từ: lịch trực và hẹn khám",
+     "words": [
+      "appointment",
+      "schedule",
+      "reschedule",
+      "on call",
+      "clinic",
+      "available"
+     ]
+    },
+    {
+     "id": "c4-t1",
+     "type": "type",
+     "title": "Đang làm gì lúc này",
+     "items": [
+      {
+       "k": "w",
+       "en": "wait",
+       "vi": "chờ, đợi",
+       "i": "weɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "waiting for the doctor",
+       "vi": "đang chờ bác sĩ"
+      },
+      {
+       "k": "s",
+       "en": "The patient is waiting outside.",
+       "vi": "Bệnh nhân đang chờ ở bên ngoài."
+      },
+      {
+       "k": "w",
+       "en": "call",
+       "vi": "gọi điện",
+       "i": "kɔːl",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "calling a patient",
+       "vi": "đang gọi cho một bệnh nhân"
+      },
+      {
+       "k": "s",
+       "en": "I am calling a patient now.",
+       "vi": "Bây giờ tôi đang gọi cho một bệnh nhân."
+      },
+      {
+       "k": "w",
+       "en": "write",
+       "vi": "viết",
+       "i": "raɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "writing notes",
+       "vi": "đang ghi chép"
+      },
+      {
+       "k": "s",
+       "en": "Dr Lan is writing notes at the moment.",
+       "vi": "Lúc này bác sĩ Lan đang ghi chép bệnh án."
+      },
+      {
+       "k": "w",
+       "en": "check",
+       "vi": "kiểm tra",
+       "i": "tʃek",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "checking the schedule",
+       "vi": "đang xem lịch"
+      },
+      {
+       "k": "s",
+       "en": "I am checking the schedule on my computer.",
+       "vi": "Tôi đang xem lịch trên máy tính."
+      },
+      {
+       "k": "w",
+       "en": "talk",
+       "vi": "nói chuyện",
+       "i": "tɔːk",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "talking to a nurse",
+       "vi": "đang nói chuyện với điều dưỡng"
+      },
+      {
+       "k": "s",
+       "en": "We are not seeing patients now. We are talking to the nurses.",
+       "vi": "Bây giờ chúng tôi không khám bệnh. Chúng tôi đang nói chuyện với các điều dưỡng."
+      }
+     ]
+    },
+    {
+     "id": "c4-t2",
+     "type": "type",
+     "title": "Kế hoạch đã xếp: ca trực và đổi ca",
+     "items": [
+      {
+       "k": "w",
+       "en": "tomorrow",
+       "vi": "ngày mai",
+       "i": "təˈmɒrəʊ",
+       "p": "trạng từ"
+      },
+      {
+       "k": "p",
+       "en": "working tomorrow",
+       "vi": "ngày mai làm việc"
+      },
+      {
+       "k": "s",
+       "en": "I am working in the clinic tomorrow.",
+       "vi": "Ngày mai tôi làm việc ở phòng khám."
+      },
+      {
+       "k": "w",
+       "en": "meet",
+       "vi": "gặp",
+       "i": "miːt",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "meeting the team",
+       "vi": "họp với nhóm"
+      },
+      {
+       "k": "s",
+       "en": "We are meeting the team at nine on Monday.",
+       "vi": "Chúng tôi họp với nhóm lúc chín giờ thứ Hai."
+      },
+      {
+       "k": "w",
+       "en": "leave",
+       "vi": "rời đi",
+       "i": "liːv",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "leaving early",
+       "vi": "về sớm"
+      },
+      {
+       "k": "s",
+       "en": "I am leaving early on Friday.",
+       "vi": "Thứ Sáu tôi về sớm."
+      },
+      {
+       "k": "w",
+       "en": "swap",
+       "vi": "đổi (ca)",
+       "i": "swɒp",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "swapping shifts",
+       "vi": "đổi ca"
+      },
+      {
+       "k": "s",
+       "en": "Dr Minh and I are swapping shifts this weekend.",
+       "vi": "Bác sĩ Minh và tôi đổi ca với nhau cuối tuần này."
+      },
+      {
+       "k": "w",
+       "en": "cover",
+       "vi": "làm thay",
+       "i": "ˈkʌvə(r)",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "covering the night shift",
+       "vi": "trực thay ca đêm"
+      },
+      {
+       "k": "s",
+       "en": "Who is covering the night shift on Saturday?",
+       "vi": "Ai trực thay ca đêm thứ Bảy?"
+      }
+     ]
+    },
+    {
+     "id": "c4-t3",
+     "type": "type",
+     "title": "Đặt, dời hẹn và gọi cho bệnh nhân",
+     "items": [
+      {
+       "k": "w",
+       "en": "book",
+       "vi": "đặt (lịch)",
+       "i": "bʊk",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "book an appointment",
+       "vi": "đặt lịch hẹn"
+      },
+      {
+       "k": "s",
+       "en": "I am calling to book an appointment for you.",
+       "vi": "Tôi gọi để đặt lịch hẹn cho anh."
+      },
+      {
+       "k": "w",
+       "en": "cancel",
+       "vi": "hủy",
+       "i": "ˈkænsl",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "cancel the appointment",
+       "vi": "hủy cuộc hẹn"
+      },
+      {
+       "k": "s",
+       "en": "I am sorry, I am cancelling tomorrow's clinic.",
+       "vi": "Tôi xin lỗi, tôi đang hủy buổi khám ngày mai."
+      },
+      {
+       "k": "w",
+       "en": "confirm",
+       "vi": "xác nhận",
+       "i": "kənˈfɜːm",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "confirm the time",
+       "vi": "xác nhận giờ hẹn"
+      },
+      {
+       "k": "s",
+       "en": "I am calling to confirm your appointment.",
+       "vi": "Tôi gọi để xác nhận cuộc hẹn của anh."
+      },
+      {
+       "k": "w",
+       "en": "reminder",
+       "vi": "lời nhắc",
+       "i": "rɪˈmaɪndə(r)",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "send a reminder",
+       "vi": "gửi tin nhắn nhắc"
+      },
+      {
+       "k": "s",
+       "en": "We are sending a reminder to all patients today.",
+       "vi": "Hôm nay chúng tôi đang gửi tin nhắc cho tất cả bệnh nhân."
+      },
+      {
+       "k": "w",
+       "en": "free",
+       "vi": "rảnh",
+       "i": "friː",
+       "p": "tính từ"
+      },
+      {
+       "k": "p",
+       "en": "free on Tuesday",
+       "vi": "rảnh vào thứ Ba"
+      },
+      {
+       "k": "s",
+       "en": "Are you coming on Tuesday, or are you working?",
+       "vi": "Thứ Ba anh đến khám, hay là anh phải đi làm?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "title": "Thuốc và lời dặn dùng thuốc",
+   "note": "should/shouldn't, must/mustn't, have to và câu mệnh lệnh khi dặn dò",
+   "lessons": [
+    {
+     "id": "c5-w",
+     "type": "words",
+     "title": "Từ: đơn thuốc và dùng thuốc",
+     "words": [
+      "prescription",
+      "tablet",
+      "dose",
+      "side effect",
+      "allergy",
+      "take"
+     ]
+    },
+    {
+     "id": "c5-t1",
+     "type": "type",
+     "title": "Kê đơn và câu mệnh lệnh",
+     "items": [
+      {
+       "k": "w",
+       "en": "medicine",
+       "vi": "thuốc",
+       "i": "ˈmedsn",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "take your medicine",
+       "vi": "uống thuốc của anh"
+      },
+      {
+       "k": "s",
+       "en": "Take this medicine twice a day.",
+       "vi": "Hãy uống thuốc này hai lần một ngày."
+      },
+      {
+       "k": "w",
+       "en": "pill",
+       "vi": "viên thuốc",
+       "i": "pɪl",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "one pill in the morning",
+       "vi": "một viên vào buổi sáng"
+      },
+      {
+       "k": "s",
+       "en": "Take one pill in the morning, please.",
+       "vi": "Anh uống một viên vào buổi sáng nhé."
+      },
+      {
+       "k": "w",
+       "en": "swallow",
+       "vi": "nuốt",
+       "i": "ˈswɒləʊ",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "swallow the tablet",
+       "vi": "nuốt viên thuốc"
+      },
+      {
+       "k": "s",
+       "en": "Swallow the tablet with water.",
+       "vi": "Hãy nuốt viên thuốc cùng với nước."
+      },
+      {
+       "k": "w",
+       "en": "meal",
+       "vi": "bữa ăn",
+       "i": "miːl",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "after a meal",
+       "vi": "sau bữa ăn"
+      },
+      {
+       "k": "s",
+       "en": "Take it after a meal.",
+       "vi": "Hãy uống sau bữa ăn."
+      },
+      {
+       "k": "w",
+       "en": "daily",
+       "vi": "hằng ngày",
+       "i": "ˈdeɪli",
+       "p": "trạng từ"
+      },
+      {
+       "k": "p",
+       "en": "every day",
+       "vi": "mỗi ngày"
+      },
+      {
+       "k": "s",
+       "en": "Don't forget your tablet. Take it every day.",
+       "vi": "Đừng quên viên thuốc. Hãy uống mỗi ngày."
+      }
+     ]
+    },
+    {
+     "id": "c5-t2",
+     "type": "type",
+     "title": "Should, shouldn't, must, mustn't",
+     "items": [
+      {
+       "k": "w",
+       "en": "alcohol",
+       "vi": "rượu, bia",
+       "i": "ˈælkəhɒl",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "drink alcohol",
+       "vi": "uống rượu bia"
+      },
+      {
+       "k": "s",
+       "en": "You shouldn't drink alcohol with this medicine.",
+       "vi": "Anh không nên uống rượu bia khi dùng thuốc này."
+      },
+      {
+       "k": "w",
+       "en": "stop",
+       "vi": "ngừng",
+       "i": "stɒp",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "stop suddenly",
+       "vi": "ngừng đột ngột"
+      },
+      {
+       "k": "s",
+       "en": "You mustn't stop this medicine suddenly.",
+       "vi": "Anh tuyệt đối không được ngừng thuốc này đột ngột."
+      },
+      {
+       "k": "w",
+       "en": "water",
+       "vi": "nước",
+       "i": "ˈwɔːtə(r)",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "drink more water",
+       "vi": "uống nhiều nước hơn"
+      },
+      {
+       "k": "s",
+       "en": "You should drink more water.",
+       "vi": "Anh nên uống nhiều nước hơn."
+      },
+      {
+       "k": "w",
+       "en": "drive",
+       "vi": "lái xe",
+       "i": "draɪv",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "drive a car",
+       "vi": "lái ô tô"
+      },
+      {
+       "k": "s",
+       "en": "You shouldn't drive if you feel sleepy.",
+       "vi": "Nếu thấy buồn ngủ thì anh không nên lái xe."
+      },
+      {
+       "k": "w",
+       "en": "empty",
+       "vi": "trống, rỗng",
+       "i": "ˈempti",
+       "p": "tính từ"
+      },
+      {
+       "k": "p",
+       "en": "on an empty stomach",
+       "vi": "khi bụng đói"
+      },
+      {
+       "k": "s",
+       "en": "You must take this tablet every day, and you shouldn't take it on an empty stomach.",
+       "vi": "Anh phải uống viên này mỗi ngày, và không nên uống khi bụng đói."
+      }
+     ]
+    },
+    {
+     "id": "c5-t3",
+     "type": "type",
+     "title": "Tác dụng phụ, dị ứng, tái khám",
+     "items": [
+      {
+       "k": "w",
+       "en": "rash",
+       "vi": "phát ban",
+       "i": "ræʃ",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a skin rash",
+       "vi": "phát ban ngoài da"
+      },
+      {
+       "k": "s",
+       "en": "If you get a rash, stop the medicine and call me.",
+       "vi": "Nếu anh bị phát ban, hãy ngừng thuốc và gọi cho tôi."
+      },
+      {
+       "k": "w",
+       "en": "nausea",
+       "vi": "buồn nôn",
+       "i": "ˈnɔːziə",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "feel sick",
+       "vi": "thấy buồn nôn"
+      },
+      {
+       "k": "s",
+       "en": "Some people feel sick, but you don't have to stop the tablet.",
+       "vi": "Một số người thấy buồn nôn, nhưng anh không cần ngừng thuốc."
+      },
+      {
+       "k": "w",
+       "en": "allergic",
+       "vi": "dị ứng",
+       "i": "əˈlɜːdʒɪk",
+       "p": "tính từ"
+      },
+      {
+       "k": "p",
+       "en": "allergic to penicillin",
+       "vi": "dị ứng với penicillin"
+      },
+      {
+       "k": "s",
+       "en": "You must tell me if you are allergic to any medicine.",
+       "vi": "Anh phải nói cho tôi biết nếu anh dị ứng với loại thuốc nào."
+      },
+      {
+       "k": "w",
+       "en": "return",
+       "vi": "quay lại",
+       "i": "rɪˈtɜːn",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "come back in a week",
+       "vi": "quay lại sau một tuần"
+      },
+      {
+       "k": "s",
+       "en": "You have to come back in two weeks for a check.",
+       "vi": "Anh phải quay lại sau hai tuần để kiểm tra."
+      },
+      {
+       "k": "w",
+       "en": "refill",
+       "vi": "lấy thêm thuốc",
+       "i": "ˈriːfɪl",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a new prescription",
+       "vi": "một đơn thuốc mới"
+      },
+      {
+       "k": "s",
+       "en": "You don't have to see me for a new prescription. You should call the clinic.",
+       "vi": "Anh không cần gặp tôi để lấy đơn mới. Anh nên gọi cho phòng khám."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "title": "Cơ thể và khám lâm sàng",
+   "note": "can / can't / could; my, your, his, her; me, him, her",
+   "lessons": [
+    {
+     "id": "c6-w",
+     "type": "words",
+     "title": "Từ: khám tim phổi",
+     "words": [
+      "heart rate",
+      "blood pressure",
+      "stethoscope",
+      "swelling",
+      "breathless",
+      "examine"
+     ]
+    },
+    {
+     "id": "c6-t1",
+     "type": "type",
+     "title": "Can: bảo bệnh nhân làm động tác",
+     "items": [
+      {
+       "k": "w",
+       "en": "arm",
+       "vi": "cánh tay",
+       "i": "ɑːm",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "raise",
+       "vi": "nâng lên",
+       "i": "reɪz",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "chest",
+       "vi": "ngực",
+       "i": "tʃest",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "breathe",
+       "vi": "thở",
+       "i": "briːð",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "sit",
+       "vi": "ngồi",
+       "i": "sɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "raise your arm",
+       "vi": "nâng tay anh/chị lên"
+      },
+      {
+       "k": "p",
+       "en": "take a deep breath",
+       "vi": "hít một hơi sâu"
+      },
+      {
+       "k": "p",
+       "en": "sit on the bed",
+       "vi": "ngồi lên giường"
+      },
+      {
+       "k": "p",
+       "en": "open your mouth",
+       "vi": "há miệng ra"
+      },
+      {
+       "k": "s",
+       "en": "Can you raise your arm?",
+       "vi": "Anh có thể nâng tay lên không?"
+      },
+      {
+       "k": "s",
+       "en": "Can you sit on the bed?",
+       "vi": "Chị có thể ngồi lên giường không?"
+      },
+      {
+       "k": "s",
+       "en": "I can hear your heart.",
+       "vi": "Tôi nghe được tim của anh."
+      },
+      {
+       "k": "s",
+       "en": "I can't hear well.",
+       "vi": "Tôi nghe không rõ."
+      },
+      {
+       "k": "s",
+       "en": "Can you breathe easily?",
+       "vi": "Chị thở có dễ không?"
+      },
+      {
+       "k": "s",
+       "en": "Can you feel pain in your chest?",
+       "vi": "Anh có thấy đau ở ngực không?"
+      }
+     ]
+    },
+    {
+     "id": "c6-t2",
+     "type": "type",
+     "title": "Could và Can I: lịch sự và xin phép",
+     "items": [
+      {
+       "k": "w",
+       "en": "listen",
+       "vi": "nghe (chú ý)",
+       "i": "ˈlɪsn",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "shoulder",
+       "vi": "vai",
+       "i": "ˈʃəʊldə(r)",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "stomach",
+       "vi": "bụng, dạ dày",
+       "i": "ˈstʌmək",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "hurt",
+       "vi": "đau",
+       "i": "hɜːt",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "press",
+       "vi": "ấn, đè",
+       "i": "pres",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "lie on your back",
+       "vi": "nằm ngửa"
+      },
+      {
+       "k": "p",
+       "en": "press here",
+       "vi": "ấn ở đây"
+      },
+      {
+       "k": "p",
+       "en": "my stethoscope",
+       "vi": "ống nghe của tôi"
+      },
+      {
+       "k": "p",
+       "en": "your left side",
+       "vi": "bên trái của anh"
+      },
+      {
+       "k": "s",
+       "en": "Could you lie on your back?",
+       "vi": "Chị có thể nằm ngửa được không ạ?"
+      },
+      {
+       "k": "s",
+       "en": "Could you take off your shirt, please?",
+       "vi": "Anh vui lòng cởi áo ra được không?"
+      },
+      {
+       "k": "s",
+       "en": "I'm going to listen to your heart.",
+       "vi": "Tôi sẽ nghe tim của anh."
+      },
+      {
+       "k": "s",
+       "en": "Does it hurt when I press here?",
+       "vi": "Anh có đau khi tôi ấn ở đây không?"
+      },
+      {
+       "k": "s",
+       "en": "Can I check your blood pressure?",
+       "vi": "Tôi đo huyết áp của chị được không?"
+      },
+      {
+       "k": "s",
+       "en": "Could you show me where it hurts?",
+       "vi": "Anh có thể chỉ cho tôi chỗ đau không?"
+      }
+     ]
+    },
+    {
+     "id": "c6-t3",
+     "type": "type",
+     "title": "Đại từ tân ngữ: me, him, her",
+     "items": [
+      {
+       "k": "w",
+       "en": "wrist",
+       "vi": "cổ tay",
+       "i": "rɪst",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "pulse",
+       "vi": "mạch",
+       "i": "pʌls",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "leg",
+       "vi": "chân",
+       "i": "leg",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "finger",
+       "vi": "ngón tay",
+       "i": "ˈfɪŋɡə(r)",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "tell",
+       "vi": "nói, bảo",
+       "i": "tel",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "take his pulse",
+       "vi": "bắt mạch cho ông ấy"
+      },
+      {
+       "k": "p",
+       "en": "ask her",
+       "vi": "hỏi cô ấy"
+      },
+      {
+       "k": "p",
+       "en": "help me",
+       "vi": "giúp tôi"
+      },
+      {
+       "k": "p",
+       "en": "tell them",
+       "vi": "nói với họ"
+      },
+      {
+       "k": "s",
+       "en": "I can feel your pulse on your wrist.",
+       "vi": "Tôi bắt được mạch của anh ở cổ tay."
+      },
+      {
+       "k": "s",
+       "en": "Can you tell me about your pain?",
+       "vi": "Chị có thể kể cho tôi nghe về cơn đau không?"
+      },
+      {
+       "k": "s",
+       "en": "His legs are swollen, so he can't walk far.",
+       "vi": "Chân ông ấy sưng nên ông ấy không đi bộ xa được."
+      },
+      {
+       "k": "s",
+       "en": "Could you help him sit up?",
+       "vi": "Chị có thể giúp ông ấy ngồi dậy không?"
+      },
+      {
+       "k": "s",
+       "en": "Her blood pressure is high, so I will check it again.",
+       "vi": "Huyết áp của bà ấy cao nên tôi sẽ đo lại."
+      },
+      {
+       "k": "s",
+       "en": "Could you call her daughter? She can speak English.",
+       "vi": "Chị gọi con gái bà ấy giúp được không? Cô ấy nói được tiếng Anh."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "title": "Xét nghiệm và so sánh kết quả",
+   "note": "so sánh hơn, so sánh nhất, as … as",
+   "lessons": [
+    {
+     "id": "c7-w",
+     "type": "words",
+     "title": "Từ: kết quả xét nghiệm",
+     "words": [
+      "blood test",
+      "result",
+      "normal range",
+      "cholesterol",
+      "improve",
+      "level"
+     ]
+    },
+    {
+     "id": "c7-t1",
+     "type": "type",
+     "title": "So sánh hơn: higher, lower, better, worse",
+     "items": [
+      {
+       "k": "w",
+       "en": "higher",
+       "vi": "cao hơn",
+       "i": "ˈhaɪə(r)",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "lower",
+       "vi": "thấp hơn",
+       "i": "ˈləʊə(r)",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "better",
+       "vi": "tốt hơn",
+       "i": "ˈbetə(r)",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "worse",
+       "vi": "tệ hơn",
+       "i": "wɜːs",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "normal",
+       "vi": "bình thường",
+       "i": "ˈnɔːml",
+       "p": "tính từ"
+      },
+      {
+       "k": "p",
+       "en": "higher than last time",
+       "vi": "cao hơn lần trước"
+      },
+      {
+       "k": "p",
+       "en": "a lower level",
+       "vi": "một mức thấp hơn"
+      },
+      {
+       "k": "p",
+       "en": "much better",
+       "vi": "tốt hơn nhiều"
+      },
+      {
+       "k": "p",
+       "en": "not normal",
+       "vi": "không bình thường"
+      },
+      {
+       "k": "s",
+       "en": "Your blood pressure is higher than before.",
+       "vi": "Huyết áp của anh cao hơn trước."
+      },
+      {
+       "k": "s",
+       "en": "Your sugar level is lower now.",
+       "vi": "Đường huyết của anh bây giờ thấp hơn."
+      },
+      {
+       "k": "s",
+       "en": "This result is better than the last one.",
+       "vi": "Kết quả này tốt hơn kết quả lần trước."
+      },
+      {
+       "k": "s",
+       "en": "The new result is worse than the old one.",
+       "vi": "Kết quả mới tệ hơn kết quả cũ."
+      },
+      {
+       "k": "s",
+       "en": "Your heart rate is lower today.",
+       "vi": "Hôm nay nhịp tim của chị thấp hơn."
+      },
+      {
+       "k": "s",
+       "en": "Your blood pressure is much better than before.",
+       "vi": "Huyết áp của anh tốt hơn trước nhiều."
+      }
+     ]
+    },
+    {
+     "id": "c7-t2",
+     "type": "type",
+     "title": "More, most và the + so sánh nhất",
+     "items": [
+      {
+       "k": "w",
+       "en": "healthy",
+       "vi": "khỏe mạnh",
+       "i": "ˈhelθi",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "serious",
+       "vi": "nghiêm trọng",
+       "i": "ˈsɪəriəs",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "important",
+       "vi": "quan trọng",
+       "i": "ɪmˈpɔːtnt",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "kidney",
+       "vi": "thận",
+       "i": "ˈkɪdni",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "sugar",
+       "vi": "đường",
+       "i": "ˈʃʊɡə(r)",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "healthier than before",
+       "vi": "khỏe hơn trước"
+      },
+      {
+       "k": "p",
+       "en": "more serious than",
+       "vi": "nghiêm trọng hơn"
+      },
+      {
+       "k": "p",
+       "en": "the most important test",
+       "vi": "xét nghiệm quan trọng nhất"
+      },
+      {
+       "k": "p",
+       "en": "the highest number",
+       "vi": "con số cao nhất"
+      },
+      {
+       "k": "s",
+       "en": "Your kidneys are healthier than last year.",
+       "vi": "Thận của anh khỏe hơn năm ngoái."
+      },
+      {
+       "k": "s",
+       "en": "This result is more serious than the last one.",
+       "vi": "Kết quả này nghiêm trọng hơn kết quả trước."
+      },
+      {
+       "k": "s",
+       "en": "Your sugar is the highest in this table.",
+       "vi": "Đường huyết của anh là chỉ số cao nhất trong bảng này."
+      },
+      {
+       "k": "s",
+       "en": "The most important number is your LDL cholesterol.",
+       "vi": "Con số quan trọng nhất là LDL cholesterol của anh."
+      },
+      {
+       "k": "s",
+       "en": "Your heart is as strong as before.",
+       "vi": "Tim của chị khỏe như trước."
+      },
+      {
+       "k": "s",
+       "en": "Your blood pressure is not as high as last month.",
+       "vi": "Huyết áp của anh không cao bằng tháng trước."
+      }
+     ]
+    },
+    {
+     "id": "c7-t3",
+     "type": "type",
+     "title": "Giải thích chỉ số cho bệnh nhân",
+     "items": [
+      {
+       "k": "w",
+       "en": "number",
+       "vi": "con số",
+       "i": "ˈnʌmbə(r)",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "limit",
+       "vi": "giới hạn",
+       "i": "ˈlɪmɪt",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "similar",
+       "vi": "giống nhau",
+       "i": "ˈsɪmələ(r)",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "reduce",
+       "vi": "giảm",
+       "i": "rɪˈdjuːs",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "worry",
+       "vi": "lo lắng",
+       "i": "ˈwʌri",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "as good as",
+       "vi": "tốt như"
+      },
+      {
+       "k": "p",
+       "en": "the worst result",
+       "vi": "kết quả tệ nhất"
+      },
+      {
+       "k": "p",
+       "en": "a little higher than normal",
+       "vi": "cao hơn bình thường một chút"
+      },
+      {
+       "k": "p",
+       "en": "more careful",
+       "vi": "cẩn thận hơn"
+      },
+      {
+       "k": "s",
+       "en": "Your cholesterol is a little higher than the normal range.",
+       "vi": "Cholesterol của anh cao hơn giới hạn bình thường một chút."
+      },
+      {
+       "k": "s",
+       "en": "Today's result is the best this year.",
+       "vi": "Kết quả hôm nay là tốt nhất trong năm nay."
+      },
+      {
+       "k": "s",
+       "en": "This number is much worse than in March.",
+       "vi": "Con số này tệ hơn nhiều so với tháng Ba."
+      },
+      {
+       "k": "s",
+       "en": "Your weight is as high as last year, but your blood pressure is lower.",
+       "vi": "Cân nặng của anh vẫn cao như năm ngoái nhưng huyết áp thấp hơn."
+      },
+      {
+       "k": "s",
+       "en": "You need to be more careful with salt.",
+       "vi": "Anh cần cẩn thận hơn với muối."
+      },
+      {
+       "k": "s",
+       "en": "Do not worry; this result is not as bad as it looks.",
+       "vi": "Anh đừng lo; kết quả này không xấu như vẻ ngoài của nó."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "title": "Tiền sử bệnh và kinh nghiệm",
+   "note": "hiện tại hoàn thành (have/has + V3); ever/never, just/already/yet, for/since; phân biệt với quá khứ đơn",
+   "lessons": [
+    {
+     "id": "c8-w",
+     "type": "words",
+     "title": "Từ: tiền sử bệnh",
+     "words": [
+      "medical history",
+      "surgery",
+      "diabetes",
+      "smoker",
+      "operation",
+      "medication"
+     ]
+    },
+    {
+     "id": "c8-t1",
+     "type": "type",
+     "title": "Hỏi tiền sử: ever và never",
+     "items": [
+      {
+       "k": "w",
+       "en": "surgery",
+       "vi": "phẫu thuật",
+       "i": "ˈsɜːdʒəri",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "have surgery",
+       "vi": "được phẫu thuật"
+      },
+      {
+       "k": "s",
+       "en": "Have you ever had surgery?",
+       "vi": "Anh/chị đã bao giờ phẫu thuật chưa?"
+      },
+      {
+       "k": "w",
+       "en": "ever",
+       "vi": "từng, bao giờ",
+       "i": "ˈevə(r)",
+       "p": "trạng từ"
+      },
+      {
+       "k": "p",
+       "en": "Have you ever…?",
+       "vi": "Anh/chị đã bao giờ… chưa?"
+      },
+      {
+       "k": "s",
+       "en": "Have you ever had chest pain?",
+       "vi": "Anh/chị đã bao giờ bị đau ngực chưa?"
+      },
+      {
+       "k": "w",
+       "en": "never",
+       "vi": "chưa bao giờ",
+       "i": "ˈnevə(r)",
+       "p": "trạng từ"
+      },
+      {
+       "k": "p",
+       "en": "I have never smoked",
+       "vi": "tôi chưa bao giờ hút thuốc"
+      },
+      {
+       "k": "s",
+       "en": "I have never had an operation.",
+       "vi": "Tôi chưa bao giờ phải mổ."
+      },
+      {
+       "k": "w",
+       "en": "allergy",
+       "vi": "dị ứng",
+       "i": "ˈælədʒi",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "an allergy to penicillin",
+       "vi": "dị ứng với penicillin"
+      },
+      {
+       "k": "s",
+       "en": "She has never had an allergy to medicine.",
+       "vi": "Cô ấy chưa bao giờ bị dị ứng thuốc."
+      },
+      {
+       "k": "w",
+       "en": "been",
+       "vi": "đã đi, đã ở (quá khứ phân từ của be)",
+       "i": "biːn",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "been to hospital",
+       "vi": "đã từng vào viện"
+      },
+      {
+       "k": "s",
+       "en": "Have you ever been to hospital?",
+       "vi": "Anh/chị đã bao giờ phải vào viện chưa?"
+      }
+     ]
+    },
+    {
+     "id": "c8-t2",
+     "type": "type",
+     "title": "Thuốc và việc vừa làm: just, already, yet",
+     "items": [
+      {
+       "k": "w",
+       "en": "already",
+       "vi": "đã rồi",
+       "i": "ɔːlˈredi",
+       "p": "trạng từ"
+      },
+      {
+       "k": "p",
+       "en": "already taken",
+       "vi": "đã uống rồi"
+      },
+      {
+       "k": "s",
+       "en": "I have already taken my tablets.",
+       "vi": "Tôi đã uống thuốc rồi."
+      },
+      {
+       "k": "w",
+       "en": "yet",
+       "vi": "chưa (trong câu phủ định, câu hỏi)",
+       "i": "jet",
+       "p": "trạng từ"
+      },
+      {
+       "k": "p",
+       "en": "not … yet",
+       "vi": "chưa …"
+      },
+      {
+       "k": "s",
+       "en": "He hasn't had the test yet.",
+       "vi": "Anh ấy chưa làm xét nghiệm."
+      },
+      {
+       "k": "w",
+       "en": "just",
+       "vi": "vừa mới",
+       "i": "dʒʌst",
+       "p": "trạng từ"
+      },
+      {
+       "k": "p",
+       "en": "have just arrived",
+       "vi": "vừa mới đến"
+      },
+      {
+       "k": "s",
+       "en": "The patient has just arrived.",
+       "vi": "Bệnh nhân vừa mới đến."
+      },
+      {
+       "k": "w",
+       "en": "medication",
+       "vi": "thuốc (nói chung)",
+       "i": "ˌmedɪˈkeɪʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "take medication",
+       "vi": "dùng thuốc"
+      },
+      {
+       "k": "s",
+       "en": "Have you taken your medication today?",
+       "vi": "Hôm nay anh/chị đã dùng thuốc chưa?"
+      },
+      {
+       "k": "p",
+       "en": "had a heart attack",
+       "vi": "từng bị nhồi máu cơ tim"
+      },
+      {
+       "k": "s",
+       "en": "My father has had a heart attack.",
+       "vi": "Bố tôi đã từng bị nhồi máu cơ tim."
+      },
+      {
+       "k": "s",
+       "en": "Has she seen a doctor yet?",
+       "vi": "Cô ấy đã đi khám bác sĩ chưa?"
+      }
+     ]
+    },
+    {
+     "id": "c8-t3",
+     "type": "type",
+     "title": "Kinh nghiệm: for, since",
+     "items": [
+      {
+       "k": "w",
+       "en": "since",
+       "vi": "từ khi",
+       "i": "sɪns",
+       "p": "giới từ"
+      },
+      {
+       "k": "p",
+       "en": "since 2019",
+       "vi": "từ năm 2019"
+      },
+      {
+       "k": "s",
+       "en": "I have worked here since 2015.",
+       "vi": "Tôi làm việc ở đây từ năm 2015."
+      },
+      {
+       "k": "w",
+       "en": "diabetes",
+       "vi": "bệnh tiểu đường",
+       "i": "ˌdaɪəˈbiːtiːz",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "have diabetes",
+       "vi": "bị tiểu đường"
+      },
+      {
+       "k": "s",
+       "en": "He has had diabetes for ten years.",
+       "vi": "Ông ấy bị tiểu đường được mười năm rồi."
+      },
+      {
+       "k": "w",
+       "en": "smoker",
+       "vi": "người hút thuốc",
+       "i": "ˈsməʊkə(r)",
+       "p": "danh từ"
+      },
+      {
+       "k": "s",
+       "en": "He has been a smoker since he was twenty.",
+       "vi": "Ông ấy hút thuốc từ năm hai mươi tuổi."
+      },
+      {
+       "k": "w",
+       "en": "experience",
+       "vi": "kinh nghiệm",
+       "i": "ɪkˈspɪəriəns",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "ten years of experience",
+       "vi": "mười năm kinh nghiệm"
+      },
+      {
+       "k": "s",
+       "en": "I have worked here for ten years.",
+       "vi": "Tôi đã làm việc ở đây được mười năm."
+      },
+      {
+       "k": "w",
+       "en": "quit",
+       "vi": "bỏ, từ bỏ",
+       "i": "kwɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "quit smoking",
+       "vi": "bỏ thuốc lá"
+      },
+      {
+       "k": "s",
+       "en": "She quit smoking last year, so she has not smoked for twelve months.",
+       "vi": "Năm ngoái cô ấy bỏ thuốc, nên đã mười hai tháng cô ấy không hút."
+      },
+      {
+       "k": "s",
+       "en": "I had an operation in 2018.",
+       "vi": "Tôi đã phẫu thuật vào năm 2018."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "title": "Kế hoạch điều trị và dự đoán",
+   "note": "will / be going to; câu điều kiện loại 1 (If + hiện tại đơn, will + V)",
+   "lessons": [
+    {
+     "id": "c9-w",
+     "type": "words",
+     "title": "Từ: điều trị và lối sống",
+     "words": [
+      "treatment plan",
+      "lifestyle",
+      "exercise",
+      "diet",
+      "follow-up",
+      "prognosis"
+     ]
+    },
+    {
+     "id": "c9-t1",
+     "type": "type",
+     "title": "Kế hoạch điều trị: will và be going to",
+     "items": [
+      {
+       "k": "w",
+       "en": "plan",
+       "vi": "kế hoạch; dự định",
+       "i": "plæn",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a treatment plan",
+       "vi": "kế hoạch điều trị"
+      },
+      {
+       "k": "s",
+       "en": "I am going to explain your treatment plan.",
+       "vi": "Tôi sẽ giải thích kế hoạch điều trị cho anh."
+      },
+      {
+       "k": "w",
+       "en": "tomorrow",
+       "vi": "ngày mai",
+       "i": "təˈmɒrəʊ",
+       "p": "trạng từ"
+      },
+      {
+       "k": "p",
+       "en": "see you tomorrow",
+       "vi": "hẹn gặp anh ngày mai"
+      },
+      {
+       "k": "s",
+       "en": "We are going to do a scan tomorrow.",
+       "vi": "Ngày mai chúng tôi sẽ chụp cho anh."
+      },
+      {
+       "k": "w",
+       "en": "operate",
+       "vi": "mổ",
+       "i": "ˈɒpəreɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "going to operate",
+       "vi": "sắp mổ"
+      },
+      {
+       "k": "s",
+       "en": "The surgeon is going to operate on Monday.",
+       "vi": "Bác sĩ phẫu thuật sẽ mổ vào thứ Hai."
+      },
+      {
+       "k": "w",
+       "en": "tablet",
+       "vi": "viên thuốc",
+       "i": "ˈtæblət",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "one tablet a day",
+       "vi": "mỗi ngày một viên"
+      },
+      {
+       "k": "s",
+       "en": "You are going to take one tablet every morning.",
+       "vi": "Anh sẽ uống một viên mỗi sáng."
+      },
+      {
+       "k": "w",
+       "en": "nurse",
+       "vi": "điều dưỡng",
+       "i": "nɜːs",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "the nurse will help",
+       "vi": "điều dưỡng sẽ giúp"
+      },
+      {
+       "k": "s",
+       "en": "The nurse will help you.",
+       "vi": "Điều dưỡng sẽ giúp anh."
+      }
+     ]
+    },
+    {
+     "id": "c9-t2",
+     "type": "type",
+     "title": "Lời khuyên lối sống: câu điều kiện loại 1",
+     "items": [
+      {
+       "k": "w",
+       "en": "lifestyle",
+       "vi": "lối sống",
+       "i": "ˈlaɪfstaɪl",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "change your lifestyle",
+       "vi": "thay đổi lối sống"
+      },
+      {
+       "k": "s",
+       "en": "You will feel better if you change your lifestyle.",
+       "vi": "Anh sẽ khoẻ hơn nếu thay đổi lối sống."
+      },
+      {
+       "k": "w",
+       "en": "exercise",
+       "vi": "tập thể dục",
+       "i": "ˈeksəsaɪz",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "do exercise",
+       "vi": "tập thể dục"
+      },
+      {
+       "k": "s",
+       "en": "If you do exercise every day, your heart will be stronger.",
+       "vi": "Nếu anh tập thể dục mỗi ngày, tim anh sẽ khoẻ hơn."
+      },
+      {
+       "k": "w",
+       "en": "diet",
+       "vi": "chế độ ăn",
+       "i": "ˈdaɪət",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a healthy diet",
+       "vi": "chế độ ăn lành mạnh"
+      },
+      {
+       "k": "s",
+       "en": "If you eat a healthy diet, your blood pressure will go down.",
+       "vi": "Nếu anh ăn uống lành mạnh, huyết áp sẽ giảm."
+      },
+      {
+       "k": "w",
+       "en": "stop",
+       "vi": "dừng, bỏ",
+       "i": "stɒp",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "stop smoking",
+       "vi": "bỏ hút thuốc"
+      },
+      {
+       "k": "s",
+       "en": "If you stop smoking, your heart will be healthier.",
+       "vi": "Nếu anh bỏ hút thuốc, tim anh sẽ khoẻ hơn."
+      },
+      {
+       "k": "w",
+       "en": "salt",
+       "vi": "muối",
+       "i": "sɔːlt",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "eat less salt",
+       "vi": "ăn ít muối hơn"
+      },
+      {
+       "k": "s",
+       "en": "If you eat less salt, you will feel better.",
+       "vi": "Nếu anh ăn ít muối hơn, anh sẽ thấy khoẻ hơn."
+      }
+     ]
+    },
+    {
+     "id": "c9-t3",
+     "type": "type",
+     "title": "Tiên lượng và trình bày ngắn",
+     "items": [
+      {
+       "k": "w",
+       "en": "follow-up",
+       "vi": "tái khám",
+       "i": "ˈfɒləʊ ʌp",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a follow-up visit",
+       "vi": "lần tái khám"
+      },
+      {
+       "k": "s",
+       "en": "I will see you again for a follow-up in two weeks.",
+       "vi": "Hai tuần nữa tôi sẽ gặp lại anh để tái khám."
+      },
+      {
+       "k": "w",
+       "en": "prognosis",
+       "vi": "tiên lượng",
+       "i": "prɒɡˈnəʊsɪs",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a good prognosis",
+       "vi": "tiên lượng tốt"
+      },
+      {
+       "k": "s",
+       "en": "I think the prognosis will be good.",
+       "vi": "Tôi nghĩ tiên lượng sẽ tốt."
+      },
+      {
+       "k": "w",
+       "en": "recover",
+       "vi": "hồi phục",
+       "i": "rɪˈkʌvə(r)",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "recover quickly",
+       "vi": "hồi phục nhanh"
+      },
+      {
+       "k": "s",
+       "en": "If you rest, you will recover quickly.",
+       "vi": "Nếu anh nghỉ ngơi, anh sẽ hồi phục nhanh."
+      },
+      {
+       "k": "w",
+       "en": "risk",
+       "vi": "nguy cơ",
+       "i": "rɪsk",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a high risk",
+       "vi": "nguy cơ cao"
+      },
+      {
+       "k": "s",
+       "en": "If you do not take your tablets, the risk will be higher.",
+       "vi": "Nếu anh không uống thuốc, nguy cơ sẽ cao hơn."
+      },
+      {
+       "k": "w",
+       "en": "result",
+       "vi": "kết quả",
+       "i": "rɪˈzʌlt",
+       "p": "danh từ"
+      },
+      {
+       "k": "s",
+       "en": "I will call you when I have the results.",
+       "vi": "Khi có kết quả, tôi sẽ gọi cho anh."
+      },
+      {
+       "k": "s",
+       "en": "In my talk, I am going to describe our new treatment.",
+       "vi": "Trong bài nói của tôi, tôi sẽ trình bày phương pháp điều trị mới của chúng tôi."
+      }
+     ]
+    }
+   ]
   }
+ ],
+ "words": {
+  "department": {
+   "w": "department",
+   "p": "n",
+   "i": "dɪˈpɑːtmənt",
+   "vn": "khoa, phòng (trong bệnh viện)",
+   "en": "a section of a large organisation such as a hospital",
+   "ex": "She works in the emergency department.",
+   "exvn": "Cô ấy làm ở khoa cấp cứu."
+  },
+  "cardiologist": {
+   "w": "cardiologist",
+   "p": "n",
+   "i": "ˌkɑːdiˈɒlədʒɪst",
+   "vn": "bác sĩ tim mạch",
+   "en": "a doctor who treats heart problems",
+   "ex": "The cardiologist read the ECG.",
+   "exvn": "Bác sĩ tim mạch đọc điện tâm đồ."
+  },
+  "colleague": {
+   "w": "colleague",
+   "p": "n",
+   "i": "ˈkɒliːɡ",
+   "vn": "đồng nghiệp",
+   "en": "a person you work with",
+   "ex": "I asked a colleague for a second opinion.",
+   "exvn": "Tôi hỏi ý kiến thêm của một đồng nghiệp."
+  },
+  "shift": {
+   "w": "shift",
+   "p": "n",
+   "i": "ʃɪft",
+   "vn": "ca trực, ca làm",
+   "en": "a period of work in a day",
+   "ex": "My night shift starts at eight.",
+   "exvn": "Ca đêm của tôi bắt đầu lúc tám giờ."
+  },
+  "ward": {
+   "w": "ward",
+   "p": "n",
+   "i": "wɔːd",
+   "vn": "khu điều trị nội trú, buồng bệnh",
+   "en": "a room or area in a hospital with beds for patients",
+   "ex": "There are twenty beds on this ward.",
+   "exvn": "Khu điều trị này có hai mươi giường."
+  },
+  "patient": {
+   "w": "patient",
+   "p": "n",
+   "i": "ˈpeɪʃnt",
+   "vn": "bệnh nhân",
+   "en": "a person who is receiving medical care",
+   "ex": "The patient feels better today.",
+   "exvn": "Hôm nay bệnh nhân thấy khá hơn."
+  },
+  "symptom": {
+   "w": "symptom",
+   "p": "n",
+   "i": "ˈsɪmptəm",
+   "vn": "triệu chứng",
+   "en": "a sign that someone has an illness",
+   "ex": "What are your symptoms?",
+   "exvn": "Anh chị có những triệu chứng gì?"
+  },
+  "headache": {
+   "w": "headache",
+   "p": "n",
+   "i": "ˈhedeɪk",
+   "vn": "đau đầu",
+   "en": "a pain in the head",
+   "ex": "I have had a headache since this morning.",
+   "exvn": "Tôi bị đau đầu từ sáng nay."
+  },
+  "fever": {
+   "w": "fever",
+   "p": "n",
+   "i": "ˈfiːvə(r)",
+   "vn": "sốt",
+   "en": "a high body temperature",
+   "ex": "The child has a fever.",
+   "exvn": "Đứa trẻ bị sốt."
+  },
+  "cough": {
+   "w": "cough",
+   "p": "n/v",
+   "i": "kɒf",
+   "vn": "ho; cơn ho",
+   "en": "to push air out of your throat with a sudden noise",
+   "ex": "Please cover your mouth when you cough.",
+   "exvn": "Khi ho anh chị nhớ che miệng."
+  },
+  "dizzy": {
+   "w": "dizzy",
+   "p": "adj",
+   "i": "ˈdɪzi",
+   "vn": "chóng mặt",
+   "en": "feeling that everything is spinning",
+   "ex": "I feel dizzy when I stand up.",
+   "exvn": "Tôi thấy chóng mặt khi đứng dậy."
+  },
+  "chest pain": {
+   "w": "chest pain",
+   "p": "n",
+   "i": "ˈtʃest peɪn",
+   "vn": "đau ngực",
+   "en": "pain in the front part of the body",
+   "ex": "Chest pain can be a sign of a heart attack.",
+   "exvn": "Đau ngực có thể là dấu hiệu của nhồi máu cơ tim."
+  },
+  "emergency": {
+   "w": "emergency",
+   "p": "n",
+   "i": "ɪˈmɜːdʒənsi",
+   "vn": "cấp cứu; tình huống khẩn cấp",
+   "en": "a sudden serious situation that needs quick action",
+   "ex": "Call an ambulance, this is an emergency.",
+   "exvn": "Gọi xe cấp cứu đi, đây là ca khẩn cấp."
+  },
+  "ambulance": {
+   "w": "ambulance",
+   "p": "n",
+   "i": "ˈæmbjələns",
+   "vn": "xe cấp cứu",
+   "en": "a vehicle that takes sick people to hospital",
+   "ex": "The ambulance arrived in ten minutes.",
+   "exvn": "Xe cấp cứu đến sau mười phút."
+  },
+  "admit": {
+   "w": "admit",
+   "p": "v",
+   "i": "ədˈmɪt",
+   "vn": "cho nhập viện",
+   "en": "to let someone stay in hospital for treatment",
+   "ex": "We admitted him to the cardiology ward.",
+   "exvn": "Chúng tôi cho ông ấy nhập khoa tim mạch."
+  },
+  "scan": {
+   "w": "scan",
+   "p": "n/v",
+   "i": "skæn",
+   "vn": "chụp chiếu (CT, MRI...)",
+   "en": "a medical test that makes a picture of the inside of the body",
+   "ex": "The scan showed a small clot.",
+   "exvn": "Phim chụp cho thấy một cục máu đông nhỏ."
+  },
+  "recover": {
+   "w": "recover",
+   "p": "v",
+   "i": "rɪˈkʌvə(r)",
+   "vn": "hồi phục",
+   "en": "to become healthy again after an illness",
+   "ex": "Most patients recover in two weeks.",
+   "exvn": "Phần lớn bệnh nhân hồi phục sau hai tuần."
+  },
+  "discharge": {
+   "w": "discharge",
+   "p": "v",
+   "i": "dɪsˈtʃɑːdʒ",
+   "vn": "cho xuất viện",
+   "en": "to allow a patient to leave hospital",
+   "ex": "We can discharge her tomorrow.",
+   "exvn": "Ngày mai chúng ta có thể cho cô ấy xuất viện."
+  },
+  "appointment": {
+   "w": "appointment",
+   "p": "n",
+   "i": "əˈpɔɪntmənt",
+   "vn": "cuộc hẹn, lịch hẹn khám",
+   "en": "a time when you arrange to see someone, such as a doctor",
+   "ex": "I have an appointment with the cardiologist on Monday.",
+   "exvn": "Thứ Hai tôi có hẹn với bác sĩ tim mạch."
+  },
+  "schedule": {
+   "w": "schedule",
+   "p": "n/v",
+   "i": "ˈʃedjuːl",
+   "vn": "lịch, lên lịch",
+   "en": "a list of times when things will happen",
+   "ex": "Please check the schedule for this week.",
+   "exvn": "Anh hãy xem lịch của tuần này."
+  },
+  "reschedule": {
+   "w": "reschedule",
+   "p": "v",
+   "i": "ˌriːˈʃedjuːl",
+   "vn": "dời lịch, hẹn lại",
+   "en": "to change the time of something to a new time",
+   "ex": "Can we reschedule your appointment for Friday?",
+   "exvn": "Chúng ta dời cuộc hẹn của anh sang thứ Sáu được không?"
+  },
+  "on call": {
+   "w": "on call",
+   "p": "phr",
+   "i": "ˌɒn ˈkɔːl",
+   "vn": "trực (sẵn sàng khi được gọi)",
+   "en": "ready to work if the hospital needs you",
+   "ex": "I am on call tonight, so my phone is on.",
+   "exvn": "Tối nay tôi trực nên điện thoại luôn mở."
+  },
+  "clinic": {
+   "w": "clinic",
+   "p": "n",
+   "i": "ˈklɪnɪk",
+   "vn": "phòng khám",
+   "en": "a place where patients come to see a doctor, but do not stay the night",
+   "ex": "I see patients in the heart clinic on Tuesdays.",
+   "exvn": "Thứ Ba tôi khám bệnh ở phòng khám tim."
+  },
+  "available": {
+   "w": "available",
+   "p": "adj",
+   "i": "əˈveɪləbl",
+   "vn": "rảnh, còn trống, có mặt",
+   "en": "free to see or talk to someone",
+   "ex": "Dr Lan is not available at ten. She is in surgery.",
+   "exvn": "Lúc mười giờ bác sĩ Lan không rảnh. Cô ấy đang trong ca mổ."
+  },
+  "prescription": {
+   "w": "prescription",
+   "p": "n",
+   "i": "prɪˈskrɪpʃn",
+   "vn": "đơn thuốc",
+   "en": "a paper from a doctor that says which medicine a patient needs",
+   "ex": "I am writing a prescription for you now.",
+   "exvn": "Bây giờ tôi đang viết đơn thuốc cho anh."
+  },
+  "tablet": {
+   "w": "tablet",
+   "p": "n",
+   "i": "ˈtæblət",
+   "vn": "viên thuốc (dạng nén)",
+   "en": "a small, hard piece of medicine that you swallow",
+   "ex": "Take one tablet after breakfast.",
+   "exvn": "Hãy uống một viên sau bữa sáng."
+  },
+  "dose": {
+   "w": "dose",
+   "p": "n",
+   "i": "dəʊs",
+   "vn": "liều (thuốc)",
+   "en": "the amount of medicine that you take at one time",
+   "ex": "Don't take a double dose.",
+   "exvn": "Đừng uống gấp đôi liều."
+  },
+  "side effect": {
+   "w": "side effect",
+   "p": "n",
+   "i": "ˈsaɪd ɪfekt",
+   "vn": "tác dụng phụ",
+   "en": "an unwanted effect of a medicine",
+   "ex": "A dry cough is a common side effect of this medicine.",
+   "exvn": "Ho khan là một tác dụng phụ thường gặp của thuốc này."
+  },
+  "allergy": {
+   "w": "allergy",
+   "p": "n",
+   "i": "ˈælədʒi",
+   "vn": "dị ứng",
+   "en": "a bad reaction of the body to something, such as a medicine or food",
+   "ex": "Do you have any allergy to medicine?",
+   "exvn": "Anh có dị ứng với thuốc nào không?"
+  },
+  "take": {
+   "w": "take",
+   "p": "v",
+   "i": "teɪk",
+   "vn": "uống, dùng (thuốc)",
+   "en": "to swallow or use a medicine",
+   "ex": "You should take this tablet with food.",
+   "exvn": "Anh nên uống viên này cùng với thức ăn."
+  },
+  "heart rate": {
+   "w": "heart rate",
+   "p": "n",
+   "i": "hɑːt reɪt",
+   "vn": "nhịp tim",
+   "en": "the number of times the heart beats in one minute",
+   "ex": "Her heart rate is eighty a minute.",
+   "exvn": "Nhịp tim của chị ấy là tám mươi lần mỗi phút."
+  },
+  "blood pressure": {
+   "w": "blood pressure",
+   "p": "n",
+   "i": "blʌd ˈpreʃə(r)",
+   "vn": "huyết áp",
+   "en": "the force of blood in the blood vessels",
+   "ex": "Can I check your blood pressure?",
+   "exvn": "Tôi đo huyết áp của anh được không?"
+  },
+  "stethoscope": {
+   "w": "stethoscope",
+   "p": "n",
+   "i": "ˈsteθəskəʊp",
+   "vn": "ống nghe",
+   "en": "a tool doctors use to listen to the heart and lungs",
+   "ex": "I listen to your chest with my stethoscope.",
+   "exvn": "Tôi nghe ngực anh bằng ống nghe."
+  },
+  "swelling": {
+   "w": "swelling",
+   "p": "n",
+   "i": "ˈswelɪŋ",
+   "vn": "chỗ sưng, phù",
+   "en": "a part of the body that is bigger than normal",
+   "ex": "There is some swelling in his left leg.",
+   "exvn": "Chân trái của ông ấy hơi sưng."
+  },
+  "breathless": {
+   "w": "breathless",
+   "p": "adj",
+   "i": "ˈbreθləs",
+   "vn": "khó thở, hụt hơi",
+   "en": "not able to breathe easily",
+   "ex": "She gets breathless when she climbs the stairs.",
+   "exvn": "Bà ấy bị hụt hơi khi leo cầu thang."
+  },
+  "examine": {
+   "w": "examine",
+   "p": "v",
+   "i": "ɪɡˈzæmɪn",
+   "vn": "khám (bệnh)",
+   "en": "to look at a patient carefully to find a problem",
+   "ex": "I will examine your heart and lungs now.",
+   "exvn": "Bây giờ tôi sẽ khám tim và phổi của anh."
+  },
+  "blood test": {
+   "w": "blood test",
+   "p": "n",
+   "i": "blʌd test",
+   "vn": "xét nghiệm máu",
+   "en": "a test on a small amount of your blood",
+   "ex": "You need a blood test before the operation.",
+   "exvn": "Anh cần xét nghiệm máu trước khi mổ."
+  },
+  "result": {
+   "w": "result",
+   "p": "n",
+   "i": "rɪˈzʌlt",
+   "vn": "kết quả",
+   "en": "information you get after a test",
+   "ex": "Your test result is ready.",
+   "exvn": "Kết quả xét nghiệm của anh đã có."
+  },
+  "normal range": {
+   "w": "normal range",
+   "p": "n",
+   "i": "ˈnɔːml reɪndʒ",
+   "vn": "khoảng bình thường",
+   "en": "the numbers that are usual for a healthy person",
+   "ex": "Your sugar is in the normal range.",
+   "exvn": "Đường huyết của anh nằm trong khoảng bình thường."
+  },
+  "cholesterol": {
+   "w": "cholesterol",
+   "p": "n",
+   "i": "kəˈlestərɒl",
+   "vn": "cholesterol (mỡ máu)",
+   "en": "a fat in the blood; too much is bad for the heart",
+   "ex": "Your cholesterol is higher than last time.",
+   "exvn": "Cholesterol của anh cao hơn lần trước."
+  },
+  "improve": {
+   "w": "improve",
+   "p": "v",
+   "i": "ɪmˈpruːv",
+   "vn": "cải thiện, tốt lên",
+   "en": "to become better",
+   "ex": "Your blood pressure can improve with exercise.",
+   "exvn": "Huyết áp của anh có thể tốt lên nhờ tập thể dục."
+  },
+  "level": {
+   "w": "level",
+   "p": "n",
+   "i": "ˈlevl",
+   "vn": "mức, nồng độ",
+   "en": "how high or low something is",
+   "ex": "Your sugar level is lower now.",
+   "exvn": "Mức đường huyết của anh bây giờ thấp hơn."
+  },
+  "medical history": {
+   "w": "medical history",
+   "p": "n",
+   "i": "ˈmedɪkl ˈhɪstri",
+   "vn": "tiền sử bệnh",
+   "en": "all the illnesses and treatments a person has had",
+   "ex": "I need to ask about your medical history.",
+   "exvn": "Tôi cần hỏi về tiền sử bệnh của anh."
+  },
+  "surgery": {
+   "w": "surgery",
+   "p": "n",
+   "i": "ˈsɜːdʒəri",
+   "vn": "phẫu thuật",
+   "en": "treatment where a doctor cuts the body to repair it",
+   "ex": "She has had heart surgery twice.",
+   "exvn": "Cô ấy đã phẫu thuật tim hai lần."
+  },
+  "diabetes": {
+   "w": "diabetes",
+   "p": "n",
+   "i": "ˌdaɪəˈbiːtiːz",
+   "vn": "bệnh tiểu đường",
+   "en": "an illness with too much sugar in the blood",
+   "ex": "My father has had diabetes for many years.",
+   "exvn": "Bố tôi bị tiểu đường nhiều năm rồi."
+  },
+  "smoker": {
+   "w": "smoker",
+   "p": "n",
+   "i": "ˈsməʊkə(r)",
+   "vn": "người hút thuốc",
+   "en": "a person who smokes cigarettes",
+   "ex": "Are you a smoker?",
+   "exvn": "Anh có hút thuốc không?"
+  },
+  "operation": {
+   "w": "operation",
+   "p": "n",
+   "i": "ˌɒpəˈreɪʃn",
+   "vn": "ca mổ",
+   "en": "a medical procedure in which a doctor cuts the body",
+   "ex": "He has never had an operation.",
+   "exvn": "Ông ấy chưa bao giờ phải mổ."
+  },
+  "medication": {
+   "w": "medication",
+   "p": "n",
+   "i": "ˌmedɪˈkeɪʃn",
+   "vn": "thuốc (đang dùng)",
+   "en": "medicine that a doctor gives you",
+   "ex": "Which medication are you taking now?",
+   "exvn": "Hiện giờ anh đang dùng thuốc gì?"
+  },
+  "treatment plan": {
+   "w": "treatment plan",
+   "p": "n",
+   "i": "ˈtriːtmənt plæn",
+   "vn": "kế hoạch điều trị",
+   "en": "a plan that says how a doctor will treat an illness",
+   "ex": "I will explain your treatment plan today.",
+   "exvn": "Hôm nay tôi sẽ giải thích kế hoạch điều trị của anh."
+  },
+  "lifestyle": {
+   "w": "lifestyle",
+   "p": "n",
+   "i": "ˈlaɪfstaɪl",
+   "vn": "lối sống",
+   "en": "the way a person lives, eats and works",
+   "ex": "A healthy lifestyle helps your heart.",
+   "exvn": "Lối sống lành mạnh tốt cho tim."
+  },
+  "exercise": {
+   "w": "exercise",
+   "p": "n",
+   "i": "ˈeksəsaɪz",
+   "vn": "tập thể dục",
+   "en": "physical activity that keeps the body strong",
+   "ex": "Do some exercise every day.",
+   "exvn": "Hãy tập thể dục mỗi ngày."
+  },
+  "diet": {
+   "w": "diet",
+   "p": "n",
+   "i": "ˈdaɪət",
+   "vn": "chế độ ăn",
+   "en": "the food that a person usually eats",
+   "ex": "You need a diet with less salt.",
+   "exvn": "Anh cần chế độ ăn ít muối hơn."
+  },
+  "follow-up": {
+   "w": "follow-up",
+   "p": "n",
+   "i": "ˈfɒləʊ ʌp",
+   "vn": "tái khám",
+   "en": "a later visit to check how the patient is",
+   "ex": "Please come back for a follow-up in a month.",
+   "exvn": "Một tháng nữa anh hãy quay lại tái khám nhé."
+  },
+  "prognosis": {
+   "w": "prognosis",
+   "p": "n",
+   "i": "prɒɡˈnəʊsɪs",
+   "vn": "tiên lượng",
+   "en": "what doctors think will happen with an illness",
+   "ex": "The prognosis is good for most patients.",
+   "exvn": "Tiên lượng tốt với phần lớn bệnh nhân."
+  }
+ }
 }
