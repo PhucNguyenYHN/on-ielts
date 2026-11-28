@@ -1,0 +1,249 @@
+{
+ "groups": [
+  {
+   "id": "giao-tiep",
+   "title": "Tiếng Anh y khoa giao tiếp",
+   "level": "A2–B1",
+   "items": [
+    {
+     "vid": "NA9u1s5I4wM",
+     "title": "5-Minute English Conversation Practice: At the Clinic (Going to the Doctor)",
+     "ch": "English Together",
+     "min": 3,
+     "note": "Hội thoại ngắn khám bệnh tại phòng khám, mẫu câu cơ bản",
+     "cc": true
+    },
+    {
+     "vid": "jFphqeei9Rc",
+     "title": "English Speaking Practice ✨ At the Doctor's Office (Slow and Clear)",
+     "ch": "English with Emma",
+     "min": 2,
+     "note": "Đối thoại ở phòng khám, giọng chậm và rõ",
+     "cc": true
+    },
+    {
+     "vid": "si0xI8Zt-x8",
+     "title": "Medical English: 33 questions to ask your patients when taking a history",
+     "ch": "MdLanguage",
+     "min": 10,
+     "note": "33 câu hỏi thường dùng khi khai thác bệnh sử",
+     "cc": true
+    },
+    {
+     "vid": "sVz503tDysg",
+     "title": "Medical English: Taking a Patient History - Family History",
+     "ch": "Melissa Avila",
+     "min": 7,
+     "note": "Hỏi tiền sử gia đình khi khai thác bệnh sử",
+     "cc": true
+    },
+    {
+     "vid": "If_VZg5X4rY",
+     "title": "Medical English: Taking a Patient History - How to Ask a Patient about Headaches and Pain OLD CARTS",
+     "ch": "Melissa Avila",
+     "min": 6,
+     "note": "Cách hỏi bệnh nhân về triệu chứng đau đầu",
+     "cc": true
+    },
+    {
+     "vid": "V11xPuTPnRw",
+     "title": "Medical English for Doctors: Syncope & Dizziness History Taking",
+     "ch": "MedicalEnglishPro",
+     "min": 6,
+     "note": "Khai thác bệnh sử ngất và chóng mặt",
+     "cc": true
+    },
+    {
+     "vid": "l4ffntWZHMA",
+     "title": "At The Hospital English Conversation | Learn English through Story Easily (With Health Vocabulary)",
+     "ch": "English Together",
+     "min": 3,
+     "note": "Hội thoại ở bệnh viện qua một câu chuyện ngắn",
+     "cc": true
+    },
+    {
+     "vid": "MnTVtE7MGWs",
+     "title": "The Questions Doctors Ask for a Complete Medical History",
+     "ch": "EnglishMedEd - Virginia Allum",
+     "min": 4,
+     "note": "Các câu hỏi bác sĩ dùng để khai thác bệnh sử đầy đủ",
+     "cc": true
+    },
+    {
+     "vid": "dSmLuQALsvg",
+     "title": "Chest Pain Diagnosis Explained to a Patient: Medical English for Doctors",
+     "ch": "MedicalEnglishPro",
+     "min": 7,
+     "note": "Bác sĩ giải thích chẩn đoán đau ngực cho bệnh nhân"
+    },
+    {
+     "vid": "nRpdjHk0mQg",
+     "title": "Doctor Visit English! Full 7-Min Lesson (Symptoms & Diagnosis)",
+     "ch": "English Bites",
+     "min": 7,
+     "note": "Bài học khám bệnh: mô tả triệu chứng và nghe chẩn đoán"
+    }
+   ]
+  },
+  {
+   "id": "giai-thich",
+   "title": "Giải thích bệnh tim cho bệnh nhân",
+   "level": "B1",
+   "items": [
+    {
+     "vid": "wOTS3ANQNa8",
+     "title": "What is heart failure with preserved ejection fraction?",
+     "ch": "British Heart Foundation",
+     "min": 3,
+     "note": "Suy tim phân suất tống máu bảo tồn là gì (BHF)",
+     "cc": true
+    },
+    {
+     "vid": "qWIxeqJ5IVs",
+     "title": "Cardiac ablation for atrial fibrillation – Heart care at Mayo Clinic",
+     "ch": "Mayo Clinic",
+     "min": 4,
+     "note": "Triệu chứng và đốt điện điều trị rung nhĩ (Mayo Clinic)",
+     "cc": true
+    },
+    {
+     "vid": "OK3KeAlqG3U",
+     "title": "Bernie’s Story: Heart Valve Replacement with TAVR",
+     "ch": "American Heart Association",
+     "min": 2,
+     "note": "Câu chuyện bệnh nhân thay van động mạch chủ qua da TAVR (AHA)",
+     "cc": true
+    },
+    {
+     "vid": "c8HjmEERv1k",
+     "title": "Can You Reverse Coronary Artery Disease?",
+     "ch": "Cleveland Clinic",
+     "min": 4,
+     "note": "Bệnh động mạch vành có đảo ngược được không (Cleveland Clinic)",
+     "cc": true
+    },
+    {
+     "vid": "6wGnLrLImto",
+     "title": "British Heart Foundation - Your guide to Angioplasty and Stents",
+     "ch": "British Heart Foundation",
+     "min": 5,
+     "note": "Hướng dẫn bệnh nhân về nong mạch vành và stent (BHF)"
+    },
+    {
+     "vid": "bw_Vv2WRG-A",
+     "title": "What is a heart attack",
+     "ch": "British Heart Foundation",
+     "min": 3,
+     "note": "Nhồi máu cơ tim là gì (BHF)"
+    },
+    {
+     "vid": "k9r4dydwnmY",
+     "title": "Angioplasty and Stenting Coronary Arteries",
+     "ch": "Cleveland Clinic",
+     "min": 2,
+     "note": "Nong và đặt stent động mạch vành (Cleveland Clinic)"
+    },
+    {
+     "vid": "t2zGhxTKVRI",
+     "title": "How Do You Place Coronary Stents?",
+     "ch": "Cleveland Clinic",
+     "min": 3,
+     "note": "Stent mạch vành được đặt như thế nào"
+    },
+    {
+     "vid": "k8xK88QKLnU",
+     "title": "Atrial Fibrillation Treatment Options",
+     "ch": "Mayo Clinic",
+     "min": 9,
+     "note": "Các lựa chọn điều trị rung nhĩ (Mayo Clinic)"
+    },
+    {
+     "vid": "wn7rCr9gtkY",
+     "title": "Heart Failure : Symptoms of heart failure",
+     "ch": "The Rotherham NHS Foundation Trust",
+     "min": 3,
+     "note": "Các triệu chứng của suy tim (NHS Rotherham)"
+    }
+   ]
+  },
+  {
+   "id": "bai-giang",
+   "title": "Bài giảng tim mạch can thiệp",
+   "level": "B1–B2",
+   "items": [
+    {
+     "vid": "zMeIfsV-928",
+     "title": "ACC 23: RENOVATE-COMPLEX-PCI: IVUS Vs OCT Optimisation in Complex PCI",
+     "ch": "Radcliffe Cardiology",
+     "min": 6,
+     "note": "Thử nghiệm RENOVATE-COMPLEX-PCI: IVUS so với OCT trong PCI phức tạp",
+     "cc": true
+    },
+    {
+     "vid": "TMp1L17LTes",
+     "title": "CRT 23: IVUS vs QCA-Guided PCI for Coronary Artery Stenosis: The OPTIMAL Trial",
+     "ch": "Radcliffe Cardiology",
+     "min": 6,
+     "note": "Thử nghiệm OPTIMAL: PCI dưới hướng dẫn IVUS so với QCA",
+     "cc": true
+    },
+    {
+     "vid": "G9f1vEMJwLE",
+     "title": "Guiding primary PCI using high-definition intravascular ultrasound - EuroPCR 2021",
+     "ch": "PCR",
+     "min": 5,
+     "note": "PCI thì đầu trong nhồi máu cơ tim cấp dưới hướng dẫn IVUS độ phân giải cao"
+    },
+    {
+     "vid": "OMWLJ-cBxgQ",
+     "title": "Instantaneous Wave-free Ratio versus Fractional Flow Reserve to Guide PCI",
+     "ch": "Radcliffe Cardiology",
+     "min": 5,
+     "note": "iFR so với FFR để hướng dẫn PCI"
+    },
+    {
+     "vid": "C58V_q2BIqg",
+     "title": "EuroPCR 25: Optical Coherence Tomography-Guided PCI in Acute Coronary Syndrome Patients",
+     "ch": "Radcliffe Cardiology",
+     "min": 4,
+     "note": "PCI dưới hướng dẫn OCT trong hội chứng vành cấp"
+    },
+    {
+     "vid": "o1jNz_U8aYU",
+     "title": "Optimising Outcomes in Left Main PCI",
+     "ch": "Radcliffe Cardiology",
+     "min": 7,
+     "note": "Tối ưu kết quả PCI thân chung"
+    },
+    {
+     "vid": "2BTlwnStdP8",
+     "title": "What does ORBITA CTO tell us about CTO PCI? - EuroPCR 2026",
+     "ch": "PCR",
+     "min": 7,
+     "note": "ORBITA-CTO nói gì về PCI tắc mạn tính"
+    },
+    {
+     "vid": "zDSkqeG3i60",
+     "title": "Use a step-by-step approach to antegrade chronic total occlusion",
+     "ch": "PCR",
+     "min": 7,
+     "note": "Cách tiếp cận từng bước CTO xuôi dòng"
+    },
+    {
+     "vid": "xCr1IN44BGg",
+     "title": "ESC TV Conversations: TAVI - the next 20 years: where will the journey take us (and how fast)?",
+     "ch": "European Society of Cardiology",
+     "min": 13,
+     "note": "TAVI 20 năm tới (ESC TV)"
+    },
+    {
+     "vid": "5tYxhUg-IBI",
+     "title": "TAVI-PCI at ESC 2026: When Should PCI Be Performed in TAVI?",
+     "ch": "Radcliffe Cardiology",
+     "min": 3,
+     "note": "Khi nào nên PCI trong bối cảnh TAVI (ESC 2026)"
+    }
+   ]
+  }
+ ]
+}

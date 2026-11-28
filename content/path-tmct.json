@@ -124,6 +124,118 @@
        "k": "s",
        "en": "The RCA arises from the right coronary cusp.",
        "vi": "Động mạch vành phải xuất phát từ xoang vành phải."
+      },
+      {
+       "k": "w",
+       "en": "circumflex",
+       "vi": "động mạch mũ",
+       "i": "ˈsɜːkəmfleks",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "diagonal",
+       "vi": "nhánh chéo",
+       "i": "daɪˈæɡənl",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "septal",
+       "vi": "thuộc vách",
+       "i": "ˈseptl",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "collateral",
+       "vi": "bàng hệ",
+       "i": "kəˈlætərəl",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "aorta",
+       "vi": "động mạch chủ",
+       "i": "eɪˈɔːtə",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "ventricle",
+       "vi": "tâm thất",
+       "i": "ˈventrɪkl",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "the left main trunk",
+       "vi": "thân chung động mạch vành trái"
+      },
+      {
+       "k": "p",
+       "en": "the first diagonal branch",
+       "vi": "nhánh chéo thứ nhất"
+      },
+      {
+       "k": "p",
+       "en": "a septal perforator",
+       "vi": "nhánh xuyên vách"
+      },
+      {
+       "k": "p",
+       "en": "the circumflex artery",
+       "vi": "động mạch mũ"
+      },
+      {
+       "k": "p",
+       "en": "the left coronary cusp",
+       "vi": "xoang vành trái"
+      },
+      {
+       "k": "p",
+       "en": "a short left main",
+       "vi": "thân chung ngắn"
+      },
+      {
+       "k": "s",
+       "en": "The left main arises from the left coronary cusp.",
+       "vi": "Thân chung xuất phát từ xoang vành trái."
+      },
+      {
+       "k": "s",
+       "en": "The circumflex runs in the left atrioventricular groove.",
+       "vi": "Động mạch mũ chạy trong rãnh nhĩ thất trái."
+      },
+      {
+       "k": "s",
+       "en": "The first diagonal branch arises from the proximal LAD.",
+       "vi": "Nhánh chéo thứ nhất xuất phát từ đoạn gần LAD."
+      },
+      {
+       "k": "s",
+       "en": "Septal branches supply the interventricular septum.",
+       "vi": "Các nhánh vách cấp máu cho vách liên thất."
+      },
+      {
+       "k": "s",
+       "en": "The RCA runs in the right atrioventricular groove.",
+       "vi": "Động mạch vành phải chạy trong rãnh nhĩ thất phải."
+      },
+      {
+       "k": "s",
+       "en": "Collateral vessels can connect the LAD and the RCA.",
+       "vi": "Các mạch bàng hệ có thể nối LAD và động mạch vành phải."
+      },
+      {
+       "k": "s",
+       "en": "Both coronary arteries arise from the aorta.",
+       "vi": "Cả hai động mạch vành đều xuất phát từ động mạch chủ."
+      },
+      {
+       "k": "s",
+       "en": "The left main is short in this patient.",
+       "vi": "Thân chung của bệnh nhân này ngắn."
       }
      ]
     },
@@ -212,6 +324,118 @@
        "k": "s",
        "en": "The obtuse marginal supplies the lateral wall.",
        "vi": "Nhánh bờ tù cấp máu cho thành bên."
+      },
+      {
+       "k": "w",
+       "en": "apex",
+       "vi": "mỏm tim",
+       "i": "ˈeɪpeks",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "obtuse",
+       "vi": "tù",
+       "i": "əbˈtjuːs",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "marginal",
+       "vi": "thuộc bờ",
+       "i": "ˈmɑːdʒɪnl",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "posterior",
+       "vi": "sau",
+       "i": "pɒˈstɪəriə",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "anterior",
+       "vi": "trước",
+       "i": "ænˈtɪəriə",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "interventricular",
+       "vi": "liên thất",
+       "i": "ˌɪntəvenˈtrɪkjʊlə",
+       "p": "tính từ"
+      },
+      {
+       "k": "p",
+       "en": "the apical LAD",
+       "vi": "đoạn mỏm của LAD"
+      },
+      {
+       "k": "p",
+       "en": "an obtuse marginal branch",
+       "vi": "nhánh bờ tù"
+      },
+      {
+       "k": "p",
+       "en": "a posterior descending artery",
+       "vi": "động mạch liên thất sau"
+      },
+      {
+       "k": "p",
+       "en": "the anterior interventricular groove",
+       "vi": "rãnh liên thất trước"
+      },
+      {
+       "k": "p",
+       "en": "a codominant system",
+       "vi": "hệ cân bằng"
+      },
+      {
+       "k": "p",
+       "en": "a ramus intermedius",
+       "vi": "nhánh trung gian"
+      },
+      {
+       "k": "s",
+       "en": "The posterior descending artery comes from the distal RCA.",
+       "vi": "Động mạch liên thất sau xuất phát từ đoạn xa động mạch vành phải."
+      },
+      {
+       "k": "s",
+       "en": "The ramus intermedius arises between the LAD and the circumflex.",
+       "vi": "Nhánh trung gian xuất phát giữa LAD và động mạch mũ."
+      },
+      {
+       "k": "s",
+       "en": "In a left-dominant system, the circumflex gives off the PDA.",
+       "vi": "Ở hệ ưu thế trái, động mạch mũ cho nhánh liên thất sau."
+      },
+      {
+       "k": "s",
+       "en": "The LAD runs in the anterior interventricular groove towards the apex.",
+       "vi": "LAD chạy trong rãnh liên thất trước về phía mỏm tim."
+      },
+      {
+       "k": "s",
+       "en": "Is the second obtuse marginal large enough to stent?",
+       "vi": "Nhánh bờ tù thứ hai có đủ lớn để đặt stent không?"
+      },
+      {
+       "k": "s",
+       "en": "The marginal branches supply the lateral wall of the left ventricle.",
+       "vi": "Các nhánh bờ cấp máu cho thành bên thất trái."
+      },
+      {
+       "k": "s",
+       "en": "The mid RCA gives off the acute marginal branch.",
+       "vi": "Đoạn giữa động mạch vành phải cho nhánh bờ nhọn."
+      },
+      {
+       "k": "s",
+       "en": "The inferior wall is supplied by the PDA.",
+       "vi": "Thành dưới được cấp máu bởi động mạch liên thất sau."
       }
      ]
     },
@@ -475,6 +699,118 @@
        "k": "s",
        "en": "Please keep your wrist still.",
        "vi": "Xin giữ yên cổ tay."
+      },
+      {
+       "k": "w",
+       "en": "femoral",
+       "vi": "thuộc động mạch đùi",
+       "i": "ˈfemərəl",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "radial",
+       "vi": "thuộc động mạch quay",
+       "i": "ˈreɪdiəl",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "sheath",
+       "vi": "sheath (ống dẫn vào mạch)",
+       "i": "ʃiːθ",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "contrast",
+       "vi": "thuốc cản quang",
+       "i": "ˈkɒntrɑːst",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "haematoma",
+       "vi": "khối máu tụ",
+       "i": "ˌhiːməˈtəʊmə",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "closure",
+       "vi": "sự đóng (mạch)",
+       "i": "ˈkləʊʒə",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a femoral approach",
+       "vi": "đường vào động mạch đùi"
+      },
+      {
+       "k": "p",
+       "en": "a radial approach",
+       "vi": "đường vào động mạch quay"
+      },
+      {
+       "k": "p",
+       "en": "the puncture site",
+       "vi": "vị trí chọc mạch"
+      },
+      {
+       "k": "p",
+       "en": "a diagnostic catheter",
+       "vi": "ống thông chẩn đoán"
+      },
+      {
+       "k": "p",
+       "en": "a guiding catheter",
+       "vi": "ống thông can thiệp (guiding)"
+      },
+      {
+       "k": "p",
+       "en": "access site bleeding",
+       "vi": "chảy máu tại vị trí đường vào"
+      },
+      {
+       "k": "s",
+       "en": "The femoral approach carries a higher risk of bleeding.",
+       "vi": "Đường đùi có nguy cơ chảy máu cao hơn."
+      },
+      {
+       "k": "s",
+       "en": "We will puncture the radial artery under local anaesthetic.",
+       "vi": "Chúng tôi sẽ chọc động mạch quay sau khi gây tê tại chỗ."
+      },
+      {
+       "k": "s",
+       "en": "The sheath is secured to the skin with a stitch.",
+       "vi": "Sheath được cố định vào da bằng một mũi chỉ."
+      },
+      {
+       "k": "s",
+       "en": "Check the puncture site for a haematoma.",
+       "vi": "Kiểm tra vị trí chọc xem có khối máu tụ không."
+      },
+      {
+       "k": "s",
+       "en": "The guiding catheter is engaged in the left main.",
+       "vi": "Ống thông can thiệp đã vào lỗ thân chung."
+      },
+      {
+       "k": "s",
+       "en": "The closure device was deployed without complications.",
+       "vi": "Dụng cụ đóng mạch đã được triển khai, không có biến chứng."
+      },
+      {
+       "k": "s",
+       "en": "Contrast is injected through the diagnostic catheter.",
+       "vi": "Thuốc cản quang được bơm qua ống thông chẩn đoán."
+      },
+      {
+       "k": "s",
+       "en": "We reduce radiation by using a low frame rate.",
+       "vi": "Chúng tôi giảm bức xạ bằng cách dùng tốc độ khung hình thấp."
       }
      ]
     },
@@ -563,6 +899,118 @@
        "k": "s",
        "en": "We will close the groin with a closure device.",
        "vi": "Chúng tôi sẽ đóng bẹn bằng dụng cụ đóng mạch."
+      },
+      {
+       "k": "w",
+       "en": "groin",
+       "vi": "bẹn",
+       "i": "ɡrɔɪn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "wrist",
+       "vi": "cổ tay",
+       "i": "rɪst",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "saline",
+       "vi": "nước muối sinh lý",
+       "i": "ˈseɪlaɪn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "anaesthetic",
+       "vi": "thuốc tê",
+       "i": "ˌænəsˈθetɪk",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "advance",
+       "vi": "đẩy tiến lên",
+       "i": "ədˈvɑːns",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "pressure",
+       "vi": "áp lực",
+       "i": "ˈpreʃə",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "numb the skin",
+       "vi": "gây tê da"
+      },
+      {
+       "k": "p",
+       "en": "a little more pressure",
+       "vi": "thêm chút áp lực"
+      },
+      {
+       "k": "p",
+       "en": "advance the wire",
+       "vi": "đẩy dây dẫn tiến lên"
+      },
+      {
+       "k": "p",
+       "en": "a pressure dressing",
+       "vi": "băng ép"
+      },
+      {
+       "k": "p",
+       "en": "local anaesthetic",
+       "vi": "thuốc tê tại chỗ"
+      },
+      {
+       "k": "p",
+       "en": "check the pulse",
+       "vi": "kiểm tra mạch"
+      },
+      {
+       "k": "s",
+       "en": "I will numb the skin first, so you may feel a small sting.",
+       "vi": "Tôi sẽ gây tê da trước nên bác có thể thấy hơi châm một chút."
+      },
+      {
+       "k": "s",
+       "en": "Advance the wire gently under fluoroscopy.",
+       "vi": "Đẩy dây dẫn nhẹ nhàng dưới màn huỳnh quang."
+      },
+      {
+       "k": "s",
+       "en": "Please tell me if you feel any chest pain.",
+       "vi": "Nếu thấy đau ngực, bác báo cho tôi biết nhé."
+      },
+      {
+       "k": "s",
+       "en": "Can you check the radial pulse after the procedure?",
+       "vi": "Anh kiểm tra mạch quay sau thủ thuật được không?"
+      },
+      {
+       "k": "s",
+       "en": "Hold the pressure on the groin for ten minutes.",
+       "vi": "Giữ ép vùng bẹn trong mười phút."
+      },
+      {
+       "k": "s",
+       "en": "Please press the call button if your wrist is swollen.",
+       "vi": "Nếu cổ tay sưng, bác bấm nút gọi nhé."
+      },
+      {
+       "k": "s",
+       "en": "Withdraw the wire slowly and keep the sheath in place.",
+       "vi": "Rút dây dẫn từ từ và giữ nguyên sheath."
+      },
+      {
+       "k": "s",
+       "en": "The anaesthetic needs a minute to work.",
+       "vi": "Thuốc tê cần khoảng một phút mới có tác dụng."
       }
      ]
     },
@@ -833,6 +1281,118 @@
        "k": "s",
        "en": "There is TIMI 2 flow in the distal vessel.",
        "vi": "Có dòng chảy TIMI 2 ở đoạn xa của mạch."
+      },
+      {
+       "k": "w",
+       "en": "stenosis",
+       "vi": "chỗ hẹp, hẹp mạch",
+       "i": "stəˈnəʊsɪs",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "occlusion",
+       "vi": "tắc mạch",
+       "i": "əˈkluːʒn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "thrombus",
+       "vi": "huyết khối",
+       "i": "ˈθrɒmbəs",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "plaque",
+       "vi": "mảng xơ vữa",
+       "i": "plɑːk",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "diffuse",
+       "vi": "lan tỏa",
+       "i": "dɪˈfjuːs",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "focal",
+       "vi": "khu trú",
+       "i": "ˈfəʊkl",
+       "p": "tính từ"
+      },
+      {
+       "k": "p",
+       "en": "a focal stenosis",
+       "vi": "chỗ hẹp khu trú"
+      },
+      {
+       "k": "p",
+       "en": "diffuse disease",
+       "vi": "bệnh lan tỏa"
+      },
+      {
+       "k": "p",
+       "en": "a total occlusion",
+       "vi": "tắc hoàn toàn"
+      },
+      {
+       "k": "p",
+       "en": "a chronic total occlusion",
+       "vi": "tắc mạn tính hoàn toàn"
+      },
+      {
+       "k": "p",
+       "en": "a thrombotic lesion",
+       "vi": "tổn thương có huyết khối"
+      },
+      {
+       "k": "p",
+       "en": "an atherosclerotic plaque",
+       "vi": "mảng xơ vữa"
+      },
+      {
+       "k": "s",
+       "en": "There is a focal stenosis in the mid LAD.",
+       "vi": "Có một chỗ hẹp khu trú ở đoạn giữa LAD."
+      },
+      {
+       "k": "s",
+       "en": "The right coronary artery is totally occluded.",
+       "vi": "Động mạch vành phải bị tắc hoàn toàn."
+      },
+      {
+       "k": "s",
+       "en": "A filling defect suggests a thrombus in the vessel.",
+       "vi": "Khuyết thuốc gợi ý có huyết khối trong mạch."
+      },
+      {
+       "k": "s",
+       "en": "The disease is diffuse and involves the whole vessel.",
+       "vi": "Bệnh lan tỏa và liên quan toàn bộ mạch."
+      },
+      {
+       "k": "s",
+       "en": "The occlusion is chronic, with collaterals from the left side.",
+       "vi": "Tắc mạn tính, có bàng hệ từ bên trái."
+      },
+      {
+       "k": "s",
+       "en": "This is a significant stenosis in the proximal circumflex.",
+       "vi": "Đây là chỗ hẹp có ý nghĩa ở đoạn gần động mạch mũ."
+      },
+      {
+       "k": "s",
+       "en": "The lesion is long and severely calcified.",
+       "vi": "Tổn thương dài và vôi hóa nặng."
+      },
+      {
+       "k": "s",
+       "en": "The caudal view shows the left main bifurcation well.",
+       "vi": "Góc chụp hướng chân cho thấy rõ chỗ chia đôi thân chung."
       }
      ]
     },
@@ -921,6 +1481,118 @@
        "k": "s",
        "en": "The stent is well apposed.",
        "vi": "Stent áp sát thành mạch tốt."
+      },
+      {
+       "k": "w",
+       "en": "projection",
+       "vi": "góc chụp, hướng chiếu",
+       "i": "prəˈdʒekʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "angulation",
+       "vi": "độ nghiêng của góc chụp",
+       "i": "ˌæŋɡjuˈleɪʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "diameter",
+       "vi": "đường kính",
+       "i": "daɪˈæmɪtə",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "reference",
+       "vi": "tham chiếu",
+       "i": "ˈrefrəns",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "visualise",
+       "vi": "quan sát rõ",
+       "i": "ˈvɪʒuəlaɪz",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "obscure",
+       "vi": "che khuất",
+       "i": "əbˈskjʊə",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "a standard projection",
+       "vi": "góc chụp chuẩn"
+      },
+      {
+       "k": "p",
+       "en": "the reference diameter",
+       "vi": "đường kính mạch tham chiếu"
+      },
+      {
+       "k": "p",
+       "en": "change the angulation",
+       "vi": "đổi độ nghiêng góc chụp"
+      },
+      {
+       "k": "p",
+       "en": "obscure the lesion",
+       "vi": "che khuất tổn thương"
+      },
+      {
+       "k": "p",
+       "en": "a spider view",
+       "vi": "góc chụp spider"
+      },
+      {
+       "k": "p",
+       "en": "a different projection",
+       "vi": "một góc chụp khác"
+      },
+      {
+       "k": "s",
+       "en": "Let us change the angulation to open the bifurcation.",
+       "vi": "Ta đổi độ nghiêng để mở rõ chỗ chia nhánh."
+      },
+      {
+       "k": "s",
+       "en": "The reference diameter of the vessel is three millimetres.",
+       "vi": "Đường kính mạch tham chiếu là ba milimét."
+      },
+      {
+       "k": "s",
+       "en": "Another vessel obscures the lesion in this projection.",
+       "vi": "Một mạch khác che khuất tổn thương ở góc chụp này."
+      },
+      {
+       "k": "s",
+       "en": "We need a different projection to visualise the origin.",
+       "vi": "Chúng ta cần một góc chụp khác để thấy rõ chỗ xuất phát."
+      },
+      {
+       "k": "s",
+       "en": "Can you inject again in the spider view?",
+       "vi": "Anh bơm thuốc lại ở góc spider được không?"
+      },
+      {
+       "k": "s",
+       "en": "Is the lesion visible in both projections?",
+       "vi": "Tổn thương có thấy được ở cả hai góc chụp không?"
+      },
+      {
+       "k": "s",
+       "en": "The proximal LAD is clearly visualised in the RAO cranial view.",
+       "vi": "Đoạn gần LAD thấy rõ ở góc chếch phải hướng đầu."
+      },
+      {
+       "k": "s",
+       "en": "Please move the table a little to the left.",
+       "vi": "Làm ơn dịch bàn sang trái một chút."
       }
      ]
     },
@@ -1180,6 +1852,118 @@
        "k": "s",
        "en": "There is no residual stenosis.",
        "vi": "Không còn hẹp tồn lưu."
+      },
+      {
+       "k": "w",
+       "en": "dilatation",
+       "vi": "sự nong",
+       "i": "ˌdaɪləˈteɪʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "strut",
+       "vi": "thanh đỡ stent",
+       "i": "strʌt",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "recoil",
+       "vi": "co hồi",
+       "i": "ˈriːkɔɪl",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "dissection",
+       "vi": "bóc tách",
+       "i": "dɪˈsekʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "deliver",
+       "vi": "đưa (stent) đến vị trí",
+       "i": "dɪˈlɪvə",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "restenosis",
+       "vi": "tái hẹp",
+       "i": "ˌriːstəˈnəʊsɪs",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a drug-eluting stent",
+       "vi": "stent phủ thuốc"
+      },
+      {
+       "k": "p",
+       "en": "a bare-metal stent",
+       "vi": "stent kim loại trần"
+      },
+      {
+       "k": "p",
+       "en": "a non-compliant balloon",
+       "vi": "bóng không giãn nở"
+      },
+      {
+       "k": "p",
+       "en": "stent strut coverage",
+       "vi": "sự phủ của thanh đỡ stent"
+      },
+      {
+       "k": "p",
+       "en": "acute elastic recoil",
+       "vi": "co hồi đàn hồi cấp"
+      },
+      {
+       "k": "p",
+       "en": "in-stent restenosis",
+       "vi": "tái hẹp trong stent"
+      },
+      {
+       "k": "s",
+       "en": "A drug-eluting stent lowers the risk of restenosis.",
+       "vi": "Stent phủ thuốc làm giảm nguy cơ tái hẹp."
+      },
+      {
+       "k": "s",
+       "en": "The balloon is deflated and withdrawn from the vessel.",
+       "vi": "Bóng được xả hơi và rút ra khỏi mạch."
+      },
+      {
+       "k": "s",
+       "en": "A non-compliant balloon expands the stent more evenly.",
+       "vi": "Bóng không giãn nở giúp stent nở đều hơn."
+      },
+      {
+       "k": "s",
+       "en": "A dissection after balloon dilatation may need an extra stent.",
+       "vi": "Bóc tách sau nong bóng có thể cần thêm một stent."
+      },
+      {
+       "k": "s",
+       "en": "The stent was delivered over the guidewire to the lesion.",
+       "vi": "Stent được đưa theo dây dẫn đến tổn thương."
+      },
+      {
+       "k": "s",
+       "en": "Elastic recoil can reduce the lumen after balloon inflation.",
+       "vi": "Co hồi đàn hồi có thể làm hẹp lòng mạch sau khi bơm bóng."
+      },
+      {
+       "k": "s",
+       "en": "Stent struts should be fully expanded against the vessel wall.",
+       "vi": "Các thanh đỡ stent phải nở hết, áp sát thành mạch."
+      },
+      {
+       "k": "s",
+       "en": "The patient has in-stent restenosis in the proximal LAD.",
+       "vi": "Bệnh nhân bị tái hẹp trong stent ở đoạn gần LAD."
       }
      ]
     },
@@ -1268,6 +2052,118 @@
        "k": "s",
        "en": "The final angiogram shows TIMI 3 flow and no residual stenosis.",
        "vi": "Chụp mạch cuối cho thấy dòng chảy TIMI 3 và không còn hẹp tồn lưu."
+      },
+      {
+       "k": "w",
+       "en": "carina",
+       "vi": "carina (chỗ chia nhánh)",
+       "i": "kəˈriːnə",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "ostium",
+       "vi": "lỗ xuất phát",
+       "i": "ˈɒstiəm",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "rewire",
+       "vi": "đưa dây lại",
+       "i": "ˌriːˈwaɪə",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "jailed",
+       "vi": "bị stent đè (nhánh bên)",
+       "i": "dʒeɪld",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "expand",
+       "vi": "nở ra",
+       "i": "ɪkˈspænd",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "retrieve",
+       "vi": "thu hồi",
+       "i": "rɪˈtriːv",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "the carina of the bifurcation",
+       "vi": "carina của chỗ chia nhánh"
+      },
+      {
+       "k": "p",
+       "en": "a jailed side branch",
+       "vi": "nhánh bên bị stent đè"
+      },
+      {
+       "k": "p",
+       "en": "rewire the side branch",
+       "vi": "đưa dây lại vào nhánh bên"
+      },
+      {
+       "k": "p",
+       "en": "the ostium of the diagonal",
+       "vi": "lỗ xuất phát của nhánh chéo"
+      },
+      {
+       "k": "p",
+       "en": "retrieve the wire",
+       "vi": "thu hồi dây dẫn"
+      },
+      {
+       "k": "p",
+       "en": "expand the stent fully",
+       "vi": "nong stent nở hoàn toàn"
+      },
+      {
+       "k": "s",
+       "en": "The diagonal is jailed, so we need to rewire it through the struts.",
+       "vi": "Nhánh chéo bị stent đè nên phải đưa dây lại qua thanh đỡ."
+      },
+      {
+       "k": "s",
+       "en": "Let us cross the struts with a soft wire and dilate the ostium.",
+       "vi": "Ta đưa dây mềm qua thanh đỡ rồi nong lỗ xuất phát."
+      },
+      {
+       "k": "s",
+       "en": "Please retrieve the balloon before the final angiogram.",
+       "vi": "Làm ơn thu hồi bóng trước khi chụp mạch cuối."
+      },
+      {
+       "k": "s",
+       "en": "Watch for carina shift after the main branch stent.",
+       "vi": "Chú ý hiện tượng dịch chuyển carina sau khi đặt stent nhánh chính."
+      },
+      {
+       "k": "s",
+       "en": "The stent did not expand fully, so we must optimise it.",
+       "vi": "Stent chưa nở hết nên phải tối ưu hoá."
+      },
+      {
+       "k": "s",
+       "en": "Can you hold the guide steady while I advance the stent?",
+       "vi": "Anh giữ guiding thật vững khi tôi đẩy stent nhé?"
+      },
+      {
+       "k": "s",
+       "en": "Be careful not to pull the stent off the balloon.",
+       "vi": "Cẩn thận đừng làm tuột stent khỏi bóng."
+      },
+      {
+       "k": "s",
+       "en": "The side branch is open with TIMI 3 flow after rewiring.",
+       "vi": "Nhánh bên thông, dòng chảy TIMI 3 sau khi đưa dây lại."
       }
      ]
     },
@@ -1525,6 +2421,118 @@
        "k": "s",
        "en": "IVUS will help us choose the stent size.",
        "vi": "IVUS sẽ giúp chúng ta chọn kích cỡ stent."
+      },
+      {
+       "k": "w",
+       "en": "adenosine",
+       "vi": "adenosine",
+       "i": "əˈdenəsiːn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "gradient",
+       "vi": "chênh áp",
+       "i": "ˈɡreɪdiənt",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "ratio",
+       "vi": "tỷ số",
+       "i": "ˈreɪʃiəʊ",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "vasodilator",
+       "vi": "thuốc giãn mạch",
+       "i": "ˌveɪzəʊdaɪˈleɪtə",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "transducer",
+       "vi": "đầu dò áp lực",
+       "i": "trænzˈdjuːsə",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "pullback",
+       "vi": "đường kéo lùi",
+       "i": "ˈpʊlbæk",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a pressure wire",
+       "vi": "dây đo áp lực"
+      },
+      {
+       "k": "p",
+       "en": "the resting gradient",
+       "vi": "chênh áp lúc nghỉ"
+      },
+      {
+       "k": "p",
+       "en": "a pressure ratio",
+       "vi": "tỷ số áp lực"
+      },
+      {
+       "k": "p",
+       "en": "give a vasodilator",
+       "vi": "dùng thuốc giãn mạch"
+      },
+      {
+       "k": "p",
+       "en": "the pullback curve",
+       "vi": "đường ghi khi kéo lùi"
+      },
+      {
+       "k": "p",
+       "en": "a focal pressure drop",
+       "vi": "sụt áp khu trú"
+      },
+      {
+       "k": "s",
+       "en": "The pressure wire is positioned beyond the stenosis.",
+       "vi": "Dây đo áp lực được đặt ở phía sau chỗ hẹp."
+      },
+      {
+       "k": "s",
+       "en": "A low ratio means the lesion limits blood flow.",
+       "vi": "Tỷ số thấp nghĩa là tổn thương làm hạn chế lưu lượng máu."
+      },
+      {
+       "k": "s",
+       "en": "The pressure transducer must be zeroed before we start.",
+       "vi": "Phải chỉnh đầu dò áp lực về 0 trước khi bắt đầu."
+      },
+      {
+       "k": "s",
+       "en": "Adenosine causes maximal vasodilatation of the microvessels.",
+       "vi": "Adenosine gây giãn tối đa các vi mạch."
+      },
+      {
+       "k": "s",
+       "en": "The pullback shows a focal pressure drop across the proximal lesion.",
+       "vi": "Đường kéo lùi cho thấy sụt áp khu trú qua tổn thương đoạn gần."
+      },
+      {
+       "k": "s",
+       "en": "The iFR is measured at rest without any vasodilator.",
+       "vi": "iFR được đo lúc nghỉ, không dùng thuốc giãn mạch."
+      },
+      {
+       "k": "s",
+       "en": "A gradient across the lesion suggests it is significant.",
+       "vi": "Có chênh áp qua tổn thương gợi ý tổn thương có ý nghĩa."
+      },
+      {
+       "k": "s",
+       "en": "This stenosis is intermediate, so we will measure the FFR first.",
+       "vi": "Chỗ hẹp này ở mức trung bình nên ta đo FFR trước."
       }
      ]
     },
@@ -1613,6 +2621,118 @@
        "k": "s",
        "en": "The minimal lumen area is small, but the plaque burden is not high.",
        "vi": "Diện tích lòng mạch tối thiểu nhỏ nhưng gánh nặng mảng xơ vữa không cao."
+      },
+      {
+       "k": "w",
+       "en": "malapposition",
+       "vi": "áp sát không tốt (của stent)",
+       "i": "ˌmælæpəˈzɪʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "artefact",
+       "vi": "nhiễu ảnh",
+       "i": "ˈɑːtɪfækt",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "calcium",
+       "vi": "canxi, vôi",
+       "i": "ˈkælsiəm",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "image",
+       "vi": "hình ảnh",
+       "i": "ˈɪmɪdʒ",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "interpret",
+       "vi": "đọc, diễn giải",
+       "i": "ɪnˈtɜːprɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "resolution",
+       "vi": "độ phân giải",
+       "i": "ˌrezəˈluːʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "stent malapposition",
+       "vi": "stent áp sát không tốt"
+      },
+      {
+       "k": "p",
+       "en": "an imaging artefact",
+       "vi": "nhiễu ảnh"
+      },
+      {
+       "k": "p",
+       "en": "a calcified plaque",
+       "vi": "mảng vôi hóa"
+      },
+      {
+       "k": "p",
+       "en": "interpret the image",
+       "vi": "đọc hình ảnh"
+      },
+      {
+       "k": "p",
+       "en": "image resolution",
+       "vi": "độ phân giải hình ảnh"
+      },
+      {
+       "k": "p",
+       "en": "the minimal stent area",
+       "vi": "diện tích stent tối thiểu"
+      },
+      {
+       "k": "s",
+       "en": "OCT has a higher resolution than IVUS.",
+       "vi": "OCT có độ phân giải cao hơn IVUS."
+      },
+      {
+       "k": "s",
+       "en": "There is malapposition at the proximal edge of the stent.",
+       "vi": "Có stent áp sát không tốt ở bờ gần của stent."
+      },
+      {
+       "k": "s",
+       "en": "Heavy calcium produces an acoustic shadow on the IVUS image.",
+       "vi": "Vôi nhiều tạo bóng cản âm trên hình IVUS."
+      },
+      {
+       "k": "s",
+       "en": "This is an artefact, not a real dissection.",
+       "vi": "Đây là nhiễu ảnh, không phải bóc tách thật."
+      },
+      {
+       "k": "s",
+       "en": "Let us interpret the image together before we decide.",
+       "vi": "Ta cùng đọc hình ảnh trước khi quyết định."
+      },
+      {
+       "k": "s",
+       "en": "The minimal stent area is adequate and the stent is fully expanded.",
+       "vi": "Diện tích stent tối thiểu đủ và stent đã nở hoàn toàn."
+      },
+      {
+       "k": "s",
+       "en": "The image shows a lipid-rich plaque with a thin fibrous cap.",
+       "vi": "Hình ảnh cho thấy mảng giàu lipid với vỏ xơ mỏng."
+      },
+      {
+       "k": "s",
+       "en": "Contrast must clear the blood from the lumen for OCT.",
+       "vi": "Với OCT, thuốc cản quang phải đẩy sạch máu khỏi lòng mạch."
       }
      ]
     },
@@ -1874,6 +2994,118 @@
        "k": "s",
        "en": "Nitroglycerin relieves coronary spasm.",
        "vi": "Nitroglycerin làm giảm co thắt mạch vành."
+      },
+      {
+       "k": "w",
+       "en": "clopidogrel",
+       "vi": "clopidogrel",
+       "i": "kləˈpɪdəɡrel",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "ticagrelor",
+       "vi": "ticagrelor",
+       "i": "tɪˈkæɡrəlɔː",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "aspirin",
+       "vi": "aspirin",
+       "i": "ˈæsprɪn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "inhibitor",
+       "vi": "thuốc ức chế",
+       "i": "ɪnˈhɪbɪtə",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "infusion",
+       "vi": "truyền (tĩnh mạch)",
+       "i": "ɪnˈfjuːʒn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "haemorrhage",
+       "vi": "xuất huyết",
+       "i": "ˈhemərɪdʒ",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "an antiplatelet agent",
+       "vi": "một thuốc chống kết tập tiểu cầu"
+      },
+      {
+       "k": "p",
+       "en": "dual antiplatelet therapy",
+       "vi": "điều trị kháng kết tập tiểu cầu kép"
+      },
+      {
+       "k": "p",
+       "en": "an oral anticoagulant",
+       "vi": "một thuốc chống đông đường uống"
+      },
+      {
+       "k": "p",
+       "en": "a bleeding complication",
+       "vi": "một biến chứng chảy máu"
+      },
+      {
+       "k": "p",
+       "en": "gastrointestinal bleeding",
+       "vi": "chảy máu tiêu hóa"
+      },
+      {
+       "k": "p",
+       "en": "an intravenous infusion",
+       "vi": "truyền tĩnh mạch"
+      },
+      {
+       "k": "s",
+       "en": "Clopidogrel is a P2Y12 inhibitor.",
+       "vi": "Clopidogrel là một thuốc ức chế P2Y12."
+      },
+      {
+       "k": "s",
+       "en": "Ticagrelor acts faster than clopidogrel.",
+       "vi": "Ticagrelor tác dụng nhanh hơn clopidogrel."
+      },
+      {
+       "k": "s",
+       "en": "Aspirin should be continued after the stent.",
+       "vi": "Nên tiếp tục aspirin sau khi đặt stent."
+      },
+      {
+       "k": "s",
+       "en": "A major haemorrhage is a serious complication of DAPT.",
+       "vi": "Xuất huyết nặng là một biến chứng nghiêm trọng của DAPT."
+      },
+      {
+       "k": "s",
+       "en": "The infusion is stopped when the procedure ends.",
+       "vi": "Truyền thuốc được ngưng khi thủ thuật kết thúc."
+      },
+      {
+       "k": "s",
+       "en": "An antiplatelet agent prevents the platelets from clumping together.",
+       "vi": "Thuốc chống kết tập tiểu cầu ngăn tiểu cầu dính vào nhau."
+      },
+      {
+       "k": "s",
+       "en": "Dual antiplatelet therapy lowers the risk of stent thrombosis.",
+       "vi": "Kháng kết tập tiểu cầu kép làm giảm nguy cơ huyết khối stent."
+      },
+      {
+       "k": "s",
+       "en": "Gastrointestinal bleeding can occur on an oral anticoagulant.",
+       "vi": "Chảy máu tiêu hóa có thể xảy ra khi dùng thuốc chống đông đường uống."
       }
      ]
     },
@@ -1962,6 +3194,118 @@
        "k": "s",
        "en": "Please do not stop your DAPT without asking me first.",
        "vi": "Anh đừng tự ngưng DAPT khi chưa hỏi tôi nhé."
+      },
+      {
+       "k": "w",
+       "en": "allergy",
+       "vi": "dị ứng",
+       "i": "ˈælədʒi",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "dose",
+       "vi": "liều",
+       "i": "dəʊs",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "renal",
+       "vi": "thuộc thận",
+       "i": "ˈriːnl",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "flush",
+       "vi": "bơm rửa",
+       "i": "flʌʃ",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "contrast",
+       "vi": "thuốc cản quang",
+       "i": "ˈkɒntrɑːst",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "sheath",
+       "vi": "ống mở đường vào (sheath)",
+       "i": "ʃiːθ",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "any known allergies",
+       "vi": "có dị ứng nào đã biết không"
+      },
+      {
+       "k": "p",
+       "en": "hold the metformin",
+       "vi": "tạm ngưng metformin"
+      },
+      {
+       "k": "p",
+       "en": "flush the sheath",
+       "vi": "bơm rửa sheath"
+      },
+      {
+       "k": "p",
+       "en": "remove the sheath",
+       "vi": "rút sheath"
+      },
+      {
+       "k": "p",
+       "en": "a contrast allergy",
+       "vi": "dị ứng thuốc cản quang"
+      },
+      {
+       "k": "p",
+       "en": "poor renal function",
+       "vi": "chức năng thận kém"
+      },
+      {
+       "k": "s",
+       "en": "Does he have any allergy to contrast?",
+       "vi": "Ông ấy có dị ứng thuốc cản quang không?"
+      },
+      {
+       "k": "s",
+       "en": "Please flush the sheath with saline.",
+       "vi": "Làm ơn bơm rửa sheath bằng nước muối."
+      },
+      {
+       "k": "s",
+       "en": "His renal function is poor, so we will limit the contrast.",
+       "vi": "Chức năng thận của ông ấy kém nên chúng tôi sẽ hạn chế thuốc cản quang."
+      },
+      {
+       "k": "s",
+       "en": "We will remove the sheath when the ACT is low enough.",
+       "vi": "Chúng tôi sẽ rút sheath khi ACT đã đủ thấp."
+      },
+      {
+       "k": "s",
+       "en": "Let us double-check the dose with the nurse.",
+       "vi": "Mình kiểm tra lại liều với điều dưỡng nhé."
+      },
+      {
+       "k": "s",
+       "en": "Has she stopped the metformin before the procedure?",
+       "vi": "Chị ấy đã ngưng metformin trước thủ thuật chưa?"
+      },
+      {
+       "k": "s",
+       "en": "Please tell me if the patient has any bleeding.",
+       "vi": "Báo tôi nếu bệnh nhân có chảy máu."
+      },
+      {
+       "k": "s",
+       "en": "The infusion is running and the patient is stable.",
+       "vi": "Đang truyền thuốc và bệnh nhân ổn định."
       }
      ]
     },
@@ -2222,6 +3566,118 @@
        "vi": "bệnh thận",
        "i": "nɪˈfrɒpəθi",
        "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "pseudoaneurysm",
+       "vi": "giả phồng mạch",
+       "i": "ˌsjuːdəʊˈænjərɪzəm",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "embolisation",
+       "vi": "thuyên tắc (do mảnh vỡ)",
+       "i": "ˌembəlaɪˈzeɪʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "retroperitoneal",
+       "vi": "sau phúc mạc",
+       "i": "ˌretrəʊˌperɪtəˈniːəl",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "effusion",
+       "vi": "tràn dịch",
+       "i": "ɪˈfjuːʒn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "hypotension",
+       "vi": "hạ huyết áp",
+       "i": "ˌhaɪpəʊˈtenʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "fistula",
+       "vi": "rò (động tĩnh mạch)",
+       "i": "ˈfɪstjələ",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "contrast-induced nephropathy",
+       "vi": "bệnh thận do cản quang"
+      },
+      {
+       "k": "p",
+       "en": "in-stent restenosis",
+       "vi": "tái hẹp trong stent"
+      },
+      {
+       "k": "p",
+       "en": "a retroperitoneal bleed",
+       "vi": "chảy máu sau phúc mạc"
+      },
+      {
+       "k": "p",
+       "en": "an access-site complication",
+       "vi": "biến chứng ở vị trí chọc mạch"
+      },
+      {
+       "k": "p",
+       "en": "stent underexpansion",
+       "vi": "stent nở không đủ"
+      },
+      {
+       "k": "p",
+       "en": "a covered stent",
+       "vi": "một stent phủ"
+      },
+      {
+       "k": "s",
+       "en": "A femoral pseudoaneurysm can form after the puncture.",
+       "vi": "Giả phồng mạch đùi có thể hình thành sau khi chọc mạch."
+      },
+      {
+       "k": "s",
+       "en": "A pericardial effusion may lead to tamponade.",
+       "vi": "Tràn dịch màng ngoài tim có thể dẫn đến chèn ép tim."
+      },
+      {
+       "k": "s",
+       "en": "Hypotension after the procedure suggests a retroperitoneal bleed.",
+       "vi": "Hạ huyết áp sau thủ thuật gợi ý chảy máu sau phúc mạc."
+      },
+      {
+       "k": "s",
+       "en": "Distal embolisation of thrombus can cause no-reflow.",
+       "vi": "Thuyên tắc huyết khối ở đoạn xa có thể gây no-reflow."
+      },
+      {
+       "k": "s",
+       "en": "Contrast-induced nephropathy is more likely in patients with renal impairment.",
+       "vi": "Bệnh thận do cản quang dễ xảy ra hơn ở bệnh nhân suy thận."
+      },
+      {
+       "k": "s",
+       "en": "In-stent restenosis usually appears months after implantation.",
+       "vi": "Tái hẹp trong stent thường xuất hiện vài tháng sau khi đặt stent."
+      },
+      {
+       "k": "s",
+       "en": "A covered stent can seal a coronary perforation.",
+       "vi": "Stent phủ có thể bịt một chỗ thủng mạch vành."
+      },
+      {
+       "k": "s",
+       "en": "An arteriovenous fistula was found at the puncture site.",
+       "vi": "Người ta phát hiện một rò động tĩnh mạch ở vị trí chọc."
       }
      ]
     },
@@ -2310,6 +3766,118 @@
        "k": "s",
        "en": "Flow is TIMI 0 after the stent. I think it is no-reflow.",
        "vi": "Dòng chảy TIMI 0 sau khi đặt stent. Tôi nghĩ đây là no-reflow."
+      },
+      {
+       "k": "w",
+       "en": "seal",
+       "vi": "bịt",
+       "i": "siːl",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "drain",
+       "vi": "dẫn lưu",
+       "i": "dreɪn",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "compress",
+       "vi": "ép, băng ép",
+       "i": "kəmˈpres",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "urgent",
+       "vi": "khẩn cấp",
+       "i": "ˈɜːdʒənt",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "monitor",
+       "vi": "theo dõi",
+       "i": "ˈmɒnɪtə",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "deteriorate",
+       "vi": "xấu đi",
+       "i": "dɪˈtɪəriəreɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "compress the groin",
+       "vi": "ép vùng bẹn"
+      },
+      {
+       "k": "p",
+       "en": "an urgent echo",
+       "vi": "siêu âm tim khẩn"
+      },
+      {
+       "k": "p",
+       "en": "drain the fluid",
+       "vi": "dẫn lưu dịch"
+      },
+      {
+       "k": "p",
+       "en": "monitor his blood pressure",
+       "vi": "theo dõi huyết áp của ông ấy"
+      },
+      {
+       "k": "p",
+       "en": "call for help",
+       "vi": "gọi hỗ trợ"
+      },
+      {
+       "k": "p",
+       "en": "inflate the balloon again",
+       "vi": "bơm bóng lại"
+      },
+      {
+       "k": "s",
+       "en": "Please compress the groin while we check the pulses.",
+       "vi": "Làm ơn ép vùng bẹn trong lúc chúng tôi kiểm tra mạch."
+      },
+      {
+       "k": "s",
+       "en": "We need an urgent echo to look for effusion.",
+       "vi": "Chúng tôi cần siêu âm tim khẩn để tìm tràn dịch."
+      },
+      {
+       "k": "s",
+       "en": "Drain the fluid slowly and monitor his blood pressure.",
+       "vi": "Dẫn lưu dịch từ từ và theo dõi huyết áp của ông ấy."
+      },
+      {
+       "k": "s",
+       "en": "The patient is deteriorating, so call for help now.",
+       "vi": "Bệnh nhân đang xấu đi, gọi hỗ trợ ngay."
+      },
+      {
+       "k": "s",
+       "en": "Let us inflate the balloon again and seal the perforation.",
+       "vi": "Mình bơm bóng lại để bịt chỗ thủng."
+      },
+      {
+       "k": "s",
+       "en": "Is the bleeding from the access site or from inside?",
+       "vi": "Chảy máu từ vị trí chọc hay từ bên trong?"
+      },
+      {
+       "k": "s",
+       "en": "The pressure is stable now, but keep monitoring him.",
+       "vi": "Huyết áp đã ổn định, nhưng vẫn tiếp tục theo dõi."
+      },
+      {
+       "k": "s",
+       "en": "Please tell the surgical team that this is urgent.",
+       "vi": "Báo với ê-kíp phẫu thuật rằng việc này khẩn cấp."
       }
      ]
     },
@@ -2566,6 +4134,118 @@
        "vi": "thuốc tăng co bóp cơ tim",
        "i": "ˈɪnəʊtrəʊp",
        "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "angina",
+       "vi": "đau thắt ngực",
+       "i": "ænˈdʒaɪnə",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "myocardium",
+       "vi": "cơ tim",
+       "i": "ˌmaɪəʊˈkɑːdiəm",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "culprit",
+       "vi": "thủ phạm",
+       "i": "ˈkʌlprɪt",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "necrosis",
+       "vi": "hoại tử",
+       "i": "nəˈkrəʊsɪs",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "elevation",
+       "vi": "sự chênh lên",
+       "i": "ˌelɪˈveɪʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "ventricular",
+       "vi": "thuộc thất",
+       "i": "venˈtrɪkjələ",
+       "p": "tính từ"
+      },
+      {
+       "k": "p",
+       "en": "acute coronary syndrome",
+       "vi": "hội chứng vành cấp"
+      },
+      {
+       "k": "p",
+       "en": "a culprit vessel",
+       "vi": "mạch thủ phạm"
+      },
+      {
+       "k": "p",
+       "en": "an anterior wall infarction",
+       "vi": "nhồi máu thành trước"
+      },
+      {
+       "k": "p",
+       "en": "ST-segment depression",
+       "vi": "ST chênh xuống"
+      },
+      {
+       "k": "p",
+       "en": "ventricular fibrillation",
+       "vi": "rung thất"
+      },
+      {
+       "k": "p",
+       "en": "a rise in troponin",
+       "vi": "troponin tăng"
+      },
+      {
+       "k": "s",
+       "en": "Chest pain at rest may be unstable angina.",
+       "vi": "Đau ngực khi nghỉ có thể là đau thắt ngực không ổn định."
+      },
+      {
+       "k": "s",
+       "en": "Necrosis of the myocardium begins within minutes of occlusion.",
+       "vi": "Hoại tử cơ tim bắt đầu trong vài phút sau khi mạch bị tắc."
+      },
+      {
+       "k": "s",
+       "en": "The culprit vessel is the left anterior descending artery.",
+       "vi": "Mạch thủ phạm là động mạch liên thất trước."
+      },
+      {
+       "k": "s",
+       "en": "ST-segment depression suggests ischaemia without a total occlusion.",
+       "vi": "ST chênh xuống gợi ý thiếu máu cục bộ mà chưa tắc hoàn toàn."
+      },
+      {
+       "k": "s",
+       "en": "Ventricular fibrillation can follow an acute infarction.",
+       "vi": "Rung thất có thể xảy ra sau nhồi máu cấp."
+      },
+      {
+       "k": "s",
+       "en": "ST elevation in two contiguous leads suggests STEMI.",
+       "vi": "ST chênh lên ở hai chuyển đạo liên tiếp gợi ý STEMI."
+      },
+      {
+       "k": "s",
+       "en": "Acute coronary syndrome includes STEMI, NSTEMI and unstable angina.",
+       "vi": "Hội chứng vành cấp gồm STEMI, NSTEMI và đau thắt ngực không ổn định."
+      },
+      {
+       "k": "s",
+       "en": "A rise in troponin shows damage to the myocardium.",
+       "vi": "Troponin tăng cho thấy cơ tim bị tổn thương."
       }
      ]
     },
@@ -2654,6 +4334,118 @@
        "k": "s",
        "en": "Thrombus aspiration is not routine, so we will not use it here.",
        "vi": "Hút huyết khối không phải thường quy, nên chúng tôi sẽ không dùng ở đây."
+      },
+      {
+       "k": "w",
+       "en": "activate",
+       "vi": "kích hoạt",
+       "i": "ˈæktɪveɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "ambulance",
+       "vi": "xe cấp cứu",
+       "i": "ˈæmbjələns",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "arrest",
+       "vi": "ngừng tim",
+       "i": "əˈrest",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "vasopressor",
+       "vi": "thuốc vận mạch",
+       "i": "ˌveɪzəʊˈpresə",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "resuscitate",
+       "vi": "hồi sức",
+       "i": "rɪˈsʌsɪteɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "intubate",
+       "vi": "đặt nội khí quản",
+       "i": "ˈɪntjubeɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "call the ambulance",
+       "vi": "gọi xe cấp cứu"
+      },
+      {
+       "k": "p",
+       "en": "a cardiac arrest",
+       "vi": "ngừng tim"
+      },
+      {
+       "k": "p",
+       "en": "start a vasopressor",
+       "vi": "bắt đầu thuốc vận mạch"
+      },
+      {
+       "k": "p",
+       "en": "activate the STEMI pathway",
+       "vi": "kích hoạt quy trình STEMI"
+      },
+      {
+       "k": "p",
+       "en": "an urgent angiogram",
+       "vi": "chụp mạch khẩn"
+      },
+      {
+       "k": "p",
+       "en": "time is muscle",
+       "vi": "thời gian là cơ tim"
+      },
+      {
+       "k": "s",
+       "en": "The ECG was sent from the ambulance.",
+       "vi": "Điện tâm đồ được gửi từ xe cấp cứu."
+      },
+      {
+       "k": "s",
+       "en": "Activate the STEMI pathway and call the on-call team.",
+       "vi": "Kích hoạt quy trình STEMI và gọi ê-kíp trực."
+      },
+      {
+       "k": "s",
+       "en": "He had a cardiac arrest, so we must resuscitate him first.",
+       "vi": "Bệnh nhân bị ngừng tim nên chúng ta phải hồi sức trước."
+      },
+      {
+       "k": "s",
+       "en": "We may need to intubate him before the angiogram.",
+       "vi": "Có thể chúng ta cần đặt nội khí quản trước khi chụp mạch."
+      },
+      {
+       "k": "s",
+       "en": "Start a vasopressor to support the blood pressure.",
+       "vi": "Bắt đầu thuốc vận mạch để hỗ trợ huyết áp."
+      },
+      {
+       "k": "s",
+       "en": "Time is muscle, so please be quick.",
+       "vi": "Thời gian là cơ tim, nên làm ơn nhanh lên."
+      },
+      {
+       "k": "s",
+       "en": "She needs an urgent angiogram because the pain is ongoing.",
+       "vi": "Chị ấy cần chụp mạch khẩn vì còn đau ngực."
+      },
+      {
+       "k": "s",
+       "en": "Let us tell the family that this is an emergency.",
+       "vi": "Mình báo với gia đình rằng đây là cấp cứu."
       }
      ]
     },
@@ -2903,6 +4695,118 @@
        "vi": "dụng cụ, thiết bị",
        "i": "dɪˈvaɪs",
        "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "stenosis",
+       "vi": "hẹp",
+       "i": "stəˈnəʊsɪs",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "leaflet",
+       "vi": "lá van",
+       "i": "ˈliːflɪt",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "valve",
+       "vi": "van tim",
+       "i": "vælv",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "appendage",
+       "vi": "tiểu nhĩ",
+       "i": "əˈpendɪdʒ",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "pacemaker",
+       "vi": "máy tạo nhịp",
+       "i": "ˈpeɪsmeɪkə",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "fibrillation",
+       "vi": "rung (nhĩ, thất)",
+       "i": "ˌfɪbrɪˈleɪʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "atrial fibrillation",
+       "vi": "rung nhĩ"
+      },
+      {
+       "k": "p",
+       "en": "a left atrial appendage",
+       "vi": "tiểu nhĩ trái"
+      },
+      {
+       "k": "p",
+       "en": "a calcified leaflet",
+       "vi": "lá van vôi hóa"
+      },
+      {
+       "k": "p",
+       "en": "transcatheter aortic valve implantation",
+       "vi": "thay van động mạch chủ qua da"
+      },
+      {
+       "k": "p",
+       "en": "an atrial septal defect",
+       "vi": "thông liên nhĩ"
+      },
+      {
+       "k": "p",
+       "en": "heart block",
+       "vi": "block tim"
+      },
+      {
+       "k": "s",
+       "en": "Aortic stenosis is caused by calcification of the leaflets.",
+       "vi": "Hẹp van động mạch chủ là do vôi hóa các lá van."
+      },
+      {
+       "k": "s",
+       "en": "Atrial fibrillation increases the risk of stroke.",
+       "vi": "Rung nhĩ làm tăng nguy cơ đột quỵ."
+      },
+      {
+       "k": "s",
+       "en": "The left atrial appendage is the usual source of clots in atrial fibrillation.",
+       "vi": "Tiểu nhĩ trái là nguồn tạo cục máu đông thường gặp trong rung nhĩ."
+      },
+      {
+       "k": "s",
+       "en": "Heart block may need a permanent pacemaker.",
+       "vi": "Block tim có thể cần máy tạo nhịp vĩnh viễn."
+      },
+      {
+       "k": "s",
+       "en": "The transcatheter valve is placed inside the diseased valve.",
+       "vi": "Van qua da được đặt vào bên trong van bị bệnh."
+      },
+      {
+       "k": "s",
+       "en": "An atrial septal defect can be closed through a vein.",
+       "vi": "Thông liên nhĩ có thể đóng qua đường tĩnh mạch."
+      },
+      {
+       "k": "s",
+       "en": "Severe mitral regurgitation causes breathlessness and fatigue.",
+       "vi": "Hở van hai lá nặng gây khó thở và mệt."
+      },
+      {
+       "k": "s",
+       "en": "A new pacemaker was needed after the valve procedure.",
+       "vi": "Cần máy tạo nhịp mới sau thủ thuật thay van."
       }
      ]
     },
@@ -2991,6 +4895,118 @@
        "k": "s",
        "en": "The lead is stable and the pacing threshold is low.",
        "vi": "Dây điện cực ổn định và ngưỡng tạo nhịp thấp."
+      },
+      {
+       "k": "w",
+       "en": "balloon",
+       "vi": "bóng nong",
+       "i": "bəˈluːn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "puncture",
+       "vi": "chọc (mạch)",
+       "i": "ˈpʌŋktʃə",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "reposition",
+       "vi": "đặt lại vị trí",
+       "i": "ˌriːpəˈzɪʃn",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "threshold",
+       "vi": "ngưỡng",
+       "i": "ˈθreʃhəʊld",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "sizing",
+       "vi": "chọn cỡ",
+       "i": "ˈsaɪzɪŋ",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "leak",
+       "vi": "rò",
+       "i": "liːk",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "puncture the septum",
+       "vi": "chọc xuyên vách liên nhĩ"
+      },
+      {
+       "k": "p",
+       "en": "pre-dilate the valve",
+       "vi": "nong van trước"
+      },
+      {
+       "k": "p",
+       "en": "reposition the device",
+       "vi": "đặt lại vị trí dụng cụ"
+      },
+      {
+       "k": "p",
+       "en": "a low pacing threshold",
+       "vi": "ngưỡng tạo nhịp thấp"
+      },
+      {
+       "k": "p",
+       "en": "a valve sizing scan",
+       "vi": "chụp cắt lớp để chọn cỡ van"
+      },
+      {
+       "k": "p",
+       "en": "no significant leak",
+       "vi": "không có rò đáng kể"
+      },
+      {
+       "k": "s",
+       "en": "We will pre-dilate the valve with a balloon.",
+       "vi": "Chúng tôi sẽ nong van trước bằng bóng."
+      },
+      {
+       "k": "s",
+       "en": "Let us puncture the septum under echo guidance.",
+       "vi": "Mình chọc xuyên vách liên nhĩ dưới hướng dẫn siêu âm."
+      },
+      {
+       "k": "s",
+       "en": "The device is too high, so I will reposition it.",
+       "vi": "Dụng cụ nằm quá cao nên tôi sẽ đặt lại vị trí."
+      },
+      {
+       "k": "s",
+       "en": "Valve sizing is based on the CT scan.",
+       "vi": "Việc chọn cỡ van dựa trên phim cắt lớp vi tính."
+      },
+      {
+       "k": "s",
+       "en": "There is no significant leak around the valve.",
+       "vi": "Không có rò đáng kể quanh van."
+      },
+      {
+       "k": "s",
+       "en": "The pacing threshold is low, so the lead is in a good position.",
+       "vi": "Ngưỡng tạo nhịp thấp nên dây điện cực ở vị trí tốt."
+      },
+      {
+       "k": "s",
+       "en": "Please inflate the balloon slowly during rapid pacing.",
+       "vi": "Làm ơn bơm bóng từ từ trong lúc tạo nhịp nhanh."
+      },
+      {
+       "k": "s",
+       "en": "Check for a leak before we remove the delivery system.",
+       "vi": "Kiểm tra xem có rò không trước khi rút hệ thống đưa dụng cụ."
       }
      ]
     },
@@ -3246,6 +5262,118 @@
        "vi": "nghỉ ngơi",
        "i": "rest",
        "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "fasting",
+       "vi": "nhịn ăn",
+       "i": "ˈfɑːstɪŋ",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "allergic",
+       "vi": "dị ứng",
+       "i": "əˈlɜːdʒɪk",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "wrist",
+       "vi": "cổ tay",
+       "i": "rɪst",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "groin",
+       "vi": "bẹn",
+       "i": "ɡrɔɪn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "nausea",
+       "vi": "buồn nôn",
+       "i": "ˈnɔːziə",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "swelling",
+       "vi": "sưng",
+       "i": "ˈswelɪŋ",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "an empty stomach",
+       "vi": "bụng đói"
+      },
+      {
+       "k": "p",
+       "en": "through the wrist",
+       "vi": "qua cổ tay"
+      },
+      {
+       "k": "p",
+       "en": "lie still",
+       "vi": "nằm yên"
+      },
+      {
+       "k": "p",
+       "en": "take a deep breath",
+       "vi": "hít sâu"
+      },
+      {
+       "k": "p",
+       "en": "a feeling of warmth",
+       "vi": "cảm giác nóng ran"
+      },
+      {
+       "k": "p",
+       "en": "a small incision",
+       "vi": "một vết rạch nhỏ"
+      },
+      {
+       "k": "s",
+       "en": "Please do not eat after midnight. We need an empty stomach.",
+       "vi": "Anh đừng ăn sau nửa đêm. Chúng tôi cần anh nhịn đói."
+      },
+      {
+       "k": "s",
+       "en": "We usually go through the wrist, but sometimes through the groin.",
+       "vi": "Chúng tôi thường đi qua cổ tay, nhưng đôi khi qua bẹn."
+      },
+      {
+       "k": "s",
+       "en": "Are you allergic to any medicine or to contrast dye?",
+       "vi": "Anh có dị ứng thuốc nào hoặc thuốc cản quang không?"
+      },
+      {
+       "k": "s",
+       "en": "You may feel a warmth when we inject the dye.",
+       "vi": "Anh có thể thấy nóng ran khi chúng tôi tiêm thuốc cản quang."
+      },
+      {
+       "k": "s",
+       "en": "Please lie still and take a deep breath when I ask.",
+       "vi": "Anh hãy nằm yên và hít sâu khi tôi bảo."
+      },
+      {
+       "k": "s",
+       "en": "Tell us if you feel any nausea.",
+       "vi": "Hãy báo cho chúng tôi nếu anh thấy buồn nôn."
+      },
+      {
+       "k": "s",
+       "en": "Some swelling around the wrist is common.",
+       "vi": "Hơi sưng quanh cổ tay là thường gặp."
+      },
+      {
+       "k": "s",
+       "en": "We only need a small incision, so you will recover quickly.",
+       "vi": "Chúng tôi chỉ cần một vết rạch nhỏ nên anh sẽ hồi phục nhanh."
       }
      ]
     },
@@ -3334,6 +5462,118 @@
        "k": "s",
        "en": "Please come back for a follow-up visit in four weeks.",
        "vi": "Anh hãy quay lại tái khám sau bốn tuần."
+      },
+      {
+       "k": "w",
+       "en": "discharge",
+       "vi": "cho xuất viện",
+       "i": "dɪsˈtʃɑːdʒ",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "medication",
+       "vi": "thuốc",
+       "i": "ˌmedɪˈkeɪʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "appointment",
+       "vi": "cuộc hẹn khám",
+       "i": "əˈpɔɪntmənt",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "dizzy",
+       "vi": "chóng mặt",
+       "i": "ˈdɪzi",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "breathless",
+       "vi": "khó thở",
+       "i": "ˈbreθləs",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "lift",
+       "vi": "nhấc, mang vác",
+       "i": "lɪft",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "take your medication",
+       "vi": "uống thuốc của anh"
+      },
+      {
+       "k": "p",
+       "en": "feel dizzy",
+       "vi": "thấy chóng mặt"
+      },
+      {
+       "k": "p",
+       "en": "make an appointment",
+       "vi": "đặt lịch hẹn"
+      },
+      {
+       "k": "p",
+       "en": "be discharged tomorrow",
+       "vi": "được xuất viện ngày mai"
+      },
+      {
+       "k": "p",
+       "en": "avoid heavy lifting",
+       "vi": "tránh mang vác nặng"
+      },
+      {
+       "k": "p",
+       "en": "a healthy diet",
+       "vi": "chế độ ăn lành mạnh"
+      },
+      {
+       "k": "s",
+       "en": "You can be discharged tomorrow if the wound looks fine.",
+       "vi": "Anh có thể xuất viện ngày mai nếu vết chọc ổn."
+      },
+      {
+       "k": "s",
+       "en": "Please take your medication every day, even when you feel well.",
+       "vi": "Anh hãy uống thuốc mỗi ngày, kể cả khi thấy khỏe."
+      },
+      {
+       "k": "s",
+       "en": "Call us if you feel dizzy or breathless.",
+       "vi": "Hãy gọi chúng tôi nếu anh thấy chóng mặt hoặc khó thở."
+      },
+      {
+       "k": "s",
+       "en": "Please make an appointment with the clinic in a month.",
+       "vi": "Anh hãy đặt lịch hẹn ở phòng khám sau một tháng."
+      },
+      {
+       "k": "s",
+       "en": "Avoid heavy lifting for a few days.",
+       "vi": "Tránh mang vác nặng trong vài ngày."
+      },
+      {
+       "k": "s",
+       "en": "A healthy diet and regular walking protect your heart.",
+       "vi": "Ăn uống lành mạnh và đi bộ đều đặn bảo vệ tim của anh."
+      },
+      {
+       "k": "s",
+       "en": "Do not stop your medication without asking your doctor.",
+       "vi": "Anh đừng tự ngưng thuốc khi chưa hỏi bác sĩ."
+      },
+      {
+       "k": "s",
+       "en": "Stopping smoking is the best thing you can do for your heart.",
+       "vi": "Bỏ thuốc lá là điều tốt nhất anh có thể làm cho tim."
       }
      ]
     },

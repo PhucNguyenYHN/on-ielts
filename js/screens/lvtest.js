@@ -14,7 +14,7 @@ export default async function lvtest(view) {
   const lang = () => store.get().prefs?.accent || 'en-GB';
   const lvl = P.path.level;
   const words = shuffle([...new Set(P.lessons.filter(l => l.type === 'words').flatMap(l => l.words))].filter(w => P.byW[w]?.vn));
-  const gram = shuffle(P.lessons.filter(l => l.type === 'grammar').flatMap(l => l.check));
+  const gram = shuffle(P.lessons.filter(l => l.type === 'grammar').flatMap(l => [...l.check, ...(l.bank || [])]));
   const sents = shuffle(P.lessons.filter(l => l.type === 'type').flatMap(l => l.items.filter(x => x.k === 's')));
   const reads = shuffle(P.lessons.filter(l => l.type === 'read').flatMap(l => l.items));
 

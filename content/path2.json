@@ -219,6 +219,207 @@
      "a": 1,
      "why": "Trạng từ tần suất đứng sau to be."
     }
+   ],
+   "bank": [
+    {
+     "q": "Dr Hoa ___ a cardiologist.",
+     "o": [
+      "are",
+      "is",
+      "am"
+     ],
+     "a": 1,
+     "hint": "Chủ ngữ là một người, ngôi thứ ba số ít.",
+     "why": "Dr Hoa = she/he → dùng is."
+    },
+    {
+     "q": "The nurses ___ the patients every hour.",
+     "o": [
+      "check",
+      "checks",
+      "is check"
+     ],
+     "a": 0,
+     "hint": "\"The nurses\" là số ít hay số nhiều?",
+     "why": "Chủ ngữ số nhiều → động từ giữ nguyên, không thêm -s."
+    },
+    {
+     "q": "My father ___ any heart tablets.",
+     "o": [
+      "don't take",
+      "doesn't takes",
+      "doesn't take"
+     ],
+     "a": 2,
+     "hint": "Phủ định với ngôi thứ ba số ít.",
+     "why": "My father = he → doesn't + động từ nguyên mẫu (không thêm -s)."
+    },
+    {
+     "q": "The ECG machine ___ in room 4.",
+     "o": [
+      "are",
+      "is",
+      "does"
+     ],
+     "a": 1,
+     "hint": "\"Machine\" là một vật, số ít.",
+     "why": "It/một vật → is."
+    },
+    {
+     "q": "She ___ late for the ward round.",
+     "o": [
+      "is never",
+      "never is",
+      "does never"
+     ],
+     "a": 0,
+     "hint": "Trạng từ tần suất đứng ở đâu so với to be?",
+     "why": "Với to be, trạng từ tần suất đứng sau: is never."
+    },
+    {
+     "q": "Dr Tam ___ in the morning.",
+     "o": [
+      "drinks always coffee",
+      "is always drink coffee",
+      "always drinks coffee"
+     ],
+     "a": 2,
+     "hint": "Trạng từ tần suất đứng ở đâu so với động từ thường?",
+     "why": "Trạng từ đứng trước động từ thường: always drinks."
+    },
+    {
+     "q": "My brother ___ to the gym twice a week.",
+     "o": [
+      "go",
+      "goes",
+      "gos"
+     ],
+     "a": 1,
+     "hint": "Động từ tận cùng -o thêm gì ở ngôi thứ ba?",
+     "why": "Tận cùng -o thêm -es: goes."
+    },
+    {
+     "q": "They ___ like hospital food.",
+     "o": [
+      "don't",
+      "doesn't",
+      "isn't"
+     ],
+     "a": 0,
+     "hint": "\"They\" đi với trợ động từ nào?",
+     "why": "They → don't + động từ nguyên mẫu."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "He have a clinic on Friday.",
+      "He haves a clinic on Friday.",
+      "He has a clinic on Friday."
+     ],
+     "a": 2,
+     "hint": "Dạng ngôi thứ ba số ít của \"have\".",
+     "why": "Have → has với he/she/it."
+    },
+    {
+     "q": "The cath lab ___ very quiet at night.",
+     "o": [
+      "are",
+      "is",
+      "am"
+     ],
+     "a": 1,
+     "hint": "\"Cath lab\" là số ít.",
+     "why": "It → is."
+    },
+    {
+     "q": "These tablets ___ cost much.",
+     "o": [
+      "don't",
+      "doesn't",
+      "aren't"
+     ],
+     "a": 0,
+     "hint": "\"Tablets\" số nhiều; \"cost\" là động từ thường.",
+     "why": "Số nhiều + động từ thường → don't + V."
+    },
+    {
+     "q": "Mr Nam ___ his blood pressure at home every day.",
+     "o": [
+      "check",
+      "is check",
+      "checks"
+     ],
+     "a": 2,
+     "hint": "Ngôi thứ ba số ít, việc lặp lại hằng ngày.",
+     "why": "Mr Nam = he → checks."
+    },
+    {
+     "q": "(study) She ___ English every evening.",
+     "a": [
+      "studies"
+     ],
+     "hint": "Tận cùng phụ âm + y thì đổi thế nào?",
+     "why": "Study → studies (đổi y thành -ies)."
+    },
+    {
+     "q": "(watch) He ___ the monitor all night.",
+     "a": [
+      "watches"
+     ],
+     "hint": "Động từ tận cùng -ch thêm gì?",
+     "why": "Tận cùng -ch → thêm -es: watches."
+    },
+    {
+     "q": "Viết câu phủ định: \"He smokes.\" → He ___ .",
+     "a": [
+      "doesn't smoke",
+      "does not smoke"
+     ],
+     "hint": "Dùng does not + động từ nguyên mẫu.",
+     "why": "Phủ định ngôi thứ ba: doesn't smoke (bỏ -s)."
+    },
+    {
+     "q": "Điền am/is/are: My patients ___ in ward 3.",
+     "a": [
+      "are"
+     ],
+     "hint": "\"Patients\" số nhiều.",
+     "why": "Số nhiều → are."
+    },
+    {
+     "q": "(have) The clinic ___ two ECG machines.",
+     "a": [
+      "has"
+     ],
+     "hint": "\"Clinic\" là một nơi, số ít.",
+     "why": "It → has."
+    },
+    {
+     "q": "Sắp xếp: always / The ward / busy / is → ___",
+     "a": [
+      "The ward is always busy",
+      "The ward is always busy."
+     ],
+     "hint": "Trạng từ tần suất đứng sau to be.",
+     "why": "The ward is always busy: always đứng sau is."
+    },
+    {
+     "q": "Viết câu phủ định: \"They work at weekends.\" → They ___ at weekends.",
+     "a": [
+      "don't work",
+      "do not work"
+     ],
+     "hint": "Dùng do not + động từ nguyên mẫu.",
+     "why": "They → don't work."
+    },
+    {
+     "q": "(do) My wife ___ the shopping on Saturdays.",
+     "a": [
+      "does"
+     ],
+     "hint": "Dạng ngôi thứ ba số ít của \"do\".",
+     "why": "Do → does với he/she/it."
+    }
    ]
   },
   "read": {
@@ -560,6 +761,210 @@
      "a": 1,
      "why": "He → does."
     }
+   ],
+   "bank": [
+    {
+     "q": "___ your father have diabetes?",
+     "o": [
+      "Do",
+      "Does",
+      "Is"
+     ],
+     "a": 1,
+     "hint": "\"Your father\" là ngôi thứ ba số ít.",
+     "why": "Does + chủ ngữ + động từ nguyên mẫu."
+    },
+    {
+     "q": "___ the chest pain worse when you walk?",
+     "o": [
+      "Is",
+      "Does",
+      "Do"
+     ],
+     "a": 0,
+     "hint": "\"Worse\" là tính từ, đi với to be.",
+     "why": "Câu có to be: đảo is lên trước chủ ngữ."
+    },
+    {
+     "q": "Where ___ you feel the pain?",
+     "o": [
+      "does",
+      "are",
+      "do"
+     ],
+     "a": 2,
+     "hint": "\"You\" đi với trợ động từ nào?",
+     "why": "Where do you feel…? (you → do)."
+    },
+    {
+     "q": "What time ___ the clinic open?",
+     "o": [
+      "do",
+      "does",
+      "is"
+     ],
+     "a": 1,
+     "hint": "\"Clinic\" là số ít; \"open\" là động từ thường.",
+     "why": "What time does the clinic open?"
+    },
+    {
+     "q": "___ you short of breath at night?",
+     "o": [
+      "Are",
+      "Do",
+      "Does"
+     ],
+     "a": 0,
+     "hint": "\"Short of breath\" là cụm tính từ, đi với to be.",
+     "why": "Are you short of breath…? Không dùng do với tính từ."
+    },
+    {
+     "q": "Chọn câu hỏi đúng.",
+     "o": [
+      "Do he feel dizzy?",
+      "Does he feels dizzy?",
+      "Does he feel dizzy?"
+     ],
+     "a": 2,
+     "hint": "Sau does, động từ ở dạng nào?",
+     "why": "Does + he + động từ nguyên mẫu (feel)."
+    },
+    {
+     "q": "How many cigarettes ___ you smoke a day?",
+     "o": [
+      "does",
+      "do",
+      "are"
+     ],
+     "a": 1,
+     "hint": "\"You\" + động từ thường \"smoke\".",
+     "why": "How many cigarettes do you smoke…?"
+    },
+    {
+     "q": "Chọn lời dặn lịch sự đúng.",
+     "o": [
+      "Please open your mouth.",
+      "Please opens your mouth.",
+      "Please you open your mouth."
+     ],
+     "a": 0,
+     "hint": "Lời dặn dùng động từ nguyên mẫu, không thêm chủ ngữ.",
+     "why": "Please + động từ nguyên mẫu."
+    },
+    {
+     "q": "___ it hurt when I press here?",
+     "o": [
+      "Do",
+      "Is",
+      "Does"
+     ],
+     "a": 2,
+     "hint": "\"It\" là ngôi thứ ba số ít.",
+     "why": "Does it hurt…?"
+    },
+    {
+     "q": "Chọn câu hỏi đúng.",
+     "o": [
+      "Does the pain constant?",
+      "Is the pain constant?",
+      "Do the pain is constant?"
+     ],
+     "a": 1,
+     "hint": "\"Constant\" là tính từ, đi với to be.",
+     "why": "Is + chủ ngữ + tính từ?"
+    },
+    {
+     "q": "___ do you take this tablet? \"Twice a day.\"",
+     "o": [
+      "How often",
+      "How much",
+      "Where"
+     ],
+     "a": 0,
+     "hint": "Câu trả lời nói về số lần.",
+     "why": "Hỏi tần suất: How often…?"
+    },
+    {
+     "q": "Please ___ on the bed.",
+     "o": [
+      "lying",
+      "to lie",
+      "lie"
+     ],
+     "a": 2,
+     "hint": "Lời dặn dùng dạng nào của động từ?",
+     "why": "Please + động từ nguyên mẫu: Please lie…"
+    },
+    {
+     "q": "Viết câu hỏi: (he / have / a fever) → ___",
+     "a": [
+      "Does he have a fever",
+      "Does he have a fever?"
+     ],
+     "hint": "Does + chủ ngữ + động từ nguyên mẫu.",
+     "why": "Does he have a fever?"
+    },
+    {
+     "q": "Viết câu hỏi: (the wound / hurt) → ___",
+     "a": [
+      "Does the wound hurt",
+      "Does the wound hurt?"
+     ],
+     "hint": "\"The wound\" = it → does.",
+     "why": "Does the wound hurt?"
+    },
+    {
+     "q": "Viết câu hỏi: (you / dizzy) → ___",
+     "a": [
+      "Are you dizzy",
+      "Are you dizzy?"
+     ],
+     "hint": "Đảo to be lên trước chủ ngữ.",
+     "why": "Are you dizzy?"
+    },
+    {
+     "q": "Điền từ để hỏi: ___ does the pain start? (khi nào)",
+     "a": [
+      "When",
+      "when"
+     ],
+     "hint": "Hỏi về thời điểm.",
+     "why": "When does the pain start?"
+    },
+    {
+     "q": "Điền từ để hỏi: ___ many tablets do you take a day? (bao nhiêu)",
+     "a": [
+      "How",
+      "how"
+     ],
+     "hint": "Hỏi số lượng đếm được.",
+     "why": "How many tablets do you take…?"
+    },
+    {
+     "q": "Viết lời dặn: (breathe in / slowly) → Please ___",
+     "a": [
+      "breathe in slowly"
+     ],
+     "hint": "Động từ nguyên mẫu, không thêm chủ ngữ.",
+     "why": "Please breathe in slowly."
+    },
+    {
+     "q": "Sửa lỗi: \"Do the pain spread to your arm?\" → ___ the pain spread to your arm?",
+     "a": [
+      "Does"
+     ],
+     "hint": "\"The pain\" = it.",
+     "why": "Does the pain spread to your arm?"
+    },
+    {
+     "q": "Viết câu hỏi: (your son / take / any medicine) → ___",
+     "a": [
+      "Does your son take any medicine",
+      "Does your son take any medicine?"
+     ],
+     "hint": "Does + chủ ngữ + động từ nguyên mẫu.",
+     "why": "Does your son take any medicine?"
+    }
    ]
   },
   "read": {
@@ -886,6 +1291,206 @@
      ],
      "a": 1,
      "why": "stay → stayed."
+    }
+   ],
+   "bank": [
+    {
+     "q": "The patient ___ chest pain for two hours before he called us.",
+     "o": [
+      "has",
+      "had",
+      "have"
+     ],
+     "a": 1,
+     "hint": "Việc đã xảy ra trong quá khứ.",
+     "why": "Had là quá khứ của have."
+    },
+    {
+     "q": "The nurses ___ in the ward when the alarm rang.",
+     "o": [
+      "were",
+      "was",
+      "are"
+     ],
+     "a": 0,
+     "hint": "Chủ ngữ số nhiều, quá khứ.",
+     "why": "The nurses = they → were."
+    },
+    {
+     "q": "She ___ any pain yesterday.",
+     "o": [
+      "doesn't felt",
+      "didn't felt",
+      "didn't feel"
+     ],
+     "a": 2,
+     "hint": "Sau didn't, động từ ở dạng nào?",
+     "why": "didn't + động từ nguyên mẫu."
+    },
+    {
+     "q": "___ you take your tablets last night?",
+     "o": [
+      "Do",
+      "Did",
+      "Were"
+     ],
+     "a": 1,
+     "hint": "Hỏi về quá khứ với động từ thường.",
+     "why": "Did + chủ ngữ + động từ nguyên mẫu?"
+    },
+    {
+     "q": "We ___ the family about the result yesterday.",
+     "o": [
+      "told",
+      "telled",
+      "tell"
+     ],
+     "a": 0,
+     "hint": "Tell là động từ bất quy tắc.",
+     "why": "Tell → told."
+    },
+    {
+     "q": "The operation ___ two hours last Monday.",
+     "o": [
+      "lasts",
+      "lasting",
+      "lasted"
+     ],
+     "a": 2,
+     "hint": "Có mốc thời gian đã qua.",
+     "why": "Động từ có quy tắc: last + ed → lasted."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "He goed home on Sunday.",
+      "He went home on Sunday.",
+      "He did went home on Sunday."
+     ],
+     "a": 1,
+     "hint": "Go là động từ bất quy tắc.",
+     "why": "Go → went; câu khẳng định không dùng did."
+    },
+    {
+     "q": "The blood pressure ___ high when he came in.",
+     "o": [
+      "was",
+      "were",
+      "is"
+     ],
+     "a": 0,
+     "hint": "\"Blood pressure\" là số ít, việc đã qua.",
+     "why": "It → was."
+    },
+    {
+     "q": "Chọn câu hỏi đúng.",
+     "o": [
+      "Did the pain started suddenly?",
+      "Was the pain start suddenly?",
+      "Did the pain start suddenly?"
+     ],
+     "a": 2,
+     "hint": "Sau did, động từ ở dạng nguyên mẫu.",
+     "why": "Did + chủ ngữ + start."
+    },
+    {
+     "q": "My patient ___ a heart attack in 2020.",
+     "o": [
+      "has",
+      "had",
+      "have"
+     ],
+     "a": 1,
+     "hint": "Có mốc quá khứ: 2020.",
+     "why": "Quá khứ của have là had."
+    },
+    {
+     "q": "They ___ the stent at 9 a.m. yesterday.",
+     "o": [
+      "placed",
+      "place",
+      "placing"
+     ],
+     "a": 0,
+     "hint": "Hành động đã xong, có mốc thời gian.",
+     "why": "Place + ed → placed."
+    },
+    {
+     "q": "He ___ to the hospital by car.",
+     "o": [
+      "comed",
+      "coming",
+      "came"
+     ],
+     "a": 2,
+     "hint": "Come là động từ bất quy tắc.",
+     "why": "Come → came."
+    },
+    {
+     "q": "(take) The nurse ___ his blood pressure an hour ago.",
+     "a": [
+      "took"
+     ],
+     "hint": "Take là động từ bất quy tắc.",
+     "why": "Take → took."
+    },
+    {
+     "q": "(stop) The bleeding ___ after ten minutes.",
+     "a": [
+      "stopped"
+     ],
+     "hint": "Động từ ngắn có nguyên âm đơn + phụ âm thì gấp đôi phụ âm.",
+     "why": "Stop → stopped."
+    },
+    {
+     "q": "Viết câu phủ định: \"He took the tablet.\" → He ___ the tablet.",
+     "a": [
+      "didn't take",
+      "did not take"
+     ],
+     "hint": "Dùng did not + động từ nguyên mẫu.",
+     "why": "didn't take (không dùng took)."
+    },
+    {
+     "q": "Điền was/were: The results ___ normal last week.",
+     "a": [
+      "were"
+     ],
+     "hint": "\"Results\" số nhiều.",
+     "why": "They → were."
+    },
+    {
+     "q": "(see) We ___ the patient on the ward round yesterday.",
+     "a": [
+      "saw"
+     ],
+     "hint": "See là động từ bất quy tắc.",
+     "why": "See → saw."
+    },
+    {
+     "q": "Viết câu hỏi: (he / sleep well / last night) → ___",
+     "a": [
+      "Did he sleep well last night",
+      "Did he sleep well last night?"
+     ],
+     "hint": "Did + chủ ngữ + động từ nguyên mẫu.",
+     "why": "Did he sleep well last night?"
+    },
+    {
+     "q": "(give) The doctor ___ him aspirin.",
+     "a": [
+      "gave"
+     ],
+     "hint": "Give là động từ bất quy tắc.",
+     "why": "Give → gave."
+    },
+    {
+     "q": "(study) She ___ medicine in Hue.",
+     "a": [
+      "studied"
+     ],
+     "hint": "Phụ âm + y đổi thành -ied.",
+     "why": "Study → studied."
     }
    ]
   },
@@ -1231,6 +1836,211 @@
      ],
      "a": 0,
      "why": "Câu hỏi: Are + you + động từ-ing."
+    }
+   ],
+   "bank": [
+    {
+     "q": "Dr Nam ___ a coronary angiogram at the moment.",
+     "o": [
+      "does",
+      "is doing",
+      "do"
+     ],
+     "a": 1,
+     "hint": "\"At the moment\" cho biết việc đang diễn ra.",
+     "why": "Đang diễn ra lúc nói → is doing."
+    },
+    {
+     "q": "The ward round ___ at 8 every day.",
+     "o": [
+      "starts",
+      "is starting",
+      "start"
+     ],
+     "a": 0,
+     "hint": "\"Every day\" là thói quen.",
+     "why": "Thói quen → hiện tại đơn: starts."
+    },
+    {
+     "q": "We ___ the engineer on Friday.",
+     "o": [
+      "are meet",
+      "is meeting",
+      "are meeting"
+     ],
+     "a": 2,
+     "hint": "Kế hoạch đã sắp xếp, có ngày cụ thể.",
+     "why": "Kế hoạch gần → are + V-ing."
+    },
+    {
+     "q": "She usually ___ coffee, but today she ___ tea.",
+     "o": [
+      "is drinking / drinks",
+      "drinks / is drinking",
+      "drinks / drinks"
+     ],
+     "a": 1,
+     "hint": "Một vế là thói quen, một vế là hôm nay.",
+     "why": "Thói quen → drinks; hôm nay → is drinking."
+    },
+    {
+     "q": "Look! The patient ___ his eyes.",
+     "o": [
+      "is opening",
+      "opens",
+      "open"
+     ],
+     "a": 0,
+     "hint": "\"Look!\" nhắc việc đang xảy ra.",
+     "why": "Đang xảy ra → is opening."
+    },
+    {
+     "q": "___ your team presenting at the conference next month?",
+     "o": [
+      "Does",
+      "Are",
+      "Is"
+     ],
+     "a": 2,
+     "hint": "\"Your team\" là số ít; có kế hoạch.",
+     "why": "Is + team + V-ing?"
+    },
+    {
+     "q": "Cardiologists ___ with many different patients.",
+     "o": [
+      "are working",
+      "work",
+      "works"
+     ],
+     "a": 1,
+     "hint": "Nói điều chung, không phải việc lúc này.",
+     "why": "Điều chung → hiện tại đơn, số nhiều: work."
+    },
+    {
+     "q": "Please don't call him. He ___ a procedure.",
+     "o": [
+      "is performing",
+      "performs",
+      "perform"
+     ],
+     "a": 0,
+     "hint": "Anh ấy đang làm ngay lúc này.",
+     "why": "Lúc này → is performing."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "They doesn't coming tomorrow.",
+      "They don't coming tomorrow.",
+      "They aren't coming tomorrow."
+     ],
+     "a": 2,
+     "hint": "Phủ định của hiện tại tiếp diễn dùng to be.",
+     "why": "aren't + V-ing."
+    },
+    {
+     "q": "Chọn câu hỏi đúng.",
+     "o": [
+      "What you are writing?",
+      "What are you writing?",
+      "What do you writing?"
+     ],
+     "a": 1,
+     "hint": "Từ để hỏi + to be + chủ ngữ + V-ing.",
+     "why": "What are you writing?"
+    },
+    {
+     "q": "Mr Hung ___ his medicine every morning.",
+     "o": [
+      "takes",
+      "is taking",
+      "take"
+     ],
+     "a": 0,
+     "hint": "\"Every morning\" là thói quen.",
+     "why": "Thói quen, ngôi thứ ba → takes."
+    },
+    {
+     "q": "I ___ you to the cath lab at ten, so please be ready.",
+     "o": [
+      "takes",
+      "am take",
+      "am taking"
+     ],
+     "a": 2,
+     "hint": "Kế hoạch đã sắp xếp có giờ cụ thể.",
+     "why": "Kế hoạch → am taking."
+    },
+    {
+     "q": "(wait) The patients ___ in the corridor now.",
+     "a": [
+      "are waiting"
+     ],
+     "hint": "\"Now\" → việc đang diễn ra.",
+     "why": "are + waiting."
+    },
+    {
+     "q": "(not / work) Dr Lan ___ today. She is on leave.",
+     "a": [
+      "isn't working",
+      "is not working",
+      "'s not working"
+     ],
+     "hint": "Phủ định: is not + V-ing.",
+     "why": "Dr Lan isn't working today."
+    },
+    {
+     "q": "(go) We ___ to a conference in Hue next week.",
+     "a": [
+      "are going",
+      "'re going"
+     ],
+     "hint": "Kế hoạch đã sắp xếp.",
+     "why": "We are going to a conference."
+    },
+    {
+     "q": "Viết câu hỏi: (you / use / this machine / now) → ___",
+     "a": [
+      "Are you using this machine now",
+      "Are you using this machine now?"
+     ],
+     "hint": "Đảo to be lên trước chủ ngữ.",
+     "why": "Are you using this machine now?"
+    },
+    {
+     "q": "(start) The clinic ___ at eight every day.",
+     "a": [
+      "starts"
+     ],
+     "hint": "Lịch cố định hằng ngày.",
+     "why": "Hiện tại đơn: starts."
+    },
+    {
+     "q": "Viết câu phủ định: \"They are leaving tomorrow.\" → They ___ tomorrow.",
+     "a": [
+      "aren't leaving",
+      "are not leaving",
+      "'re not leaving"
+     ],
+     "hint": "Thêm not sau to be.",
+     "why": "They aren't leaving tomorrow."
+    },
+    {
+     "q": "(read) Look! The nurse ___ the chart.",
+     "a": [
+      "is reading",
+      "'s reading"
+     ],
+     "hint": "\"Look!\" → việc đang xảy ra.",
+     "why": "is reading."
+    },
+    {
+     "q": "(visit) My mother usually ___ me on Sundays.",
+     "a": [
+      "visits"
+     ],
+     "hint": "\"Usually\" → thói quen.",
+     "why": "Hiện tại đơn, ngôi thứ ba: visits."
     }
    ]
   },
@@ -1590,6 +2400,210 @@
      "a": 0,
      "why": "Mệnh lệnh phủ định: Don't + động từ nguyên mẫu."
     }
+   ],
+   "bank": [
+    {
+     "q": "You ___ take this medicine with food. It protects your stomach.",
+     "o": [
+      "should to",
+      "should",
+      "shoulds"
+     ],
+     "a": 1,
+     "hint": "Đây là lời khuyên.",
+     "why": "should + động từ nguyên mẫu (không có to)."
+    },
+    {
+     "q": "You ___ smoke in the hospital. It is not allowed.",
+     "o": [
+      "mustn't",
+      "don't have to",
+      "may"
+     ],
+     "a": 0,
+     "hint": "Việc bị cấm.",
+     "why": "mustn't = cấm tuyệt đối."
+    },
+    {
+     "q": "You ___ come on Monday. Tuesday is also fine.",
+     "o": [
+      "mustn't",
+      "must",
+      "don't have to"
+     ],
+     "a": 2,
+     "hint": "Không bắt buộc, có lựa chọn khác.",
+     "why": "don't have to = không cần."
+    },
+    {
+     "q": "She ___ wear a mask in the cath lab. It is the rule.",
+     "o": [
+      "have to",
+      "has to",
+      "must to"
+     ],
+     "a": 1,
+     "hint": "Chủ ngữ ngôi thứ ba số ít.",
+     "why": "She → has to."
+    },
+    {
+     "q": "___ your medicine every morning, please.",
+     "o": [
+      "Take",
+      "Taking",
+      "To take"
+     ],
+     "a": 0,
+     "hint": "Đây là câu mệnh lệnh.",
+     "why": "Mệnh lệnh dùng động từ nguyên mẫu."
+    },
+    {
+     "q": "___ drive for 24 hours after the procedure.",
+     "o": [
+      "Not",
+      "Doesn't",
+      "Don't"
+     ],
+     "a": 2,
+     "hint": "Mệnh lệnh phủ định.",
+     "why": "Don't + động từ nguyên mẫu."
+    },
+    {
+     "q": "He ___ eat less salt. It is good advice.",
+     "o": [
+      "has to",
+      "should",
+      "must to"
+     ],
+     "a": 1,
+     "hint": "Đây là lời khuyên, không phải quy định.",
+     "why": "should = nên."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "He doesn't have to fast.",
+      "He don't have to fast.",
+      "He doesn't has to fast."
+     ],
+     "a": 0,
+     "hint": "Phủ định của have to ở ngôi thứ ba.",
+     "why": "doesn't have to + động từ nguyên mẫu."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "You mustn't to skip the dose.",
+      "You don't must skip the dose.",
+      "You mustn't skip the dose."
+     ],
+     "a": 2,
+     "hint": "Sau mustn't không có to.",
+     "why": "mustn't + động từ nguyên mẫu."
+    },
+    {
+     "q": "Doctors ___ wash their hands before surgery. It is a strict rule.",
+     "o": [
+      "mustn't",
+      "must",
+      "don't have to"
+     ],
+     "a": 1,
+     "hint": "Quy tắc nghiêm ngặt.",
+     "why": "must = bắt buộc."
+    },
+    {
+     "q": "We ___ stay in hospital tonight. The doctor said we can go home.",
+     "o": [
+      "don't have to",
+      "must",
+      "have to"
+     ],
+     "a": 0,
+     "hint": "Bác sĩ cho về nhà.",
+     "why": "Không cần ở lại → don't have to."
+    },
+    {
+     "q": "I ___ work tomorrow. The ward is short of staff.",
+     "o": [
+      "has to",
+      "must to",
+      "have to"
+     ],
+     "a": 2,
+     "hint": "Chủ ngữ là \"I\".",
+     "why": "I → have to."
+    },
+    {
+     "q": "(take) You should ___ the tablet after meals.",
+     "a": [
+      "take"
+     ],
+     "hint": "Sau should dùng động từ nguyên mẫu.",
+     "why": "should take."
+    },
+    {
+     "q": "Viết đúng: He (have to) ___ wear a lead apron.",
+     "a": [
+      "has to"
+     ],
+     "hint": "Ngôi thứ ba số ít.",
+     "why": "He → has to."
+    },
+    {
+     "q": "Viết câu mệnh lệnh phủ định: \"Drink alcohol.\" → ___ alcohol.",
+     "a": [
+      "Don't drink",
+      "Do not drink"
+     ],
+     "hint": "Don't + động từ nguyên mẫu.",
+     "why": "Don't drink alcohol."
+    },
+    {
+     "q": "Điền: You ___ eat anything after midnight. It is strictly forbidden.",
+     "a": [
+      "mustn't",
+      "must not"
+     ],
+     "hint": "Bị cấm tuyệt đối.",
+     "why": "mustn't = cấm."
+    },
+    {
+     "q": "Điền: You ___ come back tomorrow. It is not necessary.",
+     "a": [
+      "don't have to",
+      "do not have to",
+      "needn't"
+     ],
+     "hint": "Không cần thiết.",
+     "why": "don't have to = không cần."
+    },
+    {
+     "q": "Sửa lỗi: \"She should to rest.\" → She should ___",
+     "a": [
+      "rest"
+     ],
+     "hint": "Bỏ \"to\" sau should.",
+     "why": "should + động từ nguyên mẫu."
+    },
+    {
+     "q": "Viết câu hỏi: (I / have to / fast) → ___",
+     "a": [
+      "Do I have to fast",
+      "Do I have to fast?"
+     ],
+     "hint": "Do + I + have to + động từ?",
+     "why": "Do I have to fast?"
+    },
+    {
+     "q": "Điền động từ: ___ the door, please. (đóng)",
+     "a": [
+      "Close",
+      "Shut"
+     ],
+     "hint": "Lời nhờ ngắn, dùng động từ nguyên mẫu.",
+     "why": "Close the door, please."
+    }
    ]
   },
   "read": {
@@ -1948,6 +2962,207 @@
      "a": 2,
      "why": "Could you … please là lịch sự nhất."
     }
+   ],
+   "bank": [
+    {
+     "q": "Doctor, ___ you explain the result again?",
+     "o": [
+      "Does",
+      "Could",
+      "Must"
+     ],
+     "a": 1,
+     "hint": "Đây là lời nhờ lịch sự.",
+     "why": "Could you…? = nhờ lịch sự."
+    },
+    {
+     "q": "The patient ___ walk without help yet.",
+     "o": [
+      "can't",
+      "can",
+      "cans"
+     ],
+     "a": 0,
+     "hint": "\"Yet\" gợi ý chưa làm được.",
+     "why": "can't walk = chưa đi được."
+    },
+    {
+     "q": "My mother is 80. I look after ___.",
+     "o": [
+      "she",
+      "hers",
+      "her"
+     ],
+     "a": 2,
+     "hint": "Cần đại từ tân ngữ sau động từ.",
+     "why": "look after her."
+    },
+    {
+     "q": "Mr and Mrs Tran are here. Please ask ___ to wait.",
+     "o": [
+      "they",
+      "them",
+      "their"
+     ],
+     "a": 1,
+     "hint": "Đại từ tân ngữ số nhiều.",
+     "why": "ask them."
+    },
+    {
+     "q": "I am a cardiologist. ___ patients love me.",
+     "o": [
+      "My",
+      "Me",
+      "I"
+     ],
+     "a": 0,
+     "hint": "Cần tính từ sở hữu trước danh từ.",
+     "why": "My patients."
+    },
+    {
+     "q": "Mrs Lan, the nurse is checking ___ blood pressure.",
+     "o": [
+      "you",
+      "yours",
+      "your"
+     ],
+     "a": 2,
+     "hint": "Cần tính từ sở hữu trước danh từ.",
+     "why": "your + danh từ."
+    },
+    {
+     "q": "He ___ speak English, but he can't write it well.",
+     "o": [
+      "cans",
+      "can",
+      "can to"
+     ],
+     "a": 1,
+     "hint": "Sau can là động từ nguyên mẫu.",
+     "why": "He can speak (can không đổi theo ngôi)."
+    },
+    {
+     "q": "Chọn câu lịch sự nhất.",
+     "o": [
+      "Could I examine your leg?",
+      "Give me your leg.",
+      "I examine your leg now?"
+     ],
+     "a": 0,
+     "hint": "Xin phép bệnh nhân lịch sự.",
+     "why": "Could I…? lịch sự hơn Can I…?"
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "She can't hears us.",
+      "She doesn't can hear us.",
+      "She can't hear us."
+     ],
+     "a": 2,
+     "hint": "Sau can't là động từ nguyên mẫu.",
+     "why": "can't + hear."
+    },
+    {
+     "q": "Sam is my colleague. I often work with ___.",
+     "o": [
+      "he",
+      "him",
+      "his"
+     ],
+     "a": 1,
+     "hint": "Đại từ tân ngữ sau giới từ.",
+     "why": "work with him."
+    },
+    {
+     "q": "We need the notes. Can you give ___ the file?",
+     "o": [
+      "us",
+      "we",
+      "our"
+     ],
+     "a": 0,
+     "hint": "Đại từ tân ngữ.",
+     "why": "give us the file."
+    },
+    {
+     "q": "The doctors forgot ___ notes.",
+     "o": [
+      "them",
+      "they",
+      "their"
+     ],
+     "a": 2,
+     "hint": "Tính từ sở hữu trước danh từ.",
+     "why": "their + danh từ."
+    },
+    {
+     "q": "Điền can hoặc can't: Mr Hai has a stroke. He ___ move his right arm.",
+     "a": [
+      "can't",
+      "cannot",
+      "can not"
+     ],
+     "hint": "Anh ấy bị liệt tay phải.",
+     "why": "can't move."
+    },
+    {
+     "q": "Điền đại từ: These are Lan's tablets. Please give ___ to her.",
+     "a": [
+      "them"
+     ],
+     "hint": "Thay cho \"tablets\".",
+     "why": "them = các viên thuốc."
+    },
+    {
+     "q": "Điền: We are doctors and ___ clinic is on the third floor.",
+     "a": [
+      "our"
+     ],
+     "hint": "Tính từ sở hữu của \"we\".",
+     "why": "our clinic."
+    },
+    {
+     "q": "Điền: Could you ___ your mouth, please? (mở)",
+     "a": [
+      "open"
+     ],
+     "hint": "Sau could you là động từ nguyên mẫu.",
+     "why": "Could you open your mouth?"
+    },
+    {
+     "q": "Điền đại từ: Your wife is waiting. Can I speak to ___ ?",
+     "a": [
+      "her"
+     ],
+     "hint": "Đại từ tân ngữ.",
+     "why": "speak to her."
+    },
+    {
+     "q": "Điền (xin phép lịch sự): ___ I sit here?",
+     "a": [
+      "Can",
+      "Could"
+     ],
+     "hint": "Chọn can hoặc could.",
+     "why": "Can/Could I…?"
+    },
+    {
+     "q": "Sửa lỗi: \"She can walks.\" → She can ___",
+     "a": [
+      "walk"
+     ],
+     "hint": "Sau can không thêm -s.",
+     "why": "can + động từ nguyên mẫu."
+    },
+    {
+     "q": "Điền: I am a doctor. ___ name is Hung.",
+     "a": [
+      "My"
+     ],
+     "hint": "Tính từ sở hữu của \"I\".",
+     "why": "My name."
+    }
    ]
   },
   "read": {
@@ -2301,6 +3516,204 @@
      "a": 0,
      "why": "not as high as: không cao bằng."
     }
+   ],
+   "bank": [
+    {
+     "q": "This ward is ___ than ward 2.",
+     "o": [
+      "more quieter",
+      "quieter",
+      "quieten"
+     ],
+     "a": 1,
+     "hint": "\"Quiet\" là tính từ ngắn.",
+     "why": "quiet → quieter than."
+    },
+    {
+     "q": "He is the ___ doctor in the department.",
+     "o": [
+      "youngest",
+      "younger",
+      "most young"
+     ],
+     "a": 0,
+     "hint": "So sánh nhất của tính từ ngắn.",
+     "why": "the + youngest."
+    },
+    {
+     "q": "This operation is ___ than the last one.",
+     "o": [
+      "difficulter",
+      "most difficult",
+      "more difficult"
+     ],
+     "a": 2,
+     "hint": "\"Difficult\" là tính từ dài.",
+     "why": "more difficult than."
+    },
+    {
+     "q": "Your heart is ___ now than last year.",
+     "o": [
+      "gooder",
+      "better",
+      "more good"
+     ],
+     "a": 1,
+     "hint": "Good là tính từ bất quy tắc.",
+     "why": "good → better."
+    },
+    {
+     "q": "It was the ___ day of my career.",
+     "o": [
+      "worst",
+      "baddest",
+      "worse"
+     ],
+     "a": 0,
+     "hint": "So sánh nhất của bad.",
+     "why": "bad → worse → the worst."
+    },
+    {
+     "q": "The pain is not as ___ as yesterday.",
+     "o": [
+      "worse",
+      "worst",
+      "bad"
+     ],
+     "a": 2,
+     "hint": "Cấu trúc not as … as.",
+     "why": "not as + tính từ gốc + as."
+    },
+    {
+     "q": "Is this scanner ___ than the old one?",
+     "o": [
+      "fastest",
+      "faster",
+      "more fast"
+     ],
+     "a": 1,
+     "hint": "\"Fast\" là tính từ ngắn.",
+     "why": "fast → faster than."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "She is as tall as her sister.",
+      "She is as taller as her sister.",
+      "She is as tall than her sister."
+     ],
+     "a": 0,
+     "hint": "Cấu trúc as … as.",
+     "why": "as + tính từ gốc + as."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "Dr Minh is the more experienced doctor here.",
+      "Dr Minh is most experienced doctor here.",
+      "Dr Minh is the most experienced doctor here."
+     ],
+     "a": 2,
+     "hint": "So sánh nhất của tính từ dài, có the.",
+     "why": "the most + tính từ dài."
+    },
+    {
+     "q": "A bypass is ___ serious than a stent.",
+     "o": [
+      "most",
+      "more",
+      "very"
+     ],
+     "a": 1,
+     "hint": "So sánh hơn của tính từ dài.",
+     "why": "more serious than."
+    },
+    {
+     "q": "This is the ___ test of all. It costs the most.",
+     "o": [
+      "most expensive",
+      "more expensive",
+      "expensivest"
+     ],
+     "a": 0,
+     "hint": "So sánh nhất của tính từ dài.",
+     "why": "the most expensive."
+    },
+    {
+     "q": "My blood pressure is ___ than my brother's.",
+     "o": [
+      "lowest",
+      "more low",
+      "lower"
+     ],
+     "a": 2,
+     "hint": "So sánh hai đối tượng.",
+     "why": "low → lower than."
+    },
+    {
+     "q": "(big) The tumour is ___ than last month.",
+     "a": [
+      "bigger"
+     ],
+     "hint": "Tính từ ngắn: gấp đôi phụ âm cuối.",
+     "why": "big → bigger."
+    },
+    {
+     "q": "(healthy) Fish is ___ than fried food.",
+     "a": [
+      "healthier"
+     ],
+     "hint": "Tận cùng -y đổi thành -ier.",
+     "why": "healthy → healthier."
+    },
+    {
+     "q": "(good) This is the ___ result so far.",
+     "a": [
+      "best"
+     ],
+     "hint": "So sánh nhất của good.",
+     "why": "good → better → the best."
+    },
+    {
+     "q": "(dangerous) This disease is ___ than a cold.",
+     "a": [
+      "more dangerous"
+     ],
+     "hint": "Tính từ dài.",
+     "why": "more dangerous than."
+    },
+    {
+     "q": "(hot) The room is ___ than the corridor.",
+     "a": [
+      "hotter"
+     ],
+     "hint": "Gấp đôi phụ âm cuối.",
+     "why": "hot → hotter."
+    },
+    {
+     "q": "Viết lại: My father is 70. My mother is 70. My mother is as ___ as my father.",
+     "a": [
+      "old"
+     ],
+     "hint": "Cấu trúc as … as dùng tính từ gốc.",
+     "why": "as old as."
+    },
+    {
+     "q": "(bad) The weather is ___ today than yesterday.",
+     "a": [
+      "worse"
+     ],
+     "hint": "So sánh hơn của bad.",
+     "why": "bad → worse."
+    },
+    {
+     "q": "(long) It is the ___ operation this year.",
+     "a": [
+      "longest"
+     ],
+     "hint": "So sánh nhất của tính từ ngắn.",
+     "why": "the longest."
+    }
    ]
   },
   "read": {
@@ -2650,6 +4063,206 @@
      ],
      "a": 0,
      "why": "have + never + V3."
+    }
+   ],
+   "bank": [
+    {
+     "q": "I ___ never seen this rare disease.",
+     "o": [
+      "did",
+      "have",
+      "am"
+     ],
+     "a": 1,
+     "hint": "Never đi với hiện tại hoàn thành.",
+     "why": "have never + V3."
+    },
+    {
+     "q": "He ___ in this hospital since 2018.",
+     "o": [
+      "has worked",
+      "worked",
+      "is working"
+     ],
+     "a": 0,
+     "hint": "\"Since 2018\" nối quá khứ với hiện tại.",
+     "why": "has worked since…"
+    },
+    {
+     "q": "She ___ the exam in 2019.",
+     "o": [
+      "has passed",
+      "have passed",
+      "passed"
+     ],
+     "a": 2,
+     "hint": "Có mốc quá khứ rõ ràng.",
+     "why": "in 2019 → quá khứ đơn."
+    },
+    {
+     "q": "Have you ___ the report yet?",
+     "o": [
+      "finish",
+      "finished",
+      "finishing"
+     ],
+     "a": 1,
+     "hint": "Sau have là V3.",
+     "why": "Have you finished…?"
+    },
+    {
+     "q": "We have lived here ___ 2010.",
+     "o": [
+      "since",
+      "for",
+      "ago"
+     ],
+     "a": 0,
+     "hint": "2010 là một mốc thời gian.",
+     "why": "since + mốc thời gian."
+    },
+    {
+     "q": "She has been a nurse ___ eight months.",
+     "o": [
+      "since",
+      "ago",
+      "for"
+     ],
+     "a": 2,
+     "hint": "\"Eight months\" là một khoảng thời gian.",
+     "why": "for + khoảng thời gian."
+    },
+    {
+     "q": "The patient has ___ gone home.",
+     "o": [
+      "yet",
+      "already",
+      "ago"
+     ],
+     "a": 1,
+     "hint": "Việc đã xong rồi.",
+     "why": "already = đã rồi."
+    },
+    {
+     "q": "Has the ambulance arrived ___ ?",
+     "o": [
+      "yet",
+      "already",
+      "since"
+     ],
+     "a": 0,
+     "hint": "Đây là câu hỏi.",
+     "why": "yet dùng trong câu hỏi và phủ định."
+    },
+    {
+     "q": "I ___ a heart attack two years ago.",
+     "o": [
+      "have had",
+      "have",
+      "had"
+     ],
+     "a": 2,
+     "hint": "\"Ago\" là mốc đã qua.",
+     "why": "ago → quá khứ đơn."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "Did you ever been to Japan?",
+      "Have you ever been to Japan?",
+      "Have you ever went to Japan?"
+     ],
+     "a": 1,
+     "hint": "Have + V3; be → been.",
+     "why": "Have you ever been…?"
+    },
+    {
+     "q": "The results ___ not come back yet.",
+     "o": [
+      "have",
+      "has",
+      "did"
+     ],
+     "a": 0,
+     "hint": "\"Results\" số nhiều.",
+     "why": "The results = they → have."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "I have seen him last week.",
+      "I have saw him last week.",
+      "I saw him last week."
+     ],
+     "a": 2,
+     "hint": "\"Last week\" là mốc đã qua.",
+     "why": "last week → quá khứ đơn."
+    },
+    {
+     "q": "Viết V3: Have you ever (see) ___ a heart transplant?",
+     "a": [
+      "seen"
+     ],
+     "hint": "See là động từ bất quy tắc.",
+     "why": "See → saw → seen."
+    },
+    {
+     "q": "Viết V3: She has (be) ___ a nurse since 2015.",
+     "a": [
+      "been"
+     ],
+     "hint": "V3 của be.",
+     "why": "be → been."
+    },
+    {
+     "q": "Viết V3: He has already (take) ___ his medicine.",
+     "a": [
+      "taken"
+     ],
+     "hint": "V3 của take.",
+     "why": "take → took → taken."
+    },
+    {
+     "q": "Điền for/since: He has had diabetes ___ 2012.",
+     "a": [
+      "since"
+     ],
+     "hint": "2012 là mốc thời gian.",
+     "why": "since 2012."
+    },
+    {
+     "q": "Điền for/since: He has had diabetes ___ ten years.",
+     "a": [
+      "for"
+     ],
+     "hint": "\"Ten years\" là khoảng thời gian.",
+     "why": "for ten years."
+    },
+    {
+     "q": "Viết câu phủ định: \"I have seen the result.\" → I ___ the result yet.",
+     "a": [
+      "haven't seen",
+      "have not seen"
+     ],
+     "hint": "have not + V3.",
+     "why": "haven't seen … yet."
+    },
+    {
+     "q": "Viết câu hỏi: (you / ever / try / this test) → ___",
+     "a": [
+      "Have you ever tried this test",
+      "Have you ever tried this test?"
+     ],
+     "hint": "Have + chủ ngữ + ever + V3.",
+     "why": "Have you ever tried this test?"
+    },
+    {
+     "q": "Viết dạng đúng: The surgeon (arrive) ___ at 8 yesterday.",
+     "a": [
+      "arrived"
+     ],
+     "hint": "\"Yesterday\" → quá khứ đơn.",
+     "why": "Quá khứ đơn: arrived."
     }
    ]
   },
@@ -3001,6 +4614,207 @@
      "a": 1,
      "why": "If + hiện tại đơn, will + V."
     }
+   ],
+   "bank": [
+    {
+     "q": "If you take this tablet, the pain ___ go away.",
+     "o": [
+      "would",
+      "will",
+      "did"
+     ],
+     "a": 1,
+     "hint": "Mệnh đề chính của câu điều kiện loại 1.",
+     "why": "If + hiện tại đơn, will + V."
+    },
+    {
+     "q": "If the test ___ normal, you can go home.",
+     "o": [
+      "is",
+      "will be",
+      "would be"
+     ],
+     "a": 0,
+     "hint": "Mệnh đề if dùng thì nào?",
+     "why": "Sau if dùng hiện tại đơn, không dùng will."
+    },
+    {
+     "q": "The patient is very pale and weak. He ___ faint.",
+     "o": [
+      "goes to",
+      "going to",
+      "is going to"
+     ],
+     "a": 2,
+     "hint": "Dự đoán dựa trên dấu hiệu đang thấy.",
+     "why": "Có dấu hiệu → be going to."
+    },
+    {
+     "q": "I have decided. I ___ apply for the cardiology course next year.",
+     "o": [
+      "am going",
+      "am going to",
+      "going to"
+     ],
+     "a": 1,
+     "hint": "Dự định đã có từ trước.",
+     "why": "Dự định → am going to + V."
+    },
+    {
+     "q": "Wait, I ___ help you with that bag.",
+     "o": [
+      "will",
+      "am going to",
+      "do"
+     ],
+     "a": 0,
+     "hint": "Quyết định ngay lúc nói.",
+     "why": "Quyết định tức thì → will."
+    },
+    {
+     "q": "I promise I ___ call you tomorrow.",
+     "o": [
+      "am going",
+      "do",
+      "will"
+     ],
+     "a": 2,
+     "hint": "Đây là một lời hứa.",
+     "why": "Lời hứa → will."
+    },
+    {
+     "q": "You will recover faster ___ you rest.",
+     "o": [
+      "unless",
+      "if",
+      "then"
+     ],
+     "a": 1,
+     "hint": "Cần từ chỉ điều kiện.",
+     "why": "If you rest, … = nếu anh nghỉ."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "If it rains, we will cancel the clinic.",
+      "If it will rain, we will cancel the clinic.",
+      "If it rains, we cancelled the clinic."
+     ],
+     "a": 0,
+     "hint": "Mệnh đề if không dùng will.",
+     "why": "If + hiện tại đơn, will + V."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "We will start if he will agree.",
+      "We start will if he agrees.",
+      "We will start if he agrees."
+     ],
+     "a": 2,
+     "hint": "Mệnh đề if không dùng will.",
+     "why": "… if he agrees."
+    },
+    {
+     "q": "If you ___ your medicine, you will get worse.",
+     "o": [
+      "won't take",
+      "don't take",
+      "didn't take"
+     ],
+     "a": 1,
+     "hint": "Mệnh đề if dùng hiện tại đơn.",
+     "why": "If you don't take…"
+    },
+    {
+     "q": "If I ___ the result, I will phone you.",
+     "o": [
+      "get",
+      "will get",
+      "would get"
+     ],
+     "a": 0,
+     "hint": "Mệnh đề if dùng hiện tại đơn.",
+     "why": "If I get…"
+    },
+    {
+     "q": "In my opinion, the new drug ___ help many patients.",
+     "o": [
+      "does",
+      "is",
+      "will"
+     ],
+     "a": 2,
+     "hint": "Dự đoán theo ý kiến cá nhân.",
+     "why": "Ý kiến về tương lai → will."
+    },
+    {
+     "q": "(be) If the test ___ positive, we will start treatment.",
+     "a": [
+      "is"
+     ],
+     "hint": "Mệnh đề if dùng hiện tại đơn.",
+     "why": "If the test is positive…"
+    },
+    {
+     "q": "(feel) If you ___ better tomorrow, you can go home.",
+     "a": [
+      "feel"
+     ],
+     "hint": "Mệnh đề if dùng hiện tại đơn.",
+     "why": "If you feel…"
+    },
+    {
+     "q": "Điền: I think the new drug ___ work well.",
+     "a": [
+      "will"
+     ],
+     "hint": "Dự đoán theo ý kiến.",
+     "why": "I think … will work."
+    },
+    {
+     "q": "Viết dạng đúng: They ___ (do) an MRI next week. (be going to)",
+     "a": [
+      "are going to do",
+      "'re going to do"
+     ],
+     "hint": "Dự định: be going to + V.",
+     "why": "They are going to do an MRI."
+    },
+    {
+     "q": "Viết câu phủ định: \"I will tell him.\" → I ___ him.",
+     "a": [
+      "won't tell",
+      "will not tell"
+     ],
+     "hint": "will not + động từ nguyên mẫu.",
+     "why": "I won't tell him."
+    },
+    {
+     "q": "Viết dạng đúng: If you (take) ___ the tablets every day, your BP will fall.",
+     "a": [
+      "take"
+     ],
+     "hint": "Mệnh đề if dùng hiện tại đơn.",
+     "why": "If you take…"
+    },
+    {
+     "q": "Điền: You will recover ___ you rest.",
+     "a": [
+      "if"
+     ],
+     "hint": "Từ chỉ điều kiện, đứng giữa câu không cần dấu phẩy.",
+     "why": "… if you rest."
+    },
+    {
+     "q": "Viết dạng đúng: He (not / come) ___ tomorrow. He is on leave. (will)",
+     "a": [
+      "won't come",
+      "will not come"
+     ],
+     "hint": "will not + động từ nguyên mẫu.",
+     "why": "He won't come tomorrow."
+    }
    ]
   },
   "read": {
@@ -3141,6 +4955,5490 @@
       ]
      ],
      "frame": "I will see you … for a follow-up."
+    }
+   ]
+  }
+ },
+ "c10": {
+  "grammar": {
+   "id": "c10-g",
+   "type": "grammar",
+   "title": "Đếm được, không đếm được và chỉ lượng",
+   "en": "Countable and uncountable nouns; some, any, much, many",
+   "def": "Khi nói về chế độ ăn, anh cần phân biệt danh từ đếm được (an egg, two eggs) và không đếm được (rice, milk), vì từ chỉ lượng đi kèm sẽ khác nhau.",
+   "rules": [
+    {
+     "t": "Đếm được và không đếm được",
+     "f": "an apple / two apples · rice, milk, water (không thêm -s, không dùng a/an)",
+     "ex": [
+      [
+       "I eat an apple and two eggs.",
+       "Tôi ăn một quả táo và hai quả trứng."
+      ],
+      [
+       "Rice and fish are good for you.",
+       "Cơm và cá tốt cho anh."
+      ]
+     ]
+    },
+    {
+     "t": "some và any",
+     "f": "some: câu khẳng định · any: câu phủ định và câu hỏi",
+     "ex": [
+      [
+       "He eats some fruit every day.",
+       "Ông ấy ăn một ít trái cây mỗi ngày."
+      ],
+      [
+       "I don't take any sugar. Do you take any?",
+       "Tôi không cho đường. Anh có cho không?"
+      ]
+     ]
+    },
+    {
+     "t": "much và many",
+     "f": "much + không đếm được · many + đếm được số nhiều · too much / too many = quá nhiều",
+     "ex": [
+      [
+       "He doesn't eat much meat.",
+       "Ông ấy không ăn nhiều thịt."
+      ],
+      [
+       "She eats too many biscuits.",
+       "Bà ấy ăn quá nhiều bánh quy."
+      ]
+     ]
+    },
+    {
+     "t": "a few, a little, How much/How many",
+     "f": "a few + đếm được · a little + không đếm được · How many + đếm được? · How much + không đếm được?",
+     "ex": [
+      [
+       "Eat a few nuts and a little cheese.",
+       "Hãy ăn vài hạt và một chút phô mai."
+      ],
+      [
+       "How many eggs do you eat? How much milk do you drink?",
+       "Anh ăn bao nhiêu quả trứng? Anh uống bao nhiêu sữa?"
+      ]
+     ]
+    }
+   ],
+   "model": {
+    "task": "Viết câu hỏi: \"Một ngày anh uống bao nhiêu nước?\"",
+    "steps": [
+     "\"Nước\" (water) là danh từ không đếm được nên hỏi bằng \"How much\".",
+     "Câu hỏi hiện tại đơn dùng trợ động từ \"do\" + chủ ngữ + động từ nguyên mẫu.",
+     "\"Một ngày\" là \"a day\" đặt cuối câu."
+    ],
+    "answer": "How much water do you drink a day?",
+    "hl": [
+     "How much",
+     "water"
+    ]
+   },
+   "mistakes": [
+    {
+     "bad": "He eats too much biscuits.",
+     "good": "He eats too many biscuits.",
+     "why": "Biscuits đếm được, số nhiều: dùng many."
+    },
+    {
+     "bad": "I don't have some sugar.",
+     "good": "I don't have any sugar.",
+     "why": "Câu phủ định dùng any, không dùng some."
+    },
+    {
+     "bad": "How many water do you drink?",
+     "good": "How much water do you drink?",
+     "why": "Water không đếm được: dùng How much."
+    },
+    {
+     "bad": "I eat a little nuts.",
+     "good": "I eat a few nuts.",
+     "why": "Nuts đếm được số nhiều: dùng a few."
+    }
+   ],
+   "practice": [
+    {
+     "q": "Do you eat ___ fruit?",
+     "o": [
+      "a",
+      "any",
+      "many"
+     ],
+     "a": 1,
+     "hint": "Câu hỏi, danh từ không đếm được.",
+     "why": "Fruit không đếm được; câu hỏi dùng any."
+    },
+    {
+     "q": "He doesn't drink ___ coffee.",
+     "o": [
+      "many",
+      "much",
+      "a few"
+     ],
+     "a": 1,
+     "hint": "Coffee không đếm được.",
+     "why": "Phủ định + không đếm được: much."
+    },
+    {
+     "q": "She eats ___ biscuits with her tea.",
+     "o": [
+      "a few",
+      "a little",
+      "much"
+     ],
+     "a": 0,
+     "hint": "Biscuits đếm được số nhiều.",
+     "why": "a few + danh từ đếm được số nhiều."
+    },
+    {
+     "q": "How ___ eggs do you eat a week?",
+     "o": [
+      "much",
+      "many",
+      "any"
+     ],
+     "a": 1,
+     "hint": "Eggs đếm được.",
+     "why": "How many + đếm được số nhiều."
+    },
+    {
+     "q": "Điền: How ___ salt do you use?",
+     "a": [
+      "much"
+     ],
+     "hint": "Salt không đếm được.",
+     "why": "How much + không đếm được."
+    },
+    {
+     "q": "Điền some hoặc any: I don't eat ___ red meat.",
+     "a": [
+      "any"
+     ],
+     "hint": "Câu phủ định.",
+     "why": "Phủ định dùng any."
+    }
+   ],
+   "check": [
+    {
+     "q": "I have ___ apple for breakfast.",
+     "o": [
+      "a",
+      "an",
+      "some"
+     ],
+     "a": 1,
+     "why": "Apple bắt đầu bằng nguyên âm: an."
+    },
+    {
+     "q": "Add ___ oil to the salad.",
+     "o": [
+      "a little",
+      "a few",
+      "many"
+     ],
+     "a": 0,
+     "why": "Oil không đếm được: a little."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "He eats too much eggs.",
+      "He eats too many eggs.",
+      "He eat too many eggs."
+     ],
+     "a": 1,
+     "why": "Eggs đếm được số nhiều: too many."
+    },
+    {
+     "q": "Do you take ___ sugar?",
+     "o": [
+      "any",
+      "many",
+      "a few"
+     ],
+     "a": 0,
+     "why": "Câu hỏi, không đếm được: any."
+    },
+    {
+     "q": "Điền: He eats very ___ meat. (rất ít)",
+     "a": [
+      "little"
+     ],
+     "why": "Meat không đếm được: very little."
+    },
+    {
+     "q": "Điền How much hoặc How many: ___ meals do you eat a day?",
+     "a": [
+      "How many",
+      "how many"
+     ],
+     "why": "Meals đếm được: How many."
+    }
+   ],
+   "bank": [
+    {
+     "q": "There is ___ rice on the plate.",
+     "o": [
+      "a",
+      "many",
+      "some"
+     ],
+     "a": 2,
+     "hint": "Rice không đếm được.",
+     "why": "Rice không đếm được: dùng some, không dùng a hay many."
+    },
+    {
+     "q": "I eat ___ egg every morning.",
+     "o": [
+      "an",
+      "much",
+      "some"
+     ],
+     "a": 0,
+     "hint": "Egg đếm được, số ít, bắt đầu bằng nguyên âm.",
+     "why": "Số ít + nguyên âm: an."
+    },
+    {
+     "q": "She doesn't drink ___ milk.",
+     "o": [
+      "a few",
+      "much",
+      "many"
+     ],
+     "a": 1,
+     "hint": "Milk không đếm được.",
+     "why": "Phủ định + không đếm được: much."
+    },
+    {
+     "q": "Does he eat ___ vegetables?",
+     "o": [
+      "much",
+      "any",
+      "a"
+     ],
+     "a": 1,
+     "hint": "Vegetables số nhiều, câu hỏi.",
+     "why": "Câu hỏi + số nhiều: any."
+    },
+    {
+     "q": "How ___ sugar do you take?",
+     "o": [
+      "few",
+      "many",
+      "much"
+     ],
+     "a": 2,
+     "hint": "Sugar không đếm được.",
+     "why": "How much + không đếm được."
+    },
+    {
+     "q": "He eats too ___ chips.",
+     "o": [
+      "many",
+      "little",
+      "much"
+     ],
+     "a": 0,
+     "hint": "Chips đếm được số nhiều.",
+     "why": "too many + đếm được số nhiều."
+    },
+    {
+     "q": "I have ___ nuts in my bag.",
+     "o": [
+      "a little",
+      "much",
+      "a few"
+     ],
+     "a": 2,
+     "hint": "Nuts đếm được.",
+     "why": "a few + đếm được số nhiều."
+    },
+    {
+     "q": "Take ___ water with your tablet.",
+     "o": [
+      "a few",
+      "a little",
+      "many"
+     ],
+     "a": 1,
+     "hint": "Water không đếm được.",
+     "why": "a little + không đếm được."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "I don't eat any fish.",
+      "I don't eat some fish.",
+      "I eat any fish."
+     ],
+     "a": 0,
+     "why": "Phủ định dùng any."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "How much cheese do you eat?",
+      "How much cheeses do you eat?",
+      "How many cheese do you eat?"
+     ],
+     "a": 0,
+     "why": "Cheese không đếm được: How much."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "He drinks too many tea.",
+      "He drinks too much tea.",
+      "He drinks too much teas."
+     ],
+     "a": 1,
+     "why": "Tea không đếm được: too much."
+    },
+    {
+     "q": "They don't eat ___ red meat.",
+     "o": [
+      "many of",
+      "a lot",
+      "much"
+     ],
+     "a": 2,
+     "hint": "Meat không đếm được; câu phủ định.",
+     "why": "much + không đếm được trong câu phủ định."
+    },
+    {
+     "q": "Điền a few hoặc a little: I eat ___ beans with my rice.",
+     "a": [
+      "a few"
+     ],
+     "hint": "Beans đếm được.",
+     "why": "a few + đếm được số nhiều."
+    },
+    {
+     "q": "Điền a few hoặc a little: Add ___ salt to the soup.",
+     "a": [
+      "a little"
+     ],
+     "hint": "Salt không đếm được.",
+     "why": "a little + không đếm được."
+    },
+    {
+     "q": "Điền some hoặc any: Does he eat ___ fish?",
+     "a": [
+      "any"
+     ],
+     "hint": "Câu hỏi thường.",
+     "why": "Câu hỏi thường dùng any."
+    },
+    {
+     "q": "Điền much hoặc many: She doesn't eat ___ biscuits.",
+     "a": [
+      "many"
+     ],
+     "hint": "Biscuits đếm được.",
+     "why": "many + đếm được số nhiều."
+    },
+    {
+     "q": "Điền much hoặc many: We don't have ___ time.",
+     "a": [
+      "much"
+     ],
+     "hint": "Time không đếm được.",
+     "why": "much + không đếm được."
+    },
+    {
+     "q": "Điền some hoặc any: I have ___ apples in the bag.",
+     "a": [
+      "some"
+     ],
+     "hint": "Câu khẳng định.",
+     "why": "Khẳng định dùng some."
+    },
+    {
+     "q": "Điền How much hoặc How many: ___ biscuits do you eat?",
+     "a": [
+      "How many",
+      "how many"
+     ],
+     "hint": "Biscuits đếm được.",
+     "why": "How many + đếm được số nhiều."
+    },
+    {
+     "q": "Điền a hoặc an: He has ___ orange for lunch.",
+     "a": [
+      "an"
+     ],
+     "hint": "Orange đếm được, số ít, bắt đầu bằng nguyên âm.",
+     "why": "Số ít + nguyên âm: an."
+    }
+   ]
+  },
+  "read": {
+   "id": "c10-r",
+   "type": "read",
+   "title": "Dịch: Dặn dò chế độ ăn sau khi ra viện",
+   "text": "Bác sĩ dặn bệnh nhân về chế độ ăn sau khi ra viện.",
+   "items": [
+    {
+     "vi": "Ông nên ăn nhiều rau.",
+     "en": [
+      "You should eat a lot of vegetables.",
+      "You should eat lots of vegetables.",
+      "You should eat plenty of vegetables.",
+      "You should eat many vegetables."
+     ],
+     "keys": [
+      [
+       "a lot of",
+       "nhiều"
+      ],
+      [
+       "vegetables",
+       "rau"
+      ]
+     ],
+     "frame": "You should eat … vegetables."
+    },
+    {
+     "vi": "Ông đừng ăn quá nhiều muối.",
+     "en": [
+      "Don't eat too much salt.",
+      "Do not eat too much salt.",
+      "You shouldn't eat too much salt.",
+      "You should not eat too much salt.",
+      "You mustn't eat too much salt."
+     ],
+     "keys": [
+      [
+       "too much",
+       "quá nhiều"
+      ],
+      [
+       "salt",
+       "muối"
+      ]
+     ],
+     "frame": "Don't eat too much …"
+    },
+    {
+     "vi": "Một ngày ông uống bao nhiêu nước?",
+     "en": [
+      "How much water do you drink a day?",
+      "How much water do you drink every day?",
+      "How much water do you drink each day?",
+      "How much water do you drink per day?"
+     ],
+     "keys": [
+      [
+       "How much",
+       "bao nhiêu (không đếm được)"
+      ],
+      [
+       "water",
+       "nước"
+      ]
+     ],
+     "frame": "How much … do you drink a day?"
+    },
+    {
+     "vi": "Tôi không ăn nhiều thịt đỏ.",
+     "en": [
+      "I don't eat much red meat.",
+      "I do not eat much red meat.",
+      "I don't eat a lot of red meat.",
+      "I do not eat a lot of red meat."
+     ],
+     "keys": [
+      [
+       "much",
+       "nhiều"
+      ],
+      [
+       "red meat",
+       "thịt đỏ"
+      ]
+     ],
+     "frame": "I don't eat much …"
+    },
+    {
+     "vi": "Ông ấy chỉ ăn một ít cơm.",
+     "en": [
+      "He only eats a little rice.",
+      "He eats only a little rice.",
+      "He just eats a little rice.",
+      "He eats just a little rice."
+     ],
+     "keys": [
+      [
+       "a little",
+       "một ít"
+      ],
+      [
+       "rice",
+       "cơm"
+      ]
+     ],
+     "frame": "He only eats a little …"
+    },
+    {
+     "vi": "Bà ấy ăn vài hạt mỗi ngày.",
+     "en": [
+      "She eats a few nuts every day.",
+      "She eats a few nuts a day.",
+      "She eats a few nuts each day.",
+      "She has a few nuts every day."
+     ],
+     "keys": [
+      [
+       "a few",
+       "vài"
+      ],
+      [
+       "nuts",
+       "hạt"
+      ]
+     ],
+     "frame": "She eats a few … every day."
+    }
+   ]
+  }
+ },
+ "c11": {
+  "grammar": {
+   "id": "c11-g",
+   "type": "grammar",
+   "title": "There is / there are, giới từ nơi chốn và chỉ đường",
+   "en": "There is / there are; prepositions of place; giving directions",
+   "def": "Anh dùng \"there is / there are\" để nói trong bệnh viện có gì, giới từ để nói nó ở đâu, và câu mệnh lệnh ngắn (Go…, Turn…) để chỉ đường cho bệnh nhân hay đồng nghiệp.",
+   "rules": [
+    {
+     "t": "There is / there are",
+     "f": "There is + danh từ số ít hoặc không đếm được · There are + danh từ số nhiều",
+     "ex": [
+      [
+       "There is a lift near reception.",
+       "Có một thang máy gần quầy tiếp đón."
+      ],
+      [
+       "There are two wards on this floor.",
+       "Tầng này có hai khu điều trị."
+      ]
+     ]
+    },
+    {
+     "t": "Phủ định và câu hỏi",
+     "f": "There isn't / aren't (any) · Is there …? · Are there any …?",
+     "ex": [
+      [
+       "There isn't a pharmacy here.",
+       "Ở đây không có hiệu thuốc."
+      ],
+      [
+       "Are there any toilets on this floor?",
+       "Tầng này có nhà vệ sinh nào không?"
+      ]
+     ]
+    },
+    {
+     "t": "Giới từ nơi chốn",
+     "f": "on the second floor · at the end of the corridor · next to · opposite · between A and B · behind",
+     "ex": [
+      [
+       "The clinic is on the second floor.",
+       "Phòng khám ở tầng hai."
+      ],
+      [
+       "The lift is between reception and the pharmacy.",
+       "Thang máy ở giữa quầy tiếp đón và hiệu thuốc."
+      ]
+     ]
+    },
+    {
+     "t": "Chỉ đường bằng câu mệnh lệnh",
+     "f": "Go along / straight on · Turn left / right · Go past … · It's on your left (không có chủ ngữ)",
+     "ex": [
+      [
+       "Go along the corridor and turn left.",
+       "Đi dọc hành lang rồi rẽ trái."
+      ],
+      [
+       "Go past the lift. The ward is on your right.",
+       "Đi qua thang máy. Khu điều trị ở bên phải anh."
+      ]
+     ]
+    }
+   ],
+   "model": {
+    "task": "Viết lời chỉ đường: \"Đi dọc hành lang, rẽ trái, phòng thông tim ở bên phải.\"",
+    "steps": [
+     "Chỉ đường dùng câu mệnh lệnh: \"Go along the corridor\", \"turn left\".",
+     "Vị trí cuối cùng dùng \"is on your right\".",
+     "Nối các phần bằng dấu phẩy và \"and\"."
+    ],
+    "answer": "Go along the corridor, turn left, and the cath lab is on your right.",
+    "hl": [
+     "Go along",
+     "turn left"
+    ]
+   },
+   "mistakes": [
+    {
+     "bad": "There have a lift on this floor.",
+     "good": "There is a lift on this floor.",
+     "why": "Nói \"có\" cái gì ở đâu dùng there is / there are, không dùng have."
+    },
+    {
+     "bad": "There is two lifts in the hospital.",
+     "good": "There are two lifts in the hospital.",
+     "why": "Lifts là số nhiều nên dùng there are."
+    },
+    {
+     "bad": "The pharmacy is in the second floor.",
+     "good": "The pharmacy is on the second floor.",
+     "why": "Tầng lầu dùng giới từ on."
+    },
+    {
+     "bad": "You turn to left.",
+     "good": "Turn left.",
+     "why": "Chỉ đường dùng mệnh lệnh, không có \"to\" trước left."
+    }
+   ],
+   "practice": [
+    {
+     "q": "There ___ a canteen on the first floor.",
+     "o": [
+      "are",
+      "is",
+      "have"
+     ],
+     "a": 1,
+     "hint": "Canteen số ít.",
+     "why": "Số ít: there is."
+    },
+    {
+     "q": "There ___ three lifts in the building.",
+     "o": [
+      "is",
+      "are",
+      "has"
+     ],
+     "a": 1,
+     "hint": "Lifts số nhiều.",
+     "why": "Số nhiều: there are."
+    },
+    {
+     "q": "The clinic is ___ the second floor.",
+     "o": [
+      "in",
+      "at",
+      "on"
+     ],
+     "a": 2,
+     "hint": "Tầng lầu.",
+     "why": "Tầng dùng on."
+    },
+    {
+     "q": "The pharmacy is ___ the lift and the canteen.",
+     "o": [
+      "between",
+      "opposite",
+      "behind"
+     ],
+     "a": 0,
+     "hint": "Ở giữa hai nơi.",
+     "why": "between A and B."
+    },
+    {
+     "q": "Điền: ___ there a toilet on this floor?",
+     "a": [
+      "Is",
+      "is"
+     ],
+     "hint": "Toilet số ít, câu hỏi.",
+     "why": "Is there + số ít?"
+    },
+    {
+     "q": "Điền: Go ___ the corridor and turn left. (dọc theo)",
+     "a": [
+      "along"
+     ],
+     "hint": "Đi dọc theo.",
+     "why": "go along + nơi chốn."
+    }
+   ],
+   "check": [
+    {
+     "q": "There ___ any beds in this room.",
+     "o": [
+      "isn't",
+      "aren't",
+      "don't"
+     ],
+     "a": 1,
+     "why": "Any + số nhiều: there aren't."
+    },
+    {
+     "q": "The canteen is ___ the main entrance. (đối diện)",
+     "o": [
+      "next",
+      "opposite",
+      "between"
+     ],
+     "a": 1,
+     "why": "Opposite = đối diện."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "You turn to right.",
+      "Turn right.",
+      "Turn to the right at."
+     ],
+     "a": 1,
+     "why": "Chỉ đường dùng mệnh lệnh: Turn right."
+    },
+    {
+     "q": "The waiting room is ___ the end of the corridor.",
+     "o": [
+      "on",
+      "in",
+      "at"
+     ],
+     "a": 2,
+     "why": "at the end of."
+    },
+    {
+     "q": "Điền: There ___ six beds in the ward.",
+     "a": [
+      "are"
+     ],
+     "why": "Beds số nhiều: there are."
+    },
+    {
+     "q": "Điền: Go ___ the pharmacy and turn left. (đi ngang qua)",
+     "a": [
+      "past"
+     ],
+     "why": "go past = đi ngang qua."
+    }
+   ],
+   "bank": [
+    {
+     "q": "There ___ an office on this floor.",
+     "o": [
+      "have",
+      "are",
+      "is"
+     ],
+     "a": 2,
+     "hint": "Office số ít, bắt đầu bằng nguyên âm.",
+     "why": "Số ít: there is."
+    },
+    {
+     "q": "There ___ two doors in the room.",
+     "o": [
+      "are",
+      "has",
+      "is"
+     ],
+     "a": 0,
+     "hint": "Doors số nhiều.",
+     "why": "Số nhiều: there are."
+    },
+    {
+     "q": "___ there a lift in the building?",
+     "o": [
+      "Are",
+      "Is",
+      "Do"
+     ],
+     "a": 1,
+     "hint": "Lift số ít.",
+     "why": "Is there + số ít?"
+    },
+    {
+     "q": "___ there any stairs here?",
+     "o": [
+      "Is",
+      "Are",
+      "Have"
+     ],
+     "a": 1,
+     "hint": "Stairs số nhiều.",
+     "why": "Are there any + số nhiều?"
+    },
+    {
+     "q": "There ___ a pharmacy in the main building.",
+     "o": [
+      "aren't",
+      "doesn't",
+      "isn't"
+     ],
+     "a": 2,
+     "hint": "Pharmacy số ít, phủ định.",
+     "why": "Số ít phủ định: there isn't."
+    },
+    {
+     "q": "The ward is ___ the third floor.",
+     "o": [
+      "on",
+      "at",
+      "in"
+     ],
+     "a": 0,
+     "hint": "Tầng lầu.",
+     "why": "Tầng dùng on."
+    },
+    {
+     "q": "The toilet is ___ the lift. (cạnh)",
+     "o": [
+      "between",
+      "above",
+      "next to"
+     ],
+     "a": 2,
+     "hint": "Cạnh một vật.",
+     "why": "next to = ở cạnh."
+    },
+    {
+     "q": "The cath lab is ___ the clinic and the ward.",
+     "o": [
+      "behind",
+      "between",
+      "on"
+     ],
+     "a": 1,
+     "hint": "Giữa hai nơi.",
+     "why": "between A and B."
+    },
+    {
+     "q": "The shop is ___ the pharmacy. (đối diện)",
+     "o": [
+      "opposite",
+      "at",
+      "on"
+     ],
+     "a": 0,
+     "hint": "Hai nơi nhìn thẳng vào nhau.",
+     "why": "opposite = đối diện."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "Turn left at the lift.",
+      "You turn at left the lift.",
+      "Turn to left at the lift."
+     ],
+     "a": 0,
+     "why": "Turn left at + nơi chốn."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "There has a desk in the room.",
+      "There is a desk in the room.",
+      "There are a desk in the room."
+     ],
+     "a": 1,
+     "why": "There is + số ít."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "Go to along this corridor.",
+      "Go along of this corridor.",
+      "Go along this corridor."
+     ],
+     "a": 2,
+     "why": "go along + nơi chốn, không có of hay to."
+    },
+    {
+     "q": "Điền: Go ___ on, then turn right. (thẳng)",
+     "a": [
+      "straight"
+     ],
+     "hint": "Đi thẳng.",
+     "why": "go straight on."
+    },
+    {
+     "q": "Điền: Turn ___ at the lift. (bên phải)",
+     "a": [
+      "right"
+     ],
+     "hint": "Ngược với left.",
+     "why": "turn right."
+    },
+    {
+     "q": "Điền: How many rooms ___ there on this floor?",
+     "a": [
+      "are"
+     ],
+     "hint": "Rooms số nhiều.",
+     "why": "How many + số nhiều + are there?"
+    },
+    {
+     "q": "Điền dạng phủ định: There ___ a toilet near the entrance.",
+     "a": [
+      "isn't",
+      "is not"
+     ],
+     "hint": "Phủ định số ít.",
+     "why": "There isn't / is not."
+    },
+    {
+     "q": "Điền: The ward is at the ___ of the corridor. (cuối)",
+     "a": [
+      "end"
+     ],
+     "hint": "Cuối hành lang.",
+     "why": "at the end of."
+    },
+    {
+     "q": "Điền: Follow the ___ to the cath lab. (biển chỉ dẫn)",
+     "a": [
+      "signs",
+      "sign"
+     ],
+     "hint": "Chữ trên tường chỉ lối.",
+     "why": "follow the signs."
+    },
+    {
+     "q": "Điền: The clinic is ___ the pharmacy. (ở phía trên)",
+     "a": [
+      "above"
+     ],
+     "hint": "Tầng cao hơn.",
+     "why": "above = ở phía trên."
+    },
+    {
+     "q": "Điền: Excuse me, I am ___. Where is reception? (bị lạc)",
+     "a": [
+      "lost"
+     ],
+     "hint": "Không biết đường.",
+     "why": "I am lost = tôi bị lạc."
+    }
+   ]
+  },
+  "read": {
+   "id": "c11-r",
+   "type": "read",
+   "title": "Dịch: Chỉ đường cho thân nhân bệnh nhân",
+   "text": "Bác sĩ chỉ đường cho một thân nhân đang đi tìm phòng chờ của khoa tim.",
+   "items": [
+    {
+     "vi": "Trên tầng này có một căng tin.",
+     "en": [
+      "There is a canteen on this floor.",
+      "There's a canteen on this floor.",
+      "There is a canteen on this level."
+     ],
+     "keys": [
+      [
+       "There is",
+       "có"
+      ],
+      [
+       "on this floor",
+       "trên tầng này"
+      ]
+     ],
+     "frame": "There is … on this floor."
+    },
+    {
+     "vi": "Khoa tim mạch ở tầng ba.",
+     "en": [
+      "The cardiology department is on the third floor.",
+      "Cardiology is on the third floor.",
+      "The cardiology department is on the 3rd floor.",
+      "The cardiology ward is on the third floor."
+     ],
+     "keys": [
+      [
+       "on the third floor",
+       "ở tầng ba"
+      ],
+      [
+       "cardiology",
+       "tim mạch"
+      ]
+     ],
+     "frame": "The cardiology department is on …"
+    },
+    {
+     "vi": "Đi thẳng dọc hành lang.",
+     "en": [
+      "Go straight along the corridor.",
+      "Go straight down the corridor.",
+      "Go along the corridor.",
+      "Walk straight along the corridor.",
+      "Go straight on along the corridor."
+     ],
+     "keys": [
+      [
+       "go straight",
+       "đi thẳng"
+      ],
+      [
+       "along the corridor",
+       "dọc hành lang"
+      ]
+     ],
+     "frame": "Go straight along …"
+    },
+    {
+     "vi": "Rẽ trái ở thang máy.",
+     "en": [
+      "Turn left at the lift.",
+      "Turn left at the lifts.",
+      "Turn left by the lift.",
+      "Turn left at the elevator."
+     ],
+     "keys": [
+      [
+       "turn left",
+       "rẽ trái"
+      ],
+      [
+       "lift",
+       "thang máy"
+      ]
+     ],
+     "frame": "Turn left at …"
+    },
+    {
+     "vi": "Hiệu thuốc ở đối diện lối vào.",
+     "en": [
+      "The pharmacy is opposite the entrance.",
+      "The pharmacy is opposite the main entrance.",
+      "The pharmacy is across from the entrance."
+     ],
+     "keys": [
+      [
+       "opposite",
+       "đối diện"
+      ],
+      [
+       "entrance",
+       "lối vào"
+      ]
+     ],
+     "frame": "The pharmacy is opposite …"
+    },
+    {
+     "vi": "Có nhà vệ sinh nào gần đây không?",
+     "en": [
+      "Is there a toilet near here?",
+      "Is there a toilet nearby?",
+      "Is there a toilet around here?",
+      "Is there a toilet close to here?"
+     ],
+     "keys": [
+      [
+       "Is there",
+       "có … không"
+      ],
+      [
+       "near here",
+       "gần đây"
+      ]
+     ],
+     "frame": "Is there a toilet …?"
+    }
+   ]
+  }
+ },
+ "c12": {
+  "grammar": {
+   "id": "c12-g",
+   "type": "grammar",
+   "title": "Trạng từ tần suất, How often và số lần",
+   "en": "Adverbs of frequency; How often; once/twice a day",
+   "def": "Khi hỏi thói quen của bệnh nhân hay dặn lịch dùng thuốc, anh cần trạng từ tần suất, câu hỏi How often và cách nói số lần trong một khoảng thời gian.",
+   "rules": [
+    {
+     "t": "Các trạng từ tần suất",
+     "f": "always (100%) · usually · often · sometimes · rarely / seldom · never (0%)",
+     "ex": [
+      [
+       "I always take my tablets.",
+       "Tôi luôn uống thuốc."
+      ],
+      [
+       "He rarely drinks alcohol.",
+       "Ông ấy hiếm khi uống rượu bia."
+      ]
+     ]
+    },
+    {
+     "t": "Vị trí: trước động từ thường, sau to be",
+     "f": "S + trạng từ + V · S + be + trạng từ · phủ định: don't + often / always",
+     "ex": [
+      [
+       "She usually walks to work.",
+       "Bà ấy thường đi bộ đi làm."
+      ],
+      [
+       "He is never late. I don't often eat out.",
+       "Ông ấy không bao giờ muộn. Tôi không thường ăn ngoài."
+      ]
+     ]
+    },
+    {
+     "t": "How often …?",
+     "f": "How often + do/does + S + V? · trả lời bằng trạng từ hoặc số lần",
+     "ex": [
+      [
+       "How often do you exercise?",
+       "Anh tập thể dục bao lâu một lần?"
+      ],
+      [
+       "How often does she check her blood pressure?",
+       "Bà ấy đo huyết áp bao lâu một lần?"
+      ]
+     ]
+    },
+    {
+     "t": "Số lần: once, twice, three times",
+     "f": "once / twice / three times + a day / a week / a month · every day / morning",
+     "ex": [
+      [
+       "Take this tablet twice a day.",
+       "Hãy uống viên thuốc này hai lần mỗi ngày."
+      ],
+      [
+       "I go to the gym three times a week.",
+       "Tôi đến phòng tập ba lần mỗi tuần."
+      ]
+     ]
+    }
+   ],
+   "model": {
+    "task": "Viết câu: \"Ông ấy thường uống thuốc hai lần mỗi ngày.\"",
+    "steps": [
+     "\"Thường\" là usually, đặt trước động từ thường \"takes\".",
+     "Chủ ngữ \"he\" nên động từ thêm -s: takes.",
+     "\"Hai lần mỗi ngày\" là \"twice a day\" đặt cuối câu."
+    ],
+    "answer": "He usually takes his medicine twice a day.",
+    "hl": [
+     "usually",
+     "twice a day"
+    ]
+   },
+   "mistakes": [
+    {
+     "bad": "I go always to work by bike.",
+     "good": "I always go to work by bike.",
+     "why": "Trạng từ tần suất đứng trước động từ thường."
+    },
+    {
+     "bad": "She never is late.",
+     "good": "She is never late.",
+     "why": "Với to be, trạng từ đứng sau be."
+    },
+    {
+     "bad": "I don't never eat meat.",
+     "good": "I never eat meat.",
+     "why": "Never đã mang nghĩa phủ định, không dùng thêm don't."
+    },
+    {
+     "bad": "How often you exercise?",
+     "good": "How often do you exercise?",
+     "why": "Câu hỏi hiện tại đơn cần trợ động từ do/does."
+    }
+   ],
+   "practice": [
+    {
+     "q": "She ___ forgets her tablets.",
+     "o": [
+      "sometimes",
+      "sometime",
+      "some times"
+     ],
+     "a": 0,
+     "hint": "Trạng từ tần suất, nghĩa \"đôi khi\".",
+     "why": "sometimes là trạng từ tần suất."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "He always is tired.",
+      "He is always tired.",
+      "He is tired always."
+     ],
+     "a": 1,
+     "hint": "Với to be, trạng từ đứng sau be.",
+     "why": "be + always."
+    },
+    {
+     "q": "How often ___ he check his blood pressure?",
+     "o": [
+      "do",
+      "does",
+      "is"
+     ],
+     "a": 1,
+     "hint": "Chủ ngữ he, hiện tại đơn.",
+     "why": "Ngôi thứ ba số ít: does."
+    },
+    {
+     "q": "I take this tablet ___ a day.",
+     "o": [
+      "two time",
+      "twice",
+      "second"
+     ],
+     "a": 1,
+     "hint": "Hai lần.",
+     "why": "Hai lần = twice."
+    },
+    {
+     "q": "Điền: I ___ smoke. (không bao giờ)",
+     "a": [
+      "never"
+     ],
+     "hint": "Mức 0%.",
+     "why": "never đứng trước động từ thường."
+    },
+    {
+     "q": "Điền: She is ___ late. (hiếm khi, một từ)",
+     "a": [
+      "rarely",
+      "seldom"
+     ],
+     "hint": "Gần như không.",
+     "why": "rarely / seldom đứng sau be."
+    }
+   ],
+   "check": [
+    {
+     "q": "My father ___ drinks alcohol.",
+     "o": [
+      "never",
+      "is never",
+      "never is"
+     ],
+     "a": 0,
+     "why": "Trước động từ thường: never drinks."
+    },
+    {
+     "q": "He doesn't ___ walk to work.",
+     "o": [
+      "often",
+      "is often",
+      "many"
+     ],
+     "a": 0,
+     "why": "don't often + động từ nguyên mẫu."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "I usually walk to work.",
+      "I walk usually to work.",
+      "Usually I am walk to work."
+     ],
+     "a": 0,
+     "why": "usually đứng trước động từ thường."
+    },
+    {
+     "q": "He goes to the gym ___ a week.",
+     "o": [
+      "three times",
+      "three time",
+      "third times"
+     ],
+     "a": 0,
+     "why": "three times a week."
+    },
+    {
+     "q": "Điền: How ___ do you exercise?",
+     "a": [
+      "often"
+     ],
+     "why": "How often = bao lâu một lần."
+    },
+    {
+     "q": "Điền: He takes this tablet ___ a day. (một lần)",
+     "a": [
+      "once"
+     ],
+     "why": "Một lần = once."
+    }
+   ],
+   "bank": [
+    {
+     "q": "I ___ get up at six.",
+     "o": [
+      "am usually",
+      "usually am",
+      "usually"
+     ],
+     "a": 2,
+     "hint": "Động từ thường get.",
+     "why": "Trước động từ thường."
+    },
+    {
+     "q": "She ___ tired in the morning.",
+     "o": [
+      "is often",
+      "often",
+      "often is"
+     ],
+     "a": 0,
+     "hint": "To be.",
+     "why": "Sau be: is often."
+    },
+    {
+     "q": "They ___ eat out. (không bao giờ)",
+     "o": [
+      "don't never",
+      "never",
+      "are never"
+     ],
+     "a": 1,
+     "hint": "Không bao giờ, động từ thường.",
+     "why": "never đứng trước eat."
+    },
+    {
+     "q": "He ___ drinks coffee after dinner.",
+     "o": [
+      "sometimes is",
+      "sometimes",
+      "is sometimes"
+     ],
+     "a": 1,
+     "hint": "Động từ thường drinks.",
+     "why": "Trước động từ thường."
+    },
+    {
+     "q": "How often ___ you walk?",
+     "o": [
+      "does",
+      "are",
+      "do"
+     ],
+     "a": 2,
+     "hint": "Chủ ngữ you.",
+     "why": "do you + V."
+    },
+    {
+     "q": "How often ___ she see her doctor?",
+     "o": [
+      "does",
+      "is",
+      "do"
+     ],
+     "a": 0,
+     "hint": "Chủ ngữ she.",
+     "why": "does she + V."
+    },
+    {
+     "q": "I go to the gym ___ a week. (hai lần)",
+     "o": [
+      "second",
+      "two times",
+      "twice"
+     ],
+     "a": 2,
+     "hint": "Hai lần.",
+     "why": "twice a week."
+    },
+    {
+     "q": "He takes his medicine ___ a day. (ba lần)",
+     "o": [
+      "thrice time",
+      "three times",
+      "third"
+     ],
+     "a": 1,
+     "hint": "Ba lần.",
+     "why": "three times a day."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "She always goes to bed late.",
+      "Always she goes to bed late.",
+      "She goes always to bed late."
+     ],
+     "a": 0,
+     "why": "always đứng trước động từ thường."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "He is seldom late.",
+      "He seldom is late.",
+      "He is late seldom."
+     ],
+     "a": 0,
+     "why": "Sau be: is seldom late."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "I don't skip usually breakfast.",
+      "I don't usually skip breakfast.",
+      "I don't skip breakfast usually never."
+     ],
+     "a": 1,
+     "why": "Phủ định: don't + usually + V."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "How often you check your weight?",
+      "How often are you check your weight?",
+      "How often do you check your weight?"
+     ],
+     "a": 2,
+     "why": "How often + do + chủ ngữ + V."
+    },
+    {
+     "q": "Điền: We ___ eat out. (hiếm khi, một từ)",
+     "a": [
+      "rarely",
+      "seldom"
+     ],
+     "hint": "Hiếm khi.",
+     "why": "rarely / seldom trước động từ thường."
+    },
+    {
+     "q": "Điền: He is ___ happy in the morning. (luôn luôn)",
+     "a": [
+      "always"
+     ],
+     "hint": "Mức 100%.",
+     "why": "always đứng sau be."
+    },
+    {
+     "q": "Điền: She goes to the gym ___ a week. (một lần)",
+     "a": [
+      "once"
+     ],
+     "hint": "Một lần.",
+     "why": "once a week."
+    },
+    {
+     "q": "Điền: I check my weight ___ morning. (mỗi)",
+     "a": [
+      "every"
+     ],
+     "hint": "Mỗi sáng.",
+     "why": "every + morning."
+    },
+    {
+     "q": "Điền: How ___ does he sleep badly?",
+     "a": [
+      "often"
+     ],
+     "hint": "Hỏi bao lâu một lần.",
+     "why": "How often."
+    },
+    {
+     "q": "Điền: They ___ forget their tablets. (đôi khi)",
+     "a": [
+      "sometimes"
+     ],
+     "hint": "Mức vừa phải.",
+     "why": "sometimes trước động từ thường."
+    },
+    {
+     "q": "Điền: He takes the medicine three ___ a day.",
+     "a": [
+      "times"
+     ],
+     "hint": "Ba lần.",
+     "why": "three times a day."
+    },
+    {
+     "q": "Điền: I ___ sleep well. (thông thường)",
+     "a": [
+      "normally",
+      "usually",
+      "generally"
+     ],
+     "hint": "Gần như luôn luôn.",
+     "why": "normally trước động từ thường."
+    }
+   ]
+  },
+  "read": {
+   "id": "c12-r",
+   "type": "read",
+   "title": "Dịch: Bệnh nhân kể về thói quen hằng ngày",
+   "text": "Bệnh nhân kể với bác sĩ về thói quen hằng ngày của mình và của người thân.",
+   "items": [
+    {
+     "vi": "Tôi luôn uống thuốc vào buổi sáng.",
+     "en": [
+      "I always take my medicine in the morning.",
+      "I always take my tablets in the morning.",
+      "I always take my pills in the morning.",
+      "I always take my medication in the morning."
+     ],
+     "keys": [
+      [
+       "always",
+       "luôn luôn"
+      ],
+      [
+       "in the morning",
+       "vào buổi sáng"
+      ]
+     ],
+     "frame": "I always take … in the morning."
+    },
+    {
+     "vi": "Ông ấy hiếm khi ăn ngoài.",
+     "en": [
+      "He rarely eats out.",
+      "He seldom eats out.",
+      "He hardly ever eats out.",
+      "He rarely eats at restaurants.",
+      "He rarely eats in restaurants."
+     ],
+     "keys": [
+      [
+       "rarely",
+       "hiếm khi"
+      ],
+      [
+       "eat out",
+       "ăn ngoài"
+      ]
+     ],
+     "frame": "He rarely … out."
+    },
+    {
+     "vi": "Bà ấy không bao giờ hút thuốc.",
+     "en": [
+      "She never smokes.",
+      "She never smokes cigarettes.",
+      "She doesn't ever smoke."
+     ],
+     "keys": [
+      [
+       "never",
+       "không bao giờ"
+      ],
+      [
+       "smoke",
+       "hút thuốc"
+      ]
+     ],
+     "frame": "She never …"
+    },
+    {
+     "vi": "Anh tập thể dục bao lâu một lần?",
+     "en": [
+      "How often do you exercise?",
+      "How often do you do exercise?",
+      "How often do you work out?",
+      "How often do you take exercise?"
+     ],
+     "keys": [
+      [
+       "How often",
+       "bao lâu một lần"
+      ],
+      [
+       "exercise",
+       "tập thể dục"
+      ]
+     ],
+     "frame": "How often do you …?"
+    },
+    {
+     "vi": "Tôi đi bộ ba lần một tuần.",
+     "en": [
+      "I walk three times a week.",
+      "I walk 3 times a week.",
+      "I go for a walk three times a week.",
+      "I go walking three times a week."
+     ],
+     "keys": [
+      [
+       "three times a week",
+       "ba lần một tuần"
+      ],
+      [
+       "walk",
+       "đi bộ"
+      ]
+     ],
+     "frame": "I walk … a week."
+    },
+    {
+     "vi": "Ông ấy thường mệt vào buổi tối.",
+     "en": [
+      "He is usually tired in the evening.",
+      "He's usually tired in the evening.",
+      "He is often tired in the evening.",
+      "He's often tired in the evening."
+     ],
+     "keys": [
+      [
+       "usually",
+       "thường"
+      ],
+      [
+       "tired",
+       "mệt"
+      ]
+     ],
+     "frame": "He is usually … in the evening."
+    }
+   ]
+  }
+ },
+ "c13": {
+  "grammar": {
+   "id": "c13-g",
+   "type": "grammar",
+   "title": "Giới từ thời gian, ngày giờ, from…to, until, by",
+   "en": "Prepositions of time; dates and times; from…to, until, by",
+   "def": "Lịch trực, lịch hẹn và lịch tái khám đều cần giới từ thời gian đúng: at cho giờ, on cho ngày, in cho tháng và buổi, kèm from…to, until và by cho khoảng thời gian.",
+   "rules": [
+    {
+     "t": "at, on, in",
+     "f": "at + giờ (at nine, at noon, at night) · on + ngày (on Monday, on 5 May) · in + tháng/năm/buổi (in March, in the morning)",
+     "ex": [
+      [
+       "The clinic opens at eight.",
+       "Phòng khám mở cửa lúc tám giờ."
+      ],
+      [
+       "The conference is on Friday in March.",
+       "Hội nghị diễn ra vào thứ Sáu trong tháng Ba."
+      ]
+     ]
+    },
+    {
+     "t": "Nói giờ và ngày tháng",
+     "f": "half past eight · a quarter to nine · ten past two · the fifth of May · on the 3rd of June",
+     "ex": [
+      [
+       "It is a quarter to nine.",
+       "Bây giờ là chín giờ kém mười lăm."
+      ],
+      [
+       "The appointment is on the fifth of May.",
+       "Lịch hẹn là ngày mùng năm tháng Năm."
+      ]
+     ]
+    },
+    {
+     "t": "from … to và from … until",
+     "f": "from + lúc bắt đầu + to/until + lúc kết thúc",
+     "ex": [
+      [
+       "I am on duty from Monday to Friday.",
+       "Tôi trực từ thứ Hai đến thứ Sáu."
+      ],
+      [
+       "She works from eight until four.",
+       "Cô ấy làm việc từ tám giờ đến bốn giờ."
+      ]
+     ]
+    },
+    {
+     "t": "until và by",
+     "f": "until = kéo dài suốt đến lúc đó · by = chậm nhất vào lúc đó",
+     "ex": [
+      [
+       "He stays here until Friday.",
+       "Ông ấy ở đây đến thứ Sáu."
+      ],
+      [
+       "Please come back by Friday.",
+       "Xin quay lại chậm nhất vào thứ Sáu."
+      ]
+     ]
+    }
+   ],
+   "model": {
+    "task": "Viết câu: \"Phòng khám mở cửa từ thứ Hai đến thứ Sáu, từ chín giờ đến năm giờ.\"",
+    "steps": [
+     "\"Từ … đến …\" dùng from … to …, một cho ngày và một cho giờ.",
+     "Hai lần đều dùng \"from … to\", ngăn cách bằng dấu phẩy.",
+     "\"Mở cửa\" là \"is open\"."
+    ],
+    "answer": "The clinic is open from Monday to Friday, from nine to five.",
+    "hl": [
+     "from Monday to Friday",
+     "from nine to five"
+    ]
+   },
+   "mistakes": [
+    {
+     "bad": "The clinic opens in Monday.",
+     "good": "The clinic opens on Monday.",
+     "why": "Ngày trong tuần dùng on."
+    },
+    {
+     "bad": "I will see him at Friday.",
+     "good": "I will see him on Friday.",
+     "why": "Ngày dùng on, không dùng at."
+    },
+    {
+     "bad": "I will wait here by 5 o'clock.",
+     "good": "I will wait here until 5 o'clock.",
+     "why": "Việc kéo dài suốt đến lúc đó dùng until; by dùng cho hạn chót."
+    },
+    {
+     "bad": "The meeting is on 8 o'clock.",
+     "good": "The meeting is at 8 o'clock.",
+     "why": "Giờ dùng at."
+    }
+   ],
+   "practice": [
+    {
+     "q": "The clinic opens ___ eight o'clock.",
+     "o": [
+      "in",
+      "on",
+      "at"
+     ],
+     "a": 2,
+     "hint": "Giờ.",
+     "why": "Giờ dùng at."
+    },
+    {
+     "q": "The conference is ___ January.",
+     "o": [
+      "in",
+      "on",
+      "at"
+     ],
+     "a": 0,
+     "hint": "Tháng.",
+     "why": "Tháng dùng in."
+    },
+    {
+     "q": "He has an appointment ___ Friday.",
+     "o": [
+      "in",
+      "at",
+      "on"
+     ],
+     "a": 2,
+     "hint": "Ngày trong tuần.",
+     "why": "Ngày dùng on."
+    },
+    {
+     "q": "Please bring the results ___ Tuesday. (chậm nhất)",
+     "o": [
+      "until",
+      "by",
+      "at"
+     ],
+     "a": 1,
+     "hint": "Hạn chót.",
+     "why": "by = chậm nhất vào."
+    },
+    {
+     "q": "Điền: The clinic is open ___ nine to five.",
+     "a": [
+      "from"
+     ],
+     "hint": "Bắt đầu từ.",
+     "why": "from … to …"
+    },
+    {
+     "q": "Điền: He stays in hospital ___ Saturday. (đến hết)",
+     "a": [
+      "until"
+     ],
+     "hint": "Kéo dài suốt.",
+     "why": "until = đến lúc."
+    }
+   ],
+   "check": [
+    {
+     "q": "I see patients ___ the morning.",
+     "o": [
+      "in",
+      "on",
+      "at"
+     ],
+     "a": 0,
+     "why": "Buổi dùng in the morning."
+    },
+    {
+     "q": "It is ___ past eight. (tám giờ rưỡi)",
+     "o": [
+      "half",
+      "quarter",
+      "middle"
+     ],
+     "a": 0,
+     "why": "Half past = rưỡi."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "Wait here by the nurse comes.",
+      "Wait here until the nurse comes.",
+      "Wait here at the nurse comes."
+     ],
+     "a": 1,
+     "why": "Chờ suốt đến lúc đó: until."
+    },
+    {
+     "q": "She is on duty ___ night.",
+     "o": [
+      "in",
+      "on",
+      "at"
+     ],
+     "a": 2,
+     "why": "at night."
+    },
+    {
+     "q": "Điền: I work from Monday ___ Friday.",
+     "a": [
+      "to",
+      "until"
+     ],
+     "why": "from … to / until …"
+    },
+    {
+     "q": "Điền: The meeting is on the ___ of May. (mùng năm)",
+     "a": [
+      "fifth",
+      "5th"
+     ],
+     "why": "Số thứ tự 5 là fifth."
+    }
+   ],
+   "bank": [
+    {
+     "q": "The ward round is ___ nine o'clock.",
+     "o": [
+      "on",
+      "in",
+      "at"
+     ],
+     "a": 2,
+     "hint": "Giờ.",
+     "why": "Giờ dùng at."
+    },
+    {
+     "q": "I have a clinic ___ Tuesday.",
+     "o": [
+      "on",
+      "in",
+      "at"
+     ],
+     "a": 0,
+     "hint": "Thứ trong tuần.",
+     "why": "Thứ dùng on."
+    },
+    {
+     "q": "She was born ___ June.",
+     "o": [
+      "at",
+      "in",
+      "on"
+     ],
+     "a": 1,
+     "hint": "Tháng.",
+     "why": "Tháng dùng in."
+    },
+    {
+     "q": "He sleeps well ___ night.",
+     "o": [
+      "on",
+      "at",
+      "in"
+     ],
+     "a": 1,
+     "hint": "Ban đêm.",
+     "why": "at night."
+    },
+    {
+     "q": "The cath lab is closed ___ Sunday.",
+     "o": [
+      "at",
+      "in",
+      "on"
+     ],
+     "a": 2,
+     "hint": "Ngày trong tuần.",
+     "why": "on Sunday."
+    },
+    {
+     "q": "We meet ___ the afternoon.",
+     "o": [
+      "in",
+      "on",
+      "at"
+     ],
+     "a": 0,
+     "hint": "Buổi.",
+     "why": "in the afternoon."
+    },
+    {
+     "q": "It is ___ to nine. (chín giờ kém mười lăm)",
+     "o": [
+      "a half",
+      "a minute",
+      "a quarter"
+     ],
+     "a": 2,
+     "hint": "Mười lăm phút.",
+     "why": "a quarter to nine."
+    },
+    {
+     "q": "It is ten ___ two. (hai giờ mười)",
+     "o": [
+      "to",
+      "past",
+      "at"
+     ],
+     "a": 1,
+     "hint": "Sau giờ chẵn.",
+     "why": "ten past two."
+    },
+    {
+     "q": "The doctor is on leave ___ next Monday. (đến hết)",
+     "o": [
+      "until",
+      "at",
+      "by"
+     ],
+     "a": 0,
+     "hint": "Kéo dài suốt.",
+     "why": "until = suốt đến lúc đó."
+    },
+    {
+     "q": "I need the report ___ Friday. (chậm nhất)",
+     "o": [
+      "by",
+      "in",
+      "until"
+     ],
+     "a": 0,
+     "hint": "Hạn chót.",
+     "why": "by = chậm nhất vào."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "The clinic is open at nine to five.",
+      "The clinic is open from nine until five.",
+      "The clinic is open from nine by five."
+     ],
+     "a": 1,
+     "why": "from … until … hoặc from … to …"
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "The appointment is at 5 May.",
+      "The appointment is in 5 May.",
+      "The appointment is on 5 May."
+     ],
+     "a": 2,
+     "why": "Ngày tháng cụ thể dùng on."
+    },
+    {
+     "q": "Điền: I am on duty ___ Monday to Wednesday.",
+     "a": [
+      "from"
+     ],
+     "hint": "Từ.",
+     "why": "from … to …"
+    },
+    {
+     "q": "Điền: Come back ___ Friday. (chậm nhất)",
+     "a": [
+      "by"
+     ],
+     "hint": "Hạn chót.",
+     "why": "by Friday."
+    },
+    {
+     "q": "Điền: Stay in bed ___ the nurse comes. (đến khi)",
+     "a": [
+      "until"
+     ],
+     "hint": "Kéo dài suốt.",
+     "why": "until + mệnh đề."
+    },
+    {
+     "q": "Điền: Today is the ___ of May. (mười hai)",
+     "a": [
+      "twelfth",
+      "12th"
+     ],
+     "hint": "Số thứ tự 12.",
+     "why": "twelfth."
+    },
+    {
+     "q": "Điền: It is half ___ seven. (bảy rưỡi)",
+     "a": [
+      "past"
+     ],
+     "hint": "Sau giờ chẵn.",
+     "why": "half past seven."
+    },
+    {
+     "q": "Điền: The pharmacy closes ___ six in the evening.",
+     "a": [
+      "at"
+     ],
+     "hint": "Giờ.",
+     "why": "at + giờ."
+    },
+    {
+     "q": "Điền: The meeting is ___ Friday morning.",
+     "a": [
+      "on"
+     ],
+     "hint": "Buổi của một ngày cụ thể.",
+     "why": "on Friday morning."
+    },
+    {
+     "q": "Điền: Eat nothing ___ the test. (trước)",
+     "a": [
+      "before"
+     ],
+     "hint": "Trước khi.",
+     "why": "before + danh từ."
+    }
+   ]
+  },
+  "read": {
+   "id": "c13-r",
+   "type": "read",
+   "title": "Dịch: Bệnh nhân hỏi về lịch tái khám",
+   "text": "Bệnh nhân hỏi y tá về giờ mở cửa và lịch tái khám của khoa tim.",
+   "items": [
+    {
+     "vi": "Phòng khám mở cửa từ thứ Hai đến thứ Sáu.",
+     "en": [
+      "The clinic is open from Monday to Friday.",
+      "The clinic opens from Monday to Friday.",
+      "The clinic is open Monday to Friday.",
+      "The clinic opens Monday to Friday."
+     ],
+     "keys": [
+      [
+       "from … to …",
+       "từ … đến …"
+      ],
+      [
+       "open",
+       "mở cửa"
+      ]
+     ],
+     "frame": "The clinic is open from … to …"
+    },
+    {
+     "vi": "Lần tái khám của ông là vào thứ Ba lúc chín giờ.",
+     "en": [
+      "Your follow-up is on Tuesday at nine.",
+      "Your follow-up appointment is on Tuesday at nine.",
+      "Your check-up is on Tuesday at nine.",
+      "Your follow-up is on Tuesday at 9.",
+      "Your follow-up appointment is on Tuesday at nine o'clock."
+     ],
+     "keys": [
+      [
+       "on Tuesday",
+       "vào thứ Ba"
+      ],
+      [
+       "at nine",
+       "lúc chín giờ"
+      ]
+     ],
+     "frame": "Your follow-up is on … at …"
+    },
+    {
+     "vi": "Tôi trực từ tám giờ sáng đến sáu giờ tối.",
+     "en": [
+      "I am on duty from eight in the morning until six in the evening.",
+      "I'm on duty from eight in the morning to six in the evening.",
+      "I am on duty from eight a.m. to six p.m.",
+      "I am on duty from 8 am to 6 pm.",
+      "I am on duty from eight in the morning to six in the evening."
+     ],
+     "keys": [
+      [
+       "on duty",
+       "đang trực"
+      ],
+      [
+       "from … until …",
+       "từ … đến …"
+      ]
+     ],
+     "frame": "I am on duty from … until …"
+    },
+    {
+     "vi": "Xin mang kết quả đến chậm nhất vào thứ Sáu.",
+     "en": [
+      "Please bring the results by Friday.",
+      "Please bring your results by Friday.",
+      "Please bring the test results by Friday.",
+      "Please bring the results no later than Friday."
+     ],
+     "keys": [
+      [
+       "by Friday",
+       "chậm nhất vào thứ Sáu"
+      ],
+      [
+       "results",
+       "kết quả"
+      ]
+     ],
+     "frame": "Please bring the results by …"
+    },
+    {
+     "vi": "Ông ấy ở lại viện đến thứ Bảy.",
+     "en": [
+      "He is staying in hospital until Saturday.",
+      "He stays in hospital until Saturday.",
+      "He is in hospital until Saturday.",
+      "He will stay in hospital until Saturday."
+     ],
+     "keys": [
+      [
+       "until Saturday",
+       "đến thứ Bảy"
+      ],
+      [
+       "stay in hospital",
+       "ở lại viện"
+      ]
+     ],
+     "frame": "He is staying in hospital until …"
+    },
+    {
+     "vi": "Bây giờ là tám giờ rưỡi.",
+     "en": [
+      "It is half past eight.",
+      "It's half past eight.",
+      "It is eight thirty.",
+      "It's eight thirty.",
+      "It is 8:30.",
+      "It's 8:30."
+     ],
+     "keys": [
+      [
+       "half past eight",
+       "tám giờ rưỡi"
+      ],
+      [
+       "It is",
+       "bây giờ là"
+      ]
+     ],
+     "frame": "It is half past …"
+    }
+   ]
+  }
+ },
+ "c14": {
+  "grammar": {
+   "id": "c14-g",
+   "type": "grammar",
+   "title": "Lời mời, đề nghị và yêu cầu lịch sự",
+   "en": "Would like; Can/Could I; Could you; Shall I",
+   "def": "Khi nói với bệnh nhân hay đồng nghiệp nước ngoài, cách hỏi lịch sự quan trọng hơn câu ngắn cộc. Bốn mẫu này giúp anh mời, xin phép, nhờ giúp và đề nghị giúp một cách tự nhiên.",
+   "rules": [
+    {
+     "t": "would like: nói điều muốn và mời",
+     "f": "I'd like + danh từ / to + V · Would you like + danh từ / to + V?",
+     "ex": [
+      [
+       "I'd like to see my test results.",
+       "Tôi muốn xem kết quả xét nghiệm của mình."
+      ],
+      [
+       "Would you like a glass of water?",
+       "Ông có muốn một ly nước không?"
+      ]
+     ]
+    },
+    {
+     "t": "Can I / Could I + V: xin phép",
+     "f": "Can I + V …? · Could I + V …? (Could lịch sự hơn)",
+     "ex": [
+      [
+       "Can I ask you a question?",
+       "Tôi hỏi anh một câu được không?"
+      ],
+      [
+       "Could I borrow your pen?",
+       "Tôi mượn bút của anh được không?"
+      ]
+     ]
+    },
+    {
+     "t": "Could you + V: nhờ giúp",
+     "f": "Could you + V …, please? (không có to)",
+     "ex": [
+      [
+       "Could you speak more slowly?",
+       "Anh nói chậm hơn được không?"
+      ],
+      [
+       "Could you write your name here, please?",
+       "Anh viết tên vào đây được không?"
+      ]
+     ]
+    },
+    {
+     "t": "Shall I + V: đề nghị giúp",
+     "f": "Shall I + V …? · trả lời: Yes, please. / No, thank you.",
+     "ex": [
+      [
+       "Shall I call a nurse?",
+       "Để tôi gọi y tá nhé?"
+      ],
+      [
+       "Shall I carry your bag? — Yes, please.",
+       "Để tôi xách túi cho anh nhé? — Vâng, cảm ơn."
+      ]
+     ]
+    }
+   ],
+   "model": {
+    "task": "Viết lời nhờ: \"Xin bà viết tên vào tờ giấy này.\"",
+    "steps": [
+     "Nhờ giúp lịch sự dùng \"Could you + động từ nguyên mẫu\".",
+     "\"Viết tên\" là \"write your name\"; \"tờ giấy này\" là \"this paper\".",
+     "Thêm \"please\" ở cuối để lịch sự hơn."
+    ],
+    "answer": "Could you write your name on this paper, please?",
+    "hl": [
+     "Could you",
+     "please"
+    ]
+   },
+   "mistakes": [
+    {
+     "bad": "I want a glass of water.",
+     "good": "I'd like a glass of water, please.",
+     "why": "\"I want\" nghe quá thẳng, dùng I'd like cho lịch sự."
+    },
+    {
+     "bad": "Could you to open the door?",
+     "good": "Could you open the door?",
+     "why": "Sau Could you dùng động từ nguyên mẫu không có to."
+    },
+    {
+     "bad": "Shall I to call a nurse?",
+     "good": "Shall I call a nurse?",
+     "why": "Sau Shall I dùng động từ nguyên mẫu không có to."
+    },
+    {
+     "bad": "Would you like sit down?",
+     "good": "Would you like to sit down?",
+     "why": "Would you like + to + động từ."
+    }
+   ],
+   "practice": [
+    {
+     "q": "___ you like a glass of water?",
+     "o": [
+      "Do",
+      "Would",
+      "Can"
+     ],
+     "a": 1,
+     "hint": "Lời mời lịch sự.",
+     "why": "Would you like … ? là lời mời."
+    },
+    {
+     "q": "___ I ask you a question?",
+     "o": [
+      "Could",
+      "Do",
+      "Would"
+     ],
+     "a": 0,
+     "hint": "Xin phép.",
+     "why": "Could I + V để xin phép."
+    },
+    {
+     "q": "Could you ___ that, please?",
+     "o": [
+      "repeat",
+      "to repeat",
+      "repeating"
+     ],
+     "a": 0,
+     "hint": "Sau Could you là động từ nào?",
+     "why": "Could you + động từ nguyên mẫu."
+    },
+    {
+     "q": "___ I carry your bag?",
+     "o": [
+      "Would",
+      "Shall",
+      "Could you"
+     ],
+     "a": 1,
+     "hint": "Đề nghị giúp.",
+     "why": "Shall I + V để đề nghị giúp."
+    },
+    {
+     "q": "Điền: I'd ___ to make an appointment.",
+     "a": [
+      "like"
+     ],
+     "hint": "Muốn.",
+     "why": "I'd like to + V."
+    },
+    {
+     "q": "Điền một từ: Could you speak more ___? (chậm hơn)",
+     "a": [
+      "slowly"
+     ],
+     "hint": "Trạng từ của slow.",
+     "why": "slowly = một cách chậm rãi."
+    }
+   ],
+   "check": [
+    {
+     "q": "Would you like ___ sit down?",
+     "o": [
+      "to",
+      "for",
+      "(không điền)"
+     ],
+     "a": 0,
+     "why": "Would you like to + V."
+    },
+    {
+     "q": "Can I ___ your phone, please?",
+     "o": [
+      "to use",
+      "use",
+      "using"
+     ],
+     "a": 1,
+     "why": "Can I + động từ nguyên mẫu."
+    },
+    {
+     "q": "Chọn câu lịch sự nhất.",
+     "o": [
+      "Give me water.",
+      "I want water.",
+      "Could I have some water, please?"
+     ],
+     "a": 2,
+     "why": "Could I have … , please? lịch sự nhất."
+    },
+    {
+     "q": "Bệnh nhân khó đi. Bạn nói: \"___ I push your wheelchair?\"",
+     "o": [
+      "Shall",
+      "Would",
+      "Do"
+     ],
+     "a": 0,
+     "why": "Đề nghị giúp: Shall I."
+    },
+    {
+     "q": "Điền: Could you ___ it down for me? (viết)",
+     "a": [
+      "write"
+     ],
+     "why": "Could you + write."
+    },
+    {
+     "q": "Điền: Would you ___ a seat? (muốn)",
+     "a": [
+      "like"
+     ],
+     "why": "Would you like + danh từ."
+    }
+   ],
+   "bank": [
+    {
+     "q": "___ you like some tea?",
+     "o": [
+      "Could",
+      "Do",
+      "Would"
+     ],
+     "a": 2,
+     "hint": "Mời ai đó.",
+     "why": "Would you like … ? dùng để mời."
+    },
+    {
+     "q": "___ I help you?",
+     "o": [
+      "Shall",
+      "Do",
+      "Would"
+     ],
+     "a": 0,
+     "hint": "Đề nghị giúp.",
+     "why": "Shall I + V."
+    },
+    {
+     "q": "___ you spell your name, please?",
+     "o": [
+      "Would like",
+      "Could",
+      "Do"
+     ],
+     "a": 1,
+     "hint": "Nhờ ai đó.",
+     "why": "Could you + V, please?"
+    },
+    {
+     "q": "___ I use your phone?",
+     "o": [
+      "Do you",
+      "Can",
+      "Would you"
+     ],
+     "a": 1,
+     "hint": "Xin phép.",
+     "why": "Can I + V."
+    },
+    {
+     "q": "I ___ like an interpreter, please.",
+     "o": [
+      "shall",
+      "will",
+      "would"
+     ],
+     "a": 2,
+     "hint": "Muốn có.",
+     "why": "I would like + danh từ."
+    },
+    {
+     "q": "Could you ___ more slowly?",
+     "o": [
+      "speak",
+      "to speak",
+      "speaking"
+     ],
+     "a": 0,
+     "hint": "Sau Could you.",
+     "why": "Could you + động từ nguyên mẫu."
+    },
+    {
+     "q": "Would you like ___ the form?",
+     "o": [
+      "sign",
+      "signing",
+      "to sign"
+     ],
+     "a": 2,
+     "hint": "Sau Would you like.",
+     "why": "Would you like + to + V."
+    },
+    {
+     "q": "Shall I ___ a nurse?",
+     "o": [
+      "calling",
+      "call",
+      "to call"
+     ],
+     "a": 1,
+     "hint": "Sau Shall I.",
+     "why": "Shall I + động từ nguyên mẫu."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "Could I borrow your pen?",
+      "Could I borrowing your pen?",
+      "Could I to borrow your pen?"
+     ],
+     "a": 0,
+     "why": "Could I + động từ nguyên mẫu."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "I'd like to see the doctor.",
+      "I'd like seeing the doctor.",
+      "I'd like see the doctor."
+     ],
+     "a": 0,
+     "why": "I'd like to + V."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "Shall I opening the window?",
+      "Shall I open the window?",
+      "Shall I to open the window?"
+     ],
+     "a": 1,
+     "why": "Shall I + V."
+    },
+    {
+     "q": "Chọn câu lịch sự hơn.",
+     "o": [
+      "Wait a moment.",
+      "You wait a moment.",
+      "Could you wait a moment?"
+     ],
+     "a": 2,
+     "why": "Could you + V = lời nhờ lịch sự."
+    },
+    {
+     "q": "Điền: ___ you tell me the time, please? (Could/Would)",
+     "a": [
+      "Could",
+      "Would"
+     ],
+     "hint": "Nhờ lịch sự.",
+     "why": "Could you tell me … ?"
+    },
+    {
+     "q": "Điền: I ___ like to ask a question. (would, dạng đầy đủ)",
+     "a": [
+      "would"
+     ],
+     "hint": "Dạng đầy đủ của I'd.",
+     "why": "I would like to + V."
+    },
+    {
+     "q": "Điền: ___ I carry your bag? (đề nghị giúp)",
+     "a": [
+      "Shall"
+     ],
+     "hint": "Đề nghị giúp.",
+     "why": "Shall I + V."
+    },
+    {
+     "q": "Điền: Could I ___ a copy of the report? (có/xin)",
+     "a": [
+      "have"
+     ],
+     "hint": "Xin một bản.",
+     "why": "Could I have + danh từ."
+    },
+    {
+     "q": "Điền: Would you like ___ sit down?",
+     "a": [
+      "to"
+     ],
+     "hint": "Would you like + ?",
+     "why": "Would you like to + V."
+    },
+    {
+     "q": "Điền: Could you write it ___ for me? (xuống giấy)",
+     "a": [
+      "down"
+     ],
+     "hint": "Ghi lại.",
+     "why": "write it down."
+    },
+    {
+     "q": "Điền: Can I ___ in? (vào)",
+     "a": [
+      "come"
+     ],
+     "hint": "Xin vào phòng.",
+     "why": "Can I come in?"
+    },
+    {
+     "q": "Điền: Could you ___ your name, please? (đánh vần)",
+     "a": [
+      "spell"
+     ],
+     "hint": "Từng chữ cái.",
+     "why": "spell your name."
+    }
+   ]
+  },
+  "read": {
+   "id": "c14-r",
+   "type": "read",
+   "title": "Dịch: Nói chuyện lịch sự với bệnh nhân nước ngoài",
+   "text": "Bác sĩ nói chuyện lịch sự với một bệnh nhân nước ngoài ở phòng khám.",
+   "items": [
+    {
+     "vi": "Ông có muốn uống một ly nước không?",
+     "en": [
+      "Would you like a glass of water?",
+      "Would you like some water?",
+      "Would you like a drink of water?"
+     ],
+     "keys": [
+      [
+       "Would you like",
+       "ông có muốn"
+      ],
+      [
+       "a glass of water",
+       "một ly nước"
+      ]
+     ],
+     "frame": "Would you like …?"
+    },
+    {
+     "vi": "Tôi xin hỏi ông một câu được không?",
+     "en": [
+      "Can I ask you a question?",
+      "Could I ask you a question?",
+      "Can I ask a question?",
+      "May I ask you a question?"
+     ],
+     "keys": [
+      [
+       "Can I … ?",
+       "tôi … được không"
+      ],
+      [
+       "ask a question",
+       "hỏi một câu"
+      ]
+     ],
+     "frame": "Can I ask you …?"
+    },
+    {
+     "vi": "Xin ông nói chậm hơn một chút.",
+     "en": [
+      "Could you speak more slowly, please?",
+      "Could you speak a little more slowly?",
+      "Could you speak more slowly?",
+      "Could you speak a bit more slowly?",
+      "Could you speak slower, please?"
+     ],
+     "keys": [
+      [
+       "Could you",
+       "xin ông / ông có thể"
+      ],
+      [
+       "more slowly",
+       "chậm hơn"
+      ]
+     ],
+     "frame": "Could you speak more …?"
+    },
+    {
+     "vi": "Để tôi gọi phiên dịch nhé?",
+     "en": [
+      "Shall I call an interpreter?",
+      "Shall I get an interpreter?",
+      "Shall I call the interpreter?"
+     ],
+     "keys": [
+      [
+       "Shall I",
+       "để tôi … nhé"
+      ],
+      [
+       "interpreter",
+       "người phiên dịch"
+      ]
+     ],
+     "frame": "Shall I call …?"
+    },
+    {
+     "vi": "Tôi muốn xem bệnh án của ông.",
+     "en": [
+      "I'd like to see your medical record.",
+      "I would like to see your medical record.",
+      "I'd like to look at your medical record.",
+      "I would like to look at your medical record.",
+      "I'd like to see your medical notes.",
+      "I would like to see your medical notes."
+     ],
+     "keys": [
+      [
+       "I'd like to",
+       "tôi muốn"
+      ],
+      [
+       "medical record",
+       "bệnh án"
+      ]
+     ],
+     "frame": "I'd like to see …"
+    },
+    {
+     "vi": "Xin bà viết tên vào mẫu đơn này.",
+     "en": [
+      "Could you write your name on this form?",
+      "Could you write your name on this form, please?",
+      "Could you please write your name on this form?",
+      "Could you write your name on the form, please?"
+     ],
+     "keys": [
+      [
+       "Could you",
+       "xin bà"
+      ],
+      [
+       "this form",
+       "mẫu đơn này"
+      ]
+     ],
+     "frame": "Could you write your name on …?"
+    }
+   ]
+  }
+ },
+ "c15": {
+  "grammar": {
+   "id": "c15-g",
+   "type": "grammar",
+   "title": "And, but, because, so và tính từ -ed / -ing: tả triệu chứng",
+   "en": "Linking words and -ed / -ing adjectives",
+   "def": "Liên từ nối hai ý thành một câu liền mạch: and (thêm), but (trái ngược), because (nêu nguyên nhân), so (nêu kết quả). Tính từ -ed nói người cảm thấy thế nào; tính từ -ing nói điều gì gây ra cảm giác đó.",
+   "rules": [
+    {
+     "t": "And nối ý cùng hướng, but nối ý trái ngược",
+     "f": "A and B · A, but B",
+     "ex": [
+      [
+       "I have a cough and a fever.",
+       "Tôi bị ho và sốt."
+      ],
+      [
+       "The pain is strong, but it is short.",
+       "Cơn đau mạnh nhưng ngắn."
+      ]
+     ]
+    },
+    {
+     "t": "Because nêu nguyên nhân, so nêu kết quả",
+     "f": "kết quả because nguyên nhân · nguyên nhân, so kết quả",
+     "ex": [
+      [
+       "He came because he had chest pain.",
+       "Ông ấy đến vì bị đau ngực."
+      ],
+      [
+       "He had chest pain, so he came.",
+       "Ông ấy bị đau ngực nên đến khám."
+      ]
+     ]
+    },
+    {
+     "t": "Tính từ -ed: người cảm thấy thế nào",
+     "f": "I am tired / worried / frightened",
+     "ex": [
+      [
+       "The patient is worried.",
+       "Bệnh nhân đang lo lắng."
+      ],
+      [
+       "I am confused about the dose.",
+       "Tôi bối rối về liều thuốc."
+      ]
+     ]
+    },
+    {
+     "t": "Tính từ -ing: điều gây ra cảm giác",
+     "f": "The result is worrying · It was a tiring day",
+     "ex": [
+      [
+       "The result is worrying.",
+       "Kết quả này đáng lo."
+      ],
+      [
+       "It was a tiring day.",
+       "Đó là một ngày mệt mỏi."
+      ]
+     ]
+    }
+   ],
+   "model": {
+    "task": "Viết câu: \"Tôi mệt vì ca trực đêm rất mệt mỏi.\"",
+    "steps": [
+     "Cảm giác của người: \"mệt\" là tired (tính từ -ed).",
+     "Điều gây mệt: \"ca trực đêm mệt mỏi\" là the night shift is tiring (tính từ -ing).",
+     "Nối nguyên nhân bằng because: I am tired because ..."
+    ],
+    "answer": "I am tired because the night shift is tiring.",
+    "hl": [
+     "tired",
+     "because",
+     "tiring"
+    ]
+   },
+   "mistakes": [
+    {
+     "bad": "I am tired and I can work.",
+     "good": "I am tired, but I can work.",
+     "why": "Hai ý trái ngược thì dùng but, không dùng and."
+    },
+    {
+     "bad": "I came so I have chest pain.",
+     "good": "I came because I have chest pain.",
+     "why": "Chest pain là nguyên nhân nên dùng because; so đứng trước kết quả."
+    },
+    {
+     "bad": "The result is worried.",
+     "good": "The result is worrying.",
+     "why": "Điều gây lo là kết quả, dùng -ing."
+    },
+    {
+     "bad": "I am very tiring today.",
+     "good": "I am very tired today.",
+     "why": "Người cảm thấy mệt, dùng -ed."
+    }
+   ],
+   "practice": [
+    {
+     "q": "I have a headache, ___ I took a tablet.",
+     "o": [
+      "but",
+      "so",
+      "because"
+     ],
+     "a": 1,
+     "hint": "Uống thuốc là kết quả của đau đầu.",
+     "why": "so đứng trước kết quả."
+    },
+    {
+     "q": "I took a tablet ___ I had a headache.",
+     "o": [
+      "because",
+      "so",
+      "but"
+     ],
+     "a": 0,
+     "hint": "Đau đầu là nguyên nhân.",
+     "why": "because đứng trước nguyên nhân."
+    },
+    {
+     "q": "The patient is ___ about the result.",
+     "o": [
+      "worry",
+      "worried",
+      "worrying"
+     ],
+     "a": 1,
+     "hint": "Người cảm thấy lo.",
+     "why": "Người cảm thấy → -ed: worried."
+    },
+    {
+     "q": "Điền tired hoặc tiring: The long shift was very ___.",
+     "a": [
+      "tiring"
+     ],
+     "hint": "Ca trực là điều gây mệt.",
+     "why": "Điều gây cảm giác → -ing."
+    },
+    {
+     "q": "The pain is mild ___ it lasts all day.",
+     "o": [
+      "so",
+      "and",
+      "but"
+     ],
+     "a": 2,
+     "hint": "Nhẹ nhưng kéo dài: hai ý trái nhau.",
+     "why": "Ý trái ngược → but."
+    },
+    {
+     "q": "Điền and, but, because hoặc so: I feel dizzy ___ I haven't eaten.",
+     "a": [
+      "because"
+     ],
+     "hint": "Chưa ăn là nguyên nhân chóng mặt.",
+     "why": "because + nguyên nhân."
+    }
+   ],
+   "check": [
+    {
+     "q": "She has a rash ___ a fever.",
+     "o": [
+      "and",
+      "but",
+      "so"
+     ],
+     "a": 0,
+     "why": "Hai triệu chứng cùng hướng → and."
+    },
+    {
+     "q": "He stopped walking ___ his chest hurt.",
+     "o": [
+      "so",
+      "because",
+      "but"
+     ],
+     "a": 1,
+     "why": "Đau ngực là nguyên nhân → because."
+    },
+    {
+     "q": "The noise was very ___.",
+     "o": [
+      "frighten",
+      "frightened",
+      "frightening"
+     ],
+     "a": 2,
+     "why": "Tiếng động gây sợ → -ing."
+    },
+    {
+     "q": "Điền dạng -ing của \"confuse\": The leaflet is ___.",
+     "a": [
+      "confusing"
+     ],
+     "why": "Tờ hướng dẫn gây khó hiểu → confusing."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "I am very tired today.",
+      "I am very tiring today.",
+      "I very tired am today."
+     ],
+     "a": 0,
+     "why": "Người mệt → tired."
+    },
+    {
+     "q": "Hoàn thành bằng so hoặc but: He feels sick, ___ he stays at home.",
+     "a": [
+      "so"
+     ],
+     "why": "Ở nhà là kết quả của việc buồn nôn → so."
+    }
+   ],
+   "bank": [
+    {
+     "q": "I have a cough ___ a fever.",
+     "o": [
+      "and",
+      "but",
+      "so"
+     ],
+     "a": 0,
+     "hint": "Hai triệu chứng cùng loại.",
+     "why": "and nối ý cùng hướng."
+    },
+    {
+     "q": "The pain is strong, ___ it stops quickly.",
+     "o": [
+      "and",
+      "but",
+      "so"
+     ],
+     "a": 1,
+     "hint": "Mạnh nhưng ngắn: hai ý trái nhau.",
+     "why": "Ý trái ngược → but."
+    },
+    {
+     "q": "He came to hospital ___ he had chest pain.",
+     "o": [
+      "because",
+      "so",
+      "but"
+     ],
+     "a": 0,
+     "hint": "Đau ngực là lý do đến.",
+     "why": "because + nguyên nhân."
+    },
+    {
+     "q": "I feel dizzy, ___ I sit down.",
+     "o": [
+      "because",
+      "but",
+      "so"
+     ],
+     "a": 2,
+     "hint": "Ngồi xuống là kết quả.",
+     "why": "so + kết quả."
+    },
+    {
+     "q": "She is ___ about the test.",
+     "o": [
+      "worry",
+      "worrying",
+      "worried"
+     ],
+     "a": 2,
+     "hint": "Người cảm thấy lo.",
+     "why": "Người cảm thấy → -ed."
+    },
+    {
+     "q": "The long wait was very ___.",
+     "o": [
+      "tiring",
+      "tired",
+      "tire"
+     ],
+     "a": 0,
+     "hint": "Chờ lâu gây mệt.",
+     "why": "Điều gây cảm giác → -ing."
+    },
+    {
+     "q": "Chọn câu đúng về tin tức.",
+     "o": [
+      "The news is frightened.",
+      "The news is frightening.",
+      "The news frighten."
+     ],
+     "a": 1,
+     "hint": "Tin tức gây sợ.",
+     "why": "Sự việc gây cảm giác → -ing."
+    },
+    {
+     "q": "I have no appetite, ___ I eat very little.",
+     "o": [
+      "so",
+      "but",
+      "because"
+     ],
+     "a": 0,
+     "hint": "Ăn ít là kết quả.",
+     "why": "so + kết quả."
+    },
+    {
+     "q": "I like walking, ___ my knee hurts.",
+     "o": [
+      "and",
+      "so",
+      "but"
+     ],
+     "a": 2,
+     "hint": "Thích đi bộ nhưng đầu gối đau.",
+     "why": "Ý trái ngược → but."
+    },
+    {
+     "q": "The patient is ___ of the needle.",
+     "o": [
+      "frighten",
+      "frightening",
+      "frightened"
+     ],
+     "a": 2,
+     "hint": "Bệnh nhân là người cảm thấy sợ.",
+     "why": "Người cảm thấy → -ed."
+    },
+    {
+     "q": "The instructions were ___, so he asked a nurse.",
+     "o": [
+      "confused",
+      "confusing",
+      "confuse"
+     ],
+     "a": 1,
+     "hint": "Hướng dẫn gây khó hiểu.",
+     "why": "Sự việc gây cảm giác → -ing."
+    },
+    {
+     "q": "She can't sleep ___ she coughs at night.",
+     "o": [
+      "but",
+      "so",
+      "because"
+     ],
+     "a": 2,
+     "hint": "Ho là nguyên nhân mất ngủ.",
+     "why": "because + nguyên nhân."
+    },
+    {
+     "q": "Nối bằng because: He is worried. The result is bad. → He is worried ___ the result is bad.",
+     "a": [
+      "because"
+     ],
+     "hint": "Kết quả xấu là nguyên nhân lo.",
+     "why": "because + nguyên nhân."
+    },
+    {
+     "q": "Nối bằng so: I have a fever. → I have a fever, ___ I stay at home.",
+     "a": [
+      "so"
+     ],
+     "hint": "Ở nhà là kết quả.",
+     "why": "so + kết quả."
+    },
+    {
+     "q": "Điền tired hoặc tiring: The night shift was ___.",
+     "a": [
+      "tiring"
+     ],
+     "hint": "Ca trực gây mệt.",
+     "why": "Sự việc gây cảm giác → -ing."
+    },
+    {
+     "q": "Điền dạng -ed của \"worry\": She feels ___ about the operation.",
+     "a": [
+      "worried"
+     ],
+     "hint": "Người cảm thấy lo.",
+     "why": "Người cảm thấy → -ed."
+    },
+    {
+     "q": "Điền dạng -ing của \"annoy\": The noise is very ___.",
+     "a": [
+      "annoying"
+     ],
+     "hint": "Tiếng ồn gây khó chịu.",
+     "why": "Sự việc gây cảm giác → -ing."
+    },
+    {
+     "q": "Điền dạng -ing của \"relax\": A slow walk is ___.",
+     "a": [
+      "relaxing"
+     ],
+     "hint": "Đi bộ chậm làm dễ chịu.",
+     "why": "Sự việc gây cảm giác → -ing."
+    },
+    {
+     "q": "Điền and hoặc but: The tablets help, ___ they make me sleepy.",
+     "a": [
+      "but"
+     ],
+     "hint": "Có ích nhưng gây buồn ngủ.",
+     "why": "Ý trái ngược → but."
+    },
+    {
+     "q": "Điền and hoặc but: I have a headache ___ a sore throat.",
+     "a": [
+      "and"
+     ],
+     "hint": "Hai triệu chứng cùng hướng.",
+     "why": "and nối ý cùng hướng."
+    }
+   ]
+  },
+  "read": {
+   "id": "c15-r",
+   "type": "read",
+   "title": "Dịch: Bệnh nhân kể về cảm giác của mình",
+   "text": "Bệnh nhân mô tả triệu chứng của mình trong buổi khám.",
+   "items": [
+    {
+     "vi": "Tôi thấy mệt và buồn nôn.",
+     "en": [
+      "I feel tired and sick.",
+      "I am tired and I feel sick.",
+      "I'm tired and I feel sick.",
+      "I feel tired and nauseous.",
+      "I feel tired and I have nausea."
+     ],
+     "keys": [
+      [
+       "tired",
+       "mệt"
+      ],
+      [
+       "sick / nauseous",
+       "buồn nôn"
+      ]
+     ],
+     "frame": "I feel tired and …"
+    },
+    {
+     "vi": "Tôi đến vì tôi lo lắng về tim của mình.",
+     "en": [
+      "I came because I am worried about my heart.",
+      "I came because I'm worried about my heart.",
+      "I came because I was worried about my heart.",
+      "I am here because I am worried about my heart.",
+      "I'm here because I'm worried about my heart."
+     ],
+     "keys": [
+      [
+       "worried",
+       "lo lắng"
+      ],
+      [
+       "because",
+       "vì"
+      ]
+     ],
+     "frame": "I came because I am worried about …"
+    },
+    {
+     "vi": "Cơn đau nhẹ nhưng kéo dài.",
+     "en": [
+      "The pain is mild but long-lasting.",
+      "The pain is mild, but it is long-lasting.",
+      "The pain is mild but constant.",
+      "The pain is mild, but it is constant.",
+      "The pain is mild but it is constant."
+     ],
+     "keys": [
+      [
+       "mild",
+       "nhẹ"
+      ],
+      [
+       "constant / long-lasting",
+       "liên tục, kéo dài"
+      ]
+     ],
+     "frame": "The pain is mild, but …"
+    },
+    {
+     "vi": "Tôi không ngủ được vì ban đêm tôi ho.",
+     "en": [
+      "I can't sleep because I cough at night.",
+      "I cannot sleep because I cough at night.",
+      "I can't sleep because I'm coughing at night.",
+      "I can't sleep because I cough during the night.",
+      "I am unable to sleep because I cough at night."
+     ],
+     "keys": [
+      [
+       "can't sleep",
+       "không ngủ được"
+      ],
+      [
+       "at night",
+       "ban đêm"
+      ]
+     ],
+     "frame": "I can't sleep because …"
+    },
+    {
+     "vi": "Kết quả đáng lo, nên chúng tôi làm thêm một xét nghiệm.",
+     "en": [
+      "The result is worrying, so we are doing another test.",
+      "The result is worrying, so we will do another test.",
+      "The result is worrying, so we are going to do another test.",
+      "The result is worrying, so we do another test.",
+      "The result is worrying, so we are doing one more test."
+     ],
+     "keys": [
+      [
+       "worrying",
+       "đáng lo"
+      ],
+      [
+       "another test",
+       "thêm một xét nghiệm"
+      ]
+     ],
+     "frame": "The result is worrying, so …"
+    },
+    {
+     "vi": "Ca trực đêm rất mệt, nhưng tôi thích công việc của mình.",
+     "en": [
+      "The night shift is tiring, but I like my job.",
+      "The night shift is very tiring, but I like my job.",
+      "Night shifts are tiring, but I like my job.",
+      "The night shift is tiring but I like my job.",
+      "The night shift is exhausting, but I like my job."
+     ],
+     "keys": [
+      [
+       "tiring",
+       "mệt mỏi"
+      ],
+      [
+       "but",
+       "nhưng"
+      ]
+     ],
+     "frame": "The night shift is …, but I …"
+    }
+   ]
+  }
+ },
+ "c16": {
+  "grammar": {
+   "id": "c16-g",
+   "type": "grammar",
+   "title": "Like, love, enjoy, hate + V-ing; want, need, plan, try + to V",
+   "en": "Verb patterns: -ing and to + verb",
+   "def": "Sau mỗi động từ, động từ thứ hai có một dạng cố định. Nhóm sở thích (like, love, enjoy, hate) đi với V-ing. Nhóm mong muốn và dự định (want, need, plan, try) đi với to + động từ nguyên mẫu. Với like, love, hate, người Anh cũng dùng to V, nhưng ở mức A2 anh dùng V-ing cho cả nhóm cho chắc; enjoy chỉ đi với V-ing.",
+   "rules": [
+    {
+     "t": "Like, love, enjoy, hate + V-ing",
+     "f": "like / love / enjoy / hate + V-ing",
+     "ex": [
+      [
+       "I enjoy walking in the morning.",
+       "Tôi thích đi bộ vào buổi sáng."
+      ],
+      [
+       "He hates staying in bed.",
+       "Ông ấy ghét nằm trên giường."
+      ]
+     ]
+    },
+    {
+     "t": "Want, need, plan, try + to + động từ nguyên mẫu",
+     "f": "want / need / plan / try + to + V",
+     "ex": [
+      [
+       "I want to walk more.",
+       "Tôi muốn đi bộ nhiều hơn."
+      ],
+      [
+       "She needs to rest.",
+       "Bà ấy cần nghỉ ngơi."
+      ]
+     ]
+    },
+    {
+     "t": "Phủ định: don't / doesn't đứng trước động từ đầu",
+     "f": "don't like + V-ing · don't want + to V",
+     "ex": [
+      [
+       "I don't enjoy running.",
+       "Tôi không thích chạy bộ."
+      ],
+      [
+       "I don't want to stop.",
+       "Tôi không muốn dừng lại."
+      ]
+     ]
+    },
+    {
+     "t": "Câu hỏi: Do / Does + chủ ngữ + động từ đầu",
+     "f": "Do you like + V-ing? · Do you plan + to V?",
+     "ex": [
+      [
+       "Do you like swimming?",
+       "Anh có thích bơi không?"
+      ],
+      [
+       "Do you plan to go back to work?",
+       "Anh có dự định đi làm lại không?"
+      ]
+     ]
+    }
+   ],
+   "model": {
+    "task": "Viết câu: \"Tôi thích đi bộ nhưng tôi cần nghỉ giữa chừng.\"",
+    "steps": [
+     "\"Thích\" là like, theo sau là V-ing: I like walking.",
+     "\"Cần\" là need, theo sau là to + V: I need to rest.",
+     "Nối hai ý trái nhau bằng but."
+    ],
+    "answer": "I like walking, but I need to rest.",
+    "hl": [
+     "like walking",
+     "need to rest"
+    ]
+   },
+   "mistakes": [
+    {
+     "bad": "I enjoy to walk.",
+     "good": "I enjoy walking.",
+     "why": "Enjoy luôn đi với V-ing."
+    },
+    {
+     "bad": "I want walking more.",
+     "good": "I want to walk more.",
+     "why": "Want đi với to + động từ nguyên mẫu."
+    },
+    {
+     "bad": "She needs resting.",
+     "good": "She needs to rest.",
+     "why": "Need đi với to + động từ nguyên mẫu."
+    },
+    {
+     "bad": "I don't want stopping.",
+     "good": "I don't want to stop.",
+     "why": "Phủ định vẫn giữ cấu trúc want + to V."
+    }
+   ],
+   "practice": [
+    {
+     "q": "I enjoy ___ in the park.",
+     "o": [
+      "walk",
+      "walking",
+      "to walk"
+     ],
+     "a": 1,
+     "hint": "Enjoy đi với dạng nào?",
+     "why": "enjoy + V-ing."
+    },
+    {
+     "q": "He wants ___ back to work.",
+     "o": [
+      "return",
+      "returning",
+      "to return"
+     ],
+     "a": 2,
+     "hint": "Want đi với dạng nào?",
+     "why": "want + to V."
+    },
+    {
+     "q": "She hates ___ alone.",
+     "o": [
+      "exercising",
+      "to exercising",
+      "exercises"
+     ],
+     "a": 0,
+     "hint": "Hate đi với V-ing.",
+     "why": "hate + V-ing."
+    },
+    {
+     "q": "Điền dạng đúng của \"rest\": You need ___ between exercises.",
+     "a": [
+      "to rest"
+     ],
+     "hint": "Need + ?",
+     "why": "need + to V."
+    },
+    {
+     "q": "We plan ___ the programme next week.",
+     "o": [
+      "starting",
+      "to start",
+      "start"
+     ],
+     "a": 1,
+     "hint": "Plan đi với to V.",
+     "why": "plan + to V."
+    },
+    {
+     "q": "Điền dạng đúng của \"swim\": Do you like ___?",
+     "a": [
+      "swimming"
+     ],
+     "hint": "Like + ?",
+     "why": "like + V-ing."
+    }
+   ],
+   "check": [
+    {
+     "q": "My mother loves ___ with her friends.",
+     "o": [
+      "dance",
+      "dancing",
+      "to dancing"
+     ],
+     "a": 1,
+     "why": "love + V-ing."
+    },
+    {
+     "q": "You need ___ more water.",
+     "o": [
+      "to drink",
+      "drinking",
+      "drank"
+     ],
+     "a": 0,
+     "why": "need + to V."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "I enjoy to dance.",
+      "I enjoy dancing.",
+      "I enjoy dance."
+     ],
+     "a": 1,
+     "why": "enjoy + V-ing."
+    },
+    {
+     "q": "Điền dạng đúng của \"go\": She wants ___ home today.",
+     "a": [
+      "to go"
+     ],
+     "why": "want + to V."
+    },
+    {
+     "q": "He doesn't want ___ the stairs.",
+     "o": [
+      "climbing",
+      "climb",
+      "to climb"
+     ],
+     "a": 2,
+     "why": "want + to V, kể cả khi phủ định."
+    },
+    {
+     "q": "Điền dạng đúng của \"wait\": He hates ___ in a queue.",
+     "a": [
+      "waiting"
+     ],
+     "why": "hate + V-ing."
+    }
+   ],
+   "bank": [
+    {
+     "q": "She enjoys ___ in the sea.",
+     "o": [
+      "swimming",
+      "swim",
+      "to swims"
+     ],
+     "a": 0,
+     "hint": "Enjoy + ?",
+     "why": "enjoy + V-ing."
+    },
+    {
+     "q": "She plans ___ in May.",
+     "o": [
+      "leaving",
+      "to leave",
+      "leave"
+     ],
+     "a": 1,
+     "hint": "Plan + ?",
+     "why": "plan + to V."
+    },
+    {
+     "q": "Do you like ___?",
+     "o": [
+      "swim",
+      "to swimming",
+      "swimming"
+     ],
+     "a": 2,
+     "hint": "Like + V-ing.",
+     "why": "like + V-ing."
+    },
+    {
+     "q": "Chọn câu đúng về nhu cầu nghỉ.",
+     "o": [
+      "He needs taking a rest.",
+      "He needs take a rest.",
+      "He needs to take a rest."
+     ],
+     "a": 2,
+     "hint": "Need + to V.",
+     "why": "need + to V."
+    },
+    {
+     "q": "Chọn câu đúng về sở thích.",
+     "o": [
+      "I like cycling.",
+      "I like cycle.",
+      "I like to cycling."
+     ],
+     "a": 0,
+     "hint": "Like + V-ing.",
+     "why": "like + V-ing."
+    },
+    {
+     "q": "My grandfather hates ___ in bed.",
+     "o": [
+      "lies",
+      "lying",
+      "lie"
+     ],
+     "a": 1,
+     "hint": "Hate + V-ing.",
+     "why": "hate + V-ing."
+    },
+    {
+     "q": "I need ___ my blood pressure.",
+     "o": [
+      "to check",
+      "checking",
+      "check"
+     ],
+     "a": 0,
+     "hint": "Need + to V.",
+     "why": "need + to V."
+    },
+    {
+     "q": "They plan ___ a walking group.",
+     "o": [
+      "joining",
+      "join",
+      "to join"
+     ],
+     "a": 2,
+     "hint": "Plan + to V.",
+     "why": "plan + to V."
+    },
+    {
+     "q": "He loves ___ football.",
+     "o": [
+      "playing",
+      "to playing",
+      "plays"
+     ],
+     "a": 0,
+     "hint": "Love + V-ing.",
+     "why": "love + V-ing."
+    },
+    {
+     "q": "I don't want ___ anything heavy.",
+     "o": [
+      "lifting",
+      "to lift",
+      "lift"
+     ],
+     "a": 1,
+     "hint": "Want + to V.",
+     "why": "want + to V."
+    },
+    {
+     "q": "Chọn câu đúng về mong muốn.",
+     "o": [
+      "She wants going home.",
+      "She wants to going home.",
+      "She wants to go home."
+     ],
+     "a": 2,
+     "hint": "Want + to V.",
+     "why": "want + to V."
+    },
+    {
+     "q": "Chọn câu đúng về việc tập luyện.",
+     "o": [
+      "We enjoy to exercise.",
+      "We enjoy exercising.",
+      "We enjoy exercise to."
+     ],
+     "a": 1,
+     "hint": "Enjoy + V-ing.",
+     "why": "enjoy + V-ing."
+    },
+    {
+     "q": "Điền dạng đúng của \"swim\": I enjoy ___ in the morning.",
+     "a": [
+      "swimming"
+     ],
+     "hint": "Enjoy + V-ing.",
+     "why": "enjoy + V-ing."
+    },
+    {
+     "q": "Điền dạng đúng của \"go\": She wants ___ out today.",
+     "a": [
+      "to go"
+     ],
+     "hint": "Want + to V.",
+     "why": "want + to V."
+    },
+    {
+     "q": "Điền dạng đúng của \"wait\": He hates ___ for the bus.",
+     "a": [
+      "waiting"
+     ],
+     "hint": "Hate + V-ing.",
+     "why": "hate + V-ing."
+    },
+    {
+     "q": "Điền dạng đúng của \"check\": We need ___ your heart rate.",
+     "a": [
+      "to check"
+     ],
+     "hint": "Need + to V.",
+     "why": "need + to V."
+    },
+    {
+     "q": "Điền dạng đúng của \"join\": They plan ___ a group.",
+     "a": [
+      "to join"
+     ],
+     "hint": "Plan + to V.",
+     "why": "plan + to V."
+    },
+    {
+     "q": "Điền dạng đúng của \"cycle\": Do you like ___?",
+     "a": [
+      "cycling"
+     ],
+     "hint": "Like + V-ing.",
+     "why": "like + V-ing."
+    },
+    {
+     "q": "Điền dạng đúng của \"stop\": I don't want ___ now.",
+     "a": [
+      "to stop"
+     ],
+     "hint": "Want + to V.",
+     "why": "want + to V."
+    },
+    {
+     "q": "Viết phủ định: I love running. → I ___ love running.",
+     "a": [
+      "don't",
+      "do not"
+     ],
+     "hint": "Phủ định của I love.",
+     "why": "don't + động từ nguyên mẫu."
+    }
+   ]
+  },
+  "read": {
+   "id": "c16-r",
+   "type": "read",
+   "title": "Dịch: Mục tiêu phục hồi của một bệnh nhân",
+   "text": "Bệnh nhân nói chuyện với nhà vật lý trị liệu sau cơn nhồi máu cơ tim.",
+   "items": [
+    {
+     "vi": "Tôi thích đi bộ trong công viên.",
+     "en": [
+      "I like walking in the park.",
+      "I enjoy walking in the park.",
+      "I love walking in the park.",
+      "I like to walk in the park."
+     ],
+     "keys": [
+      [
+       "like walking",
+       "thích đi bộ"
+      ],
+      [
+       "in the park",
+       "trong công viên"
+      ]
+     ],
+     "frame": "I like … in the park."
+    },
+    {
+     "vi": "Tôi muốn trở lại làm việc vào tháng Năm.",
+     "en": [
+      "I want to return to work in May.",
+      "I want to go back to work in May.",
+      "I want to get back to work in May.",
+      "I want to come back to work in May."
+     ],
+     "keys": [
+      [
+       "want to",
+       "muốn"
+      ],
+      [
+       "return to work",
+       "trở lại làm việc"
+      ]
+     ],
+     "frame": "I want to … in May."
+    },
+    {
+     "vi": "Tôi ghét tập một mình.",
+     "en": [
+      "I hate exercising alone.",
+      "I hate exercising on my own.",
+      "I hate to exercise alone.",
+      "I don't like exercising alone.",
+      "I hate working out alone."
+     ],
+     "keys": [
+      [
+       "hate",
+       "ghét"
+      ],
+      [
+       "exercising alone",
+       "tập một mình"
+      ]
+     ],
+     "frame": "I hate … alone."
+    },
+    {
+     "vi": "Anh cần nghỉ giữa các bài tập.",
+     "en": [
+      "You need to rest between exercises.",
+      "You need to rest between the exercises.",
+      "You need to take a rest between exercises.",
+      "You need to take rests between exercises."
+     ],
+     "keys": [
+      [
+       "need to",
+       "cần"
+      ],
+      [
+       "between exercises",
+       "giữa các bài tập"
+      ]
+     ],
+     "frame": "You need to … between exercises."
+    },
+    {
+     "vi": "Chúng tôi dự định bắt đầu chương trình vào thứ Hai.",
+     "en": [
+      "We plan to start the programme on Monday.",
+      "We are planning to start the programme on Monday.",
+      "We plan to start the program on Monday.",
+      "We're planning to start the programme on Monday."
+     ],
+     "keys": [
+      [
+       "plan to",
+       "dự định"
+      ],
+      [
+       "programme",
+       "chương trình"
+      ]
+     ],
+     "frame": "We plan to … on Monday."
+    },
+    {
+     "vi": "Anh có thích bơi không?",
+     "en": [
+      "Do you like swimming?",
+      "Do you enjoy swimming?",
+      "Do you like to swim?",
+      "Do you love swimming?"
+     ],
+     "keys": [
+      [
+       "Do you like",
+       "anh có thích"
+      ],
+      [
+       "swimming",
+       "bơi"
+      ]
+     ],
+     "frame": "Do you like …?"
+    }
+   ]
+  }
+ },
+ "c17": {
+  "grammar": {
+   "id": "c17-g",
+   "type": "grammar",
+   "title": "Trạng từ cách thức, too và enough: hướng dẫn bệnh nhân",
+   "en": "Adverbs of manner, too and enough",
+   "def": "Khi hướng dẫn bệnh nhân, anh cần nói làm như thế nào (trạng từ cách thức), nói điều gì quá mức (too) và điều gì đủ hay chưa đủ (enough).",
+   "rules": [
+    {
+     "t": "Trạng từ cách thức: tính từ + -ly",
+     "f": "slow → slowly · careful → carefully · deep → deeply",
+     "ex": [
+      [
+       "Breathe slowly and deeply.",
+       "Hãy thở chậm và sâu."
+      ],
+      [
+       "Listen carefully.",
+       "Hãy nghe kỹ."
+      ]
+     ]
+    },
+    {
+     "t": "Ngoại lệ: good → well; fast và hard giữ nguyên",
+     "f": "good → well · fast → fast · hard → hard",
+     "ex": [
+      [
+       "He explains things very well.",
+       "Anh ấy giải thích rất rõ."
+      ],
+      [
+       "Don't walk too fast.",
+       "Đừng đi quá nhanh."
+      ]
+     ]
+    },
+    {
+     "t": "Too + tính từ: quá mức, không tốt",
+     "f": "too + tính từ (+ for ... / to V)",
+     "ex": [
+      [
+       "The bag is too heavy for you.",
+       "Cái túi quá nặng với anh."
+      ],
+      [
+       "It is too cold to walk outside.",
+       "Trời quá lạnh để đi bộ ngoài trời."
+      ]
+     ]
+    },
+    {
+     "t": "Tính từ + enough: đủ; not + tính từ + enough: chưa đủ",
+     "f": "tính từ + enough (đứng sau tính từ)",
+     "ex": [
+      [
+       "Your legs are strong enough to walk.",
+       "Chân anh đủ khỏe để đi bộ."
+      ],
+      [
+       "The room is not warm enough.",
+       "Căn phòng chưa đủ ấm."
+      ]
+     ]
+    }
+   ],
+   "model": {
+    "task": "Viết câu: \"Chân anh chưa đủ khỏe để đi bộ xa.\"",
+    "steps": [
+     "\"Chưa đủ khỏe\" là not strong enough; enough đứng sau tính từ.",
+     "\"Để đi bộ xa\" là to walk far.",
+     "Ghép: Your legs are not strong enough to walk far."
+    ],
+    "answer": "Your legs are not strong enough to walk far.",
+    "hl": [
+     "not strong enough",
+     "to walk far"
+    ]
+   },
+   "mistakes": [
+    {
+     "bad": "Breathe slow.",
+     "good": "Breathe slowly.",
+     "why": "Bổ nghĩa cho động từ phải dùng trạng từ (-ly)."
+    },
+    {
+     "bad": "You are enough strong.",
+     "good": "You are strong enough.",
+     "why": "Enough đứng sau tính từ."
+    },
+    {
+     "bad": "The tea is very hot to drink.",
+     "good": "The tea is too hot to drink.",
+     "why": "\"Quá nóng để uống\" dùng too, không dùng very."
+    },
+    {
+     "bad": "He walks good.",
+     "good": "He walks well.",
+     "why": "Trạng từ của good là well."
+    }
+   ],
+   "practice": [
+    {
+     "q": "Please breathe ___.",
+     "o": [
+      "deep",
+      "deeply",
+      "deepness"
+     ],
+     "a": 1,
+     "hint": "Bổ nghĩa cho động từ breathe.",
+     "why": "Dùng trạng từ: deeply."
+    },
+    {
+     "q": "The bag is ___ heavy for him.",
+     "o": [
+      "much",
+      "too",
+      "enough"
+     ],
+     "a": 1,
+     "hint": "Nặng quá mức, anh ấy không nhấc nổi.",
+     "why": "too + tính từ."
+    },
+    {
+     "q": "Is the room warm ___?",
+     "o": [
+      "enough",
+      "too",
+      "very"
+     ],
+     "a": 0,
+     "hint": "Đủ ấm hay chưa.",
+     "why": "Tính từ + enough."
+    },
+    {
+     "q": "Viết trạng từ của \"careful\": Hold the rail ___.",
+     "a": [
+      "carefully"
+     ],
+     "hint": "Thêm -ly.",
+     "why": "careful → carefully."
+    },
+    {
+     "q": "She walks ___ now.",
+     "o": [
+      "good",
+      "goodly",
+      "well"
+     ],
+     "a": 2,
+     "hint": "Trạng từ của good.",
+     "why": "good → well."
+    },
+    {
+     "q": "Điền too hoặc enough: You are strong ___ to stand.",
+     "a": [
+      "enough"
+     ],
+     "hint": "Đứng sau tính từ.",
+     "why": "Tính từ + enough."
+    }
+   ],
+   "check": [
+    {
+     "q": "Listen ___ to the instructions.",
+     "o": [
+      "careful",
+      "care",
+      "carefully"
+     ],
+     "a": 2,
+     "why": "Bổ nghĩa cho động từ → carefully."
+    },
+    {
+     "q": "She is ___ tired to drive.",
+     "o": [
+      "very",
+      "too",
+      "so"
+     ],
+     "a": 1,
+     "why": "Mệt quá nên không lái được → too."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "The bag is too heavy for him.",
+      "The bag is heavy too for him.",
+      "The bag too is heavy for him."
+     ],
+     "a": 0,
+     "why": "too đứng trước tính từ."
+    },
+    {
+     "q": "Viết trạng từ của \"gentle\": Press ___.",
+     "a": [
+      "gently"
+     ],
+     "why": "gentle → gently."
+    },
+    {
+     "q": "You are not ___ to go home.",
+     "o": [
+      "enough well",
+      "well enough",
+      "too well"
+     ],
+     "a": 1,
+     "why": "Tính từ + enough."
+    },
+    {
+     "q": "Điền too hoặc enough: The room is ___ cold for him.",
+     "a": [
+      "too"
+     ],
+     "why": "Lạnh quá mức → too."
+    }
+   ],
+   "bank": [
+    {
+     "q": "Please speak ___ so everyone can hear.",
+     "o": [
+      "loud",
+      "loudness",
+      "loudly"
+     ],
+     "a": 2,
+     "hint": "Bổ nghĩa cho động từ speak.",
+     "why": "Dùng trạng từ: loudly."
+    },
+    {
+     "q": "He drives very ___.",
+     "o": [
+      "good",
+      "goodly",
+      "well"
+     ],
+     "a": 2,
+     "hint": "Trạng từ của good.",
+     "why": "good → well."
+    },
+    {
+     "q": "The tea is ___ hot to drink.",
+     "o": [
+      "very",
+      "enough",
+      "too"
+     ],
+     "a": 2,
+     "hint": "Nóng quá nên không uống được.",
+     "why": "too + tính từ + to V."
+    },
+    {
+     "q": "Chọn câu đúng về cách đi.",
+     "o": [
+      "Walk slow, please.",
+      "Walk slowly, please.",
+      "Walk slowness, please."
+     ],
+     "a": 1,
+     "hint": "Cần trạng từ.",
+     "why": "slow → slowly."
+    },
+    {
+     "q": "She is 18, so she is ___ to sign the form.",
+     "o": [
+      "old enough",
+      "enough old",
+      "too old"
+     ],
+     "a": 0,
+     "hint": "Đủ tuổi.",
+     "why": "Tính từ + enough."
+    },
+    {
+     "q": "Your pulse is ___ fast.",
+     "o": [
+      "enough",
+      "well",
+      "too"
+     ],
+     "a": 2,
+     "hint": "Nhanh quá mức, không tốt.",
+     "why": "too + tính từ."
+    },
+    {
+     "q": "Is the sample big ___?",
+     "o": [
+      "too",
+      "enough",
+      "very"
+     ],
+     "a": 1,
+     "hint": "Đủ lớn chưa.",
+     "why": "Tính từ + enough."
+    },
+    {
+     "q": "Stand up ___, please.",
+     "o": [
+      "slowly",
+      "slow",
+      "slowness"
+     ],
+     "a": 0,
+     "hint": "Bổ nghĩa cho động từ.",
+     "why": "slow → slowly."
+    },
+    {
+     "q": "Chọn câu đúng về độ ấm.",
+     "o": [
+      "The room is enough warm.",
+      "The room is warm enough.",
+      "The room enough is warm."
+     ],
+     "a": 1,
+     "hint": "Enough đứng sau tính từ.",
+     "why": "Tính từ + enough."
+    },
+    {
+     "q": "He explains the plan ___.",
+     "o": [
+      "clear",
+      "clearly",
+      "clearness"
+     ],
+     "a": 1,
+     "hint": "Bổ nghĩa cho động từ explains.",
+     "why": "clear → clearly."
+    },
+    {
+     "q": "The stairs are ___ steep for me to climb.",
+     "o": [
+      "too",
+      "much",
+      "enough"
+     ],
+     "a": 0,
+     "hint": "Dốc quá mức, tôi không leo nổi.",
+     "why": "too + tính từ + to V."
+    },
+    {
+     "q": "It is not ___ to drive yet.",
+     "o": [
+      "enough safe",
+      "too safe",
+      "safe enough"
+     ],
+     "a": 2,
+     "hint": "Chưa đủ an toàn.",
+     "why": "not + tính từ + enough."
+    },
+    {
+     "q": "Viết trạng từ của \"gentle\": Press the wound ___.",
+     "a": [
+      "gently"
+     ],
+     "hint": "Bỏ -le, thêm -y.",
+     "why": "gentle → gently."
+    },
+    {
+     "q": "Viết trạng từ của \"good\": He explains things very ___.",
+     "a": [
+      "well"
+     ],
+     "hint": "Trạng từ bất quy tắc.",
+     "why": "good → well."
+    },
+    {
+     "q": "Điền too hoặc enough: The water is ___ cold for him.",
+     "a": [
+      "too"
+     ],
+     "hint": "Lạnh quá mức.",
+     "why": "too + tính từ."
+    },
+    {
+     "q": "Điền too hoặc enough: The pain is not strong ___ to stop him.",
+     "a": [
+      "enough"
+     ],
+     "hint": "Chưa đủ mạnh.",
+     "why": "Tính từ + enough."
+    },
+    {
+     "q": "Viết lại: The shoes are too tight. → The shoes are not ___ enough.",
+     "a": [
+      "loose",
+      "wide"
+     ],
+     "hint": "Trái nghĩa với tight.",
+     "why": "too tight ≈ not loose enough."
+    },
+    {
+     "q": "Viết trạng từ của \"careful\": Wash your hands ___.",
+     "a": [
+      "carefully"
+     ],
+     "hint": "Thêm -ly.",
+     "why": "careful → carefully."
+    },
+    {
+     "q": "Viết trạng từ của \"steady\": Walk ___.",
+     "a": [
+      "steadily"
+     ],
+     "hint": "Đổi -y thành -ily.",
+     "why": "steady → steadily."
+    },
+    {
+     "q": "Điền từ: The bag is not light enough. → The bag is too ___.",
+     "a": [
+      "heavy"
+     ],
+     "hint": "Trái nghĩa với light.",
+     "why": "not light enough ≈ too heavy."
+    }
+   ]
+  },
+  "read": {
+   "id": "c17-r",
+   "type": "read",
+   "title": "Dịch: Hướng dẫn bệnh nhân trước khi ra viện",
+   "text": "Điều dưỡng hướng dẫn bệnh nhân trước khi ra viện.",
+   "items": [
+    {
+     "vi": "Anh hãy thở chậm và sâu.",
+     "en": [
+      "Breathe slowly and deeply.",
+      "Please breathe slowly and deeply.",
+      "Breathe slowly and deeply, please.",
+      "Breathe in slowly and deeply."
+     ],
+     "keys": [
+      [
+       "slowly",
+       "chậm"
+      ],
+      [
+       "deeply",
+       "sâu"
+      ]
+     ],
+     "frame": "Breathe … and …"
+    },
+    {
+     "vi": "Anh hãy nghe kỹ hướng dẫn.",
+     "en": [
+      "Please listen carefully to the instructions.",
+      "Listen carefully to the instructions.",
+      "Please listen to the instructions carefully.",
+      "Listen to the instructions carefully."
+     ],
+     "keys": [
+      [
+       "listen carefully",
+       "nghe kỹ"
+      ],
+      [
+       "instructions",
+       "hướng dẫn"
+      ]
+     ],
+     "frame": "Please listen carefully to …"
+    },
+    {
+     "vi": "Đừng đứng dậy quá nhanh.",
+     "en": [
+      "Don't stand up too quickly.",
+      "Do not stand up too quickly.",
+      "Don't get up too quickly.",
+      "Do not get up too quickly.",
+      "Don't stand up too fast."
+     ],
+     "keys": [
+      [
+       "too quickly",
+       "quá nhanh"
+      ],
+      [
+       "stand up",
+       "đứng dậy"
+      ]
+     ],
+     "frame": "Don't stand up too …"
+    },
+    {
+     "vi": "Băng này quá chặt.",
+     "en": [
+      "The bandage is too tight.",
+      "This bandage is too tight.",
+      "The dressing is too tight.",
+      "This dressing is too tight."
+     ],
+     "keys": [
+      [
+       "bandage",
+       "băng"
+      ],
+      [
+       "too tight",
+       "quá chặt"
+      ]
+     ],
+     "frame": "The bandage is too …"
+    },
+    {
+     "vi": "Chân anh chưa đủ khỏe để đi bộ xa.",
+     "en": [
+      "Your legs are not strong enough to walk far.",
+      "Your legs aren't strong enough to walk far.",
+      "Your legs are not strong enough to walk a long way.",
+      "Your legs aren't strong enough to walk a long way."
+     ],
+     "keys": [
+      [
+       "not strong enough",
+       "chưa đủ khỏe"
+      ],
+      [
+       "walk far",
+       "đi bộ xa"
+      ]
+     ],
+     "frame": "Your legs are not … enough to …"
+    },
+    {
+     "vi": "Phòng này đủ ấm cho anh chưa?",
+     "en": [
+      "Is the room warm enough for you?",
+      "Is this room warm enough for you?",
+      "Is it warm enough for you?",
+      "Is the room warm enough?"
+     ],
+     "keys": [
+      [
+       "warm enough",
+       "đủ ấm"
+      ],
+      [
+       "for you",
+       "cho anh"
+      ]
+     ],
+     "frame": "Is the room … enough for you?"
+    }
+   ]
+  }
+ },
+ "c18": {
+  "grammar": {
+   "id": "c18-g",
+   "type": "grammar",
+   "title": "Mạo từ, this / that / these / those và số nhiều bất quy tắc",
+   "en": "Articles, demonstratives and irregular plurals",
+   "def": "Khi gọi tên dụng cụ, anh cần chọn đúng mạo từ (a, an, the hoặc không dùng), chỉ đúng gần hay xa (this, that, these, those) và nhớ các dạng số nhiều không có -s.",
+   "rules": [
+    {
+     "t": "A / an: danh từ đếm được số ít, nói chung hoặc lần đầu",
+     "f": "a + âm phụ âm · an + âm nguyên âm",
+     "ex": [
+      [
+       "She has a mask.",
+       "Cô ấy có một chiếc khẩu trang."
+      ],
+      [
+       "He needs an X-ray.",
+       "Ông ấy cần chụp X-quang."
+      ]
+     ]
+    },
+    {
+     "t": "The khi đã xác định; không mạo từ với danh từ số nhiều hoặc không đếm được nói chung",
+     "f": "the + vật cả hai đều biết · không mạo từ + số nhiều / không đếm được",
+     "ex": [
+      [
+       "Please close the door.",
+       "Xin hãy đóng cửa."
+      ],
+      [
+       "Nurses wear gloves.",
+       "Điều dưỡng đeo găng tay."
+      ]
+     ]
+    },
+    {
+     "t": "This / these: gần · that / those: xa",
+     "f": "this, that + số ít · these, those + số nhiều",
+     "ex": [
+      [
+       "This chair is free.",
+       "Cái ghế này còn trống."
+      ],
+      [
+       "Those pillows are clean.",
+       "Những cái gối kia sạch."
+      ]
+     ]
+    },
+    {
+     "t": "Số nhiều bất quy tắc: học thuộc",
+     "f": "foot → feet · tooth → teeth · man → men · woman → women · child → children · person → people",
+     "ex": [
+      [
+       "His feet are swollen.",
+       "Hai bàn chân ông ấy sưng."
+      ],
+      [
+       "Ten people are waiting.",
+       "Mười người đang chờ."
+      ]
+     ]
+    }
+   ],
+   "model": {
+    "task": "Viết câu: \"Những người phụ nữ kia cần một chiếc xe lăn.\"",
+    "steps": [
+     "\"Những ... kia\" (xa, số nhiều) là those.",
+     "\"Người phụ nữ\" số nhiều bất quy tắc: women.",
+     "\"Một chiếc xe lăn\": wheelchair bắt đầu bằng phụ âm nên dùng a."
+    ],
+    "answer": "Those women need a wheelchair.",
+    "hl": [
+     "Those women",
+     "a wheelchair"
+    ]
+   },
+   "mistakes": [
+    {
+     "bad": "She needs a X-ray.",
+     "good": "She needs an X-ray.",
+     "why": "X-ray đọc bắt đầu bằng nguyên âm (ek) nên dùng an."
+    },
+    {
+     "bad": "Two childs are here.",
+     "good": "Two children are here.",
+     "why": "Số nhiều bất quy tắc của child là children."
+    },
+    {
+     "bad": "This pillows are clean.",
+     "good": "These pillows are clean.",
+     "why": "Pillows số nhiều và ở gần: these."
+    },
+    {
+     "bad": "I have a high blood pressure.",
+     "good": "I have high blood pressure.",
+     "why": "Blood pressure là danh từ không đếm được, không dùng a."
+    }
+   ],
+   "practice": [
+    {
+     "q": "He needs ___ injection.",
+     "o": [
+      "a",
+      "an",
+      "the"
+     ],
+     "a": 1,
+     "hint": "Injection bắt đầu bằng nguyên âm.",
+     "why": "an + nguyên âm."
+    },
+    {
+     "q": "___ are my tablets.",
+     "o": [
+      "These",
+      "This",
+      "That"
+     ],
+     "a": 0,
+     "hint": "Số nhiều và ở gần.",
+     "why": "these + số nhiều, gần."
+    },
+    {
+     "q": "Two ___ are in the waiting room.",
+     "o": [
+      "womans",
+      "women",
+      "womens"
+     ],
+     "a": 1,
+     "hint": "Số nhiều bất quy tắc.",
+     "why": "woman → women."
+    },
+    {
+     "q": "Viết số nhiều: one child → two ___.",
+     "a": [
+      "children"
+     ],
+     "hint": "Không thêm -s.",
+     "why": "child → children."
+    },
+    {
+     "q": "___ chair over there is free.",
+     "o": [
+      "This",
+      "That",
+      "These"
+     ],
+     "a": 1,
+     "hint": "Ở xa, số ít.",
+     "why": "that + số ít, xa."
+    },
+    {
+     "q": "Điền a hoặc an: She wears ___ apron.",
+     "a": [
+      "an"
+     ],
+     "hint": "Apron bắt đầu bằng nguyên âm.",
+     "why": "an + nguyên âm."
+    }
+   ],
+   "check": [
+    {
+     "q": "My ___ are cold.",
+     "o": [
+      "foots",
+      "foot",
+      "feet"
+     ],
+     "a": 2,
+     "why": "foot → feet."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "An X-ray is quick.",
+      "A X-ray is quick.",
+      "X-ray is a quick."
+     ],
+     "a": 0,
+     "why": "X-ray đọc bắt đầu bằng nguyên âm → an."
+    },
+    {
+     "q": "She is wearing ___ mask.",
+     "o": [
+      "a",
+      "an",
+      "many"
+     ],
+     "a": 0,
+     "why": "Mask bắt đầu bằng phụ âm → a."
+    },
+    {
+     "q": "Viết số nhiều: one man → three ___.",
+     "a": [
+      "men"
+     ],
+     "why": "man → men."
+    },
+    {
+     "q": "___ scissors on the far shelf are clean.",
+     "o": [
+      "That",
+      "This",
+      "Those"
+     ],
+     "a": 2,
+     "why": "Scissors số nhiều, ở xa → those."
+    },
+    {
+     "q": "Điền a hoặc an: He needs ___ new needle.",
+     "a": [
+      "a"
+     ],
+     "why": "New bắt đầu bằng phụ âm → a."
+    }
+   ],
+   "bank": [
+    {
+     "q": "He has ___ high blood pressure.",
+     "o": [
+      "a",
+      "an",
+      "(no article)"
+     ],
+     "a": 2,
+     "hint": "Danh từ không đếm được.",
+     "why": "Không dùng a với blood pressure."
+    },
+    {
+     "q": "Ten ___ are waiting.",
+     "o": [
+      "people",
+      "persons",
+      "peoples"
+     ],
+     "a": 0,
+     "hint": "Số nhiều của person.",
+     "why": "person → people."
+    },
+    {
+     "q": "Chọn câu đúng về huyết áp.",
+     "o": [
+      "I have a high blood pressure.",
+      "I have high blood pressure.",
+      "I have the high blood pressure."
+     ],
+     "a": 1,
+     "hint": "Không đếm được.",
+     "why": "Không dùng a."
+    },
+    {
+     "q": "We need ___ ultrasound machine.",
+     "o": [
+      "a",
+      "the",
+      "an"
+     ],
+     "a": 2,
+     "hint": "Ultrasound bắt đầu bằng nguyên âm.",
+     "why": "an + nguyên âm."
+    },
+    {
+     "q": "Please pass me ___ tray on the table.",
+     "o": [
+      "a",
+      "the",
+      "an"
+     ],
+     "a": 1,
+     "hint": "Cái khay cả hai đều thấy.",
+     "why": "the khi đã xác định."
+    },
+    {
+     "q": "___ is my pen, here in my hand.",
+     "o": [
+      "This",
+      "That",
+      "Those"
+     ],
+     "a": 0,
+     "hint": "Gần, số ít.",
+     "why": "this + số ít, gần."
+    },
+    {
+     "q": "Look at ___ lift at the end of the corridor.",
+     "o": [
+      "this",
+      "that",
+      "these"
+     ],
+     "a": 1,
+     "hint": "Ở xa, số ít.",
+     "why": "that + số ít, xa."
+    },
+    {
+     "q": "Three ___ are in the waiting room.",
+     "o": [
+      "man",
+      "mans",
+      "men"
+     ],
+     "a": 2,
+     "hint": "Số nhiều bất quy tắc.",
+     "why": "man → men."
+    },
+    {
+     "q": "She has two ___ and one stick.",
+     "o": [
+      "crutchs",
+      "crutches",
+      "crutch"
+     ],
+     "a": 1,
+     "hint": "Tận cùng -ch thêm -es.",
+     "why": "crutch → crutches."
+    },
+    {
+     "q": "Brush your ___ every day.",
+     "o": [
+      "teeth",
+      "tooths",
+      "tooth"
+     ],
+     "a": 0,
+     "hint": "Số nhiều bất quy tắc.",
+     "why": "tooth → teeth."
+    },
+    {
+     "q": "Chọn câu đúng về băng gạc.",
+     "o": [
+      "I need bandage a.",
+      "I need a bandage.",
+      "I need an bandage."
+     ],
+     "a": 1,
+     "hint": "Bandage bắt đầu bằng phụ âm.",
+     "why": "a + phụ âm."
+    },
+    {
+     "q": "Chọn câu đúng về hai chiếc kệ.",
+     "o": [
+      "Those shelves are empty.",
+      "Those shelf are empty.",
+      "That shelves are empty."
+     ],
+     "a": 0,
+     "hint": "Số nhiều, xa.",
+     "why": "those + số nhiều; shelf → shelves."
+    },
+    {
+     "q": "Viết số nhiều: one tooth → two ___.",
+     "a": [
+      "teeth"
+     ],
+     "hint": "Không thêm -s.",
+     "why": "tooth → teeth."
+    },
+    {
+     "q": "Viết số nhiều: one person → ten ___.",
+     "a": [
+      "people"
+     ],
+     "hint": "Dạng khác hẳn.",
+     "why": "person → people."
+    },
+    {
+     "q": "Viết số nhiều: one foot → two ___.",
+     "a": [
+      "feet"
+     ],
+     "hint": "Đổi nguyên âm.",
+     "why": "foot → feet."
+    },
+    {
+     "q": "Điền a hoặc an: We need ___ X-ray today.",
+     "a": [
+      "an"
+     ],
+     "hint": "X-ray đọc bắt đầu bằng nguyên âm.",
+     "why": "an + nguyên âm."
+    },
+    {
+     "q": "Điền a hoặc an: She is ___ nurse.",
+     "a": [
+      "a"
+     ],
+     "hint": "Nurse bắt đầu bằng phụ âm.",
+     "why": "a + phụ âm."
+    },
+    {
+     "q": "Điền this hoặc these (gần): ___ gloves are clean.",
+     "a": [
+      "these",
+      "These"
+     ],
+     "hint": "Số nhiều, gần.",
+     "why": "these + số nhiều."
+    },
+    {
+     "q": "Điền that hoặc those (xa): ___ pills over there are old.",
+     "a": [
+      "those",
+      "Those"
+     ],
+     "hint": "Số nhiều, xa.",
+     "why": "those + số nhiều."
+    },
+    {
+     "q": "Điền this hoặc that (gần): ___ is my pen, here in my hand.",
+     "a": [
+      "this",
+      "This"
+     ],
+     "hint": "Số ít, gần.",
+     "why": "this + số ít."
+    }
+   ]
+  },
+  "read": {
+   "id": "c18-r",
+   "type": "read",
+   "title": "Dịch: Chuẩn bị phòng khám",
+   "text": "Điều dưỡng chuẩn bị phòng khám trước giờ làm việc.",
+   "items": [
+    {
+     "vi": "Chiếc xe đẩy kia là của khoa.",
+     "en": [
+      "That trolley is for the department.",
+      "That trolley belongs to the department.",
+      "That trolley is the department's.",
+      "That is the department's trolley.",
+      "That trolley is for the ward."
+     ],
+     "keys": [
+      [
+       "that trolley",
+       "chiếc xe đẩy kia"
+      ],
+      [
+       "department",
+       "khoa"
+      ]
+     ],
+     "frame": "That trolley is … the department."
+    },
+    {
+     "vi": "Chúng tôi cần một ống tiêm mới.",
+     "en": [
+      "We need a new syringe.",
+      "We need one new syringe.",
+      "We need a fresh syringe.",
+      "We need a new syringe, please."
+     ],
+     "keys": [
+      [
+       "a new syringe",
+       "một ống tiêm mới"
+      ],
+      [
+       "need",
+       "cần"
+      ]
+     ],
+     "frame": "We need a new …"
+    },
+    {
+     "vi": "Những đôi găng tay này ở trong ngăn kéo.",
+     "en": [
+      "These gloves are in the drawer.",
+      "These gloves are in this drawer.",
+      "These gloves are inside the drawer.",
+      "These gloves are in a drawer."
+     ],
+     "keys": [
+      [
+       "these gloves",
+       "những đôi găng tay này"
+      ],
+      [
+       "drawer",
+       "ngăn kéo"
+      ]
+     ],
+     "frame": "These gloves are in …"
+    },
+    {
+     "vi": "Hai người đàn ông kia đang chờ bên ngoài.",
+     "en": [
+      "Those two men are waiting outside.",
+      "Those two men are outside, waiting.",
+      "The two men over there are waiting outside.",
+      "Those two men are waiting out there."
+     ],
+     "keys": [
+      [
+       "those two men",
+       "hai người đàn ông kia"
+      ],
+      [
+       "outside",
+       "bên ngoài"
+      ]
+     ],
+     "frame": "Those two … are waiting outside."
+    },
+    {
+     "vi": "Anh làm ơn đặt cái khay lên bàn.",
+     "en": [
+      "Please put the tray on the table.",
+      "Put the tray on the table, please.",
+      "Could you put the tray on the table?",
+      "Can you put the tray on the table?",
+      "Would you put the tray on the table, please?"
+     ],
+     "keys": [
+      [
+       "the tray",
+       "cái khay"
+      ],
+      [
+       "on the table",
+       "lên bàn"
+      ]
+     ],
+     "frame": "Please put the tray on …"
+    },
+    {
+     "vi": "Trẻ em cần liều thuốc nhỏ hơn.",
+     "en": [
+      "Children need a smaller dose.",
+      "Children need smaller doses.",
+      "Children need a lower dose.",
+      "Children need lower doses.",
+      "Kids need a smaller dose."
+     ],
+     "keys": [
+      [
+       "children",
+       "trẻ em"
+      ],
+      [
+       "smaller dose",
+       "liều nhỏ hơn"
+      ]
+     ],
+     "frame": "Children need …"
+    }
+   ]
+  }
+ },
+ "c19": {
+  "grammar": {
+   "id": "c19-g",
+   "type": "grammar",
+   "title": "Quá khứ đơn: Did...?, didn't, động từ bất quy tắc; ôn các thì A2",
+   "en": "Past simple questions, negatives and irregular verbs; A2 review",
+   "def": "Khi kể lại một ca trực, anh dùng quá khứ đơn: động từ bất quy tắc ở dạng quá khứ trong câu khẳng định, còn câu hỏi và câu phủ định dùng did / didn't cộng động từ nguyên mẫu. Cuối cùng anh chọn thì theo mốc thời gian.",
+   "rules": [
+    {
+     "t": "Động từ bất quy tắc thường gặp ở dạng quá khứ",
+     "f": "go → went · see → saw · take → took · give → gave · make → made · tell → told",
+     "ex": [
+      [
+       "I saw him at nine.",
+       "Tôi gặp ông ấy lúc chín giờ."
+      ],
+      [
+       "We gave him aspirin.",
+       "Chúng tôi đã cho ông ấy aspirin."
+      ]
+     ]
+    },
+    {
+     "t": "Câu hỏi: Did + chủ ngữ + động từ nguyên mẫu",
+     "f": "(từ hỏi) + did + S + V?",
+     "ex": [
+      [
+       "Did you see the result?",
+       "Anh đã xem kết quả chưa?"
+      ],
+      [
+       "What time did he arrive?",
+       "Ông ấy đến lúc mấy giờ?"
+      ]
+     ]
+    },
+    {
+     "t": "Phủ định: didn't + động từ nguyên mẫu",
+     "f": "S + didn't + V",
+     "ex": [
+      [
+       "He didn't take the tablet.",
+       "Ông ấy đã không uống thuốc."
+      ],
+      [
+       "We didn't find a blockage.",
+       "Chúng tôi không thấy chỗ tắc."
+      ]
+     ]
+    },
+    {
+     "t": "Ôn nhanh: chọn thì theo mốc thời gian",
+     "f": "now → am/is/are + V-ing · every day → hiện tại đơn · yesterday → quá khứ đơn · tomorrow → will / going to",
+     "ex": [
+      [
+       "I am writing the notes now.",
+       "Bây giờ tôi đang viết bệnh án."
+      ],
+      [
+       "I saw him yesterday, and I will see him tomorrow.",
+       "Hôm qua tôi gặp ông ấy và ngày mai tôi sẽ gặp lại."
+      ]
+     ]
+    }
+   ],
+   "model": {
+    "task": "Viết câu hỏi: \"Hôm qua anh có nói chuyện với gia đình bệnh nhân không?\"",
+    "steps": [
+     "\"Hôm qua\" nên dùng quá khứ đơn; câu hỏi dùng Did + chủ ngữ + động từ nguyên mẫu.",
+     "\"Nói chuyện với\" là talk to; talk giữ nguyên mẫu sau did.",
+     "Để yesterday ở cuối câu."
+    ],
+    "answer": "Did you talk to the patient's family yesterday?",
+    "hl": [
+     "Did you talk",
+     "yesterday"
+    ]
+   },
+   "mistakes": [
+    {
+     "bad": "Did you saw the result?",
+     "good": "Did you see the result?",
+     "why": "Sau did, động từ về nguyên mẫu: see."
+    },
+    {
+     "bad": "He didn't took the tablet.",
+     "good": "He didn't take the tablet.",
+     "why": "Sau didn't, động từ về nguyên mẫu: take."
+    },
+    {
+     "bad": "I goed to the ward.",
+     "good": "I went to the ward.",
+     "why": "Go là động từ bất quy tắc: went."
+    },
+    {
+     "bad": "What time he arrived?",
+     "good": "What time did he arrive?",
+     "why": "Câu hỏi quá khứ cần did, động từ về nguyên mẫu."
+    }
+   ],
+   "practice": [
+    {
+     "q": "I ___ the patient at nine.",
+     "o": [
+      "see",
+      "saw",
+      "seen"
+     ],
+     "a": 1,
+     "hint": "Chuyện đã xong lúc chín giờ.",
+     "why": "see → saw."
+    },
+    {
+     "q": "___ you give him aspirin?",
+     "o": [
+      "Did",
+      "Do",
+      "Are"
+     ],
+     "a": 0,
+     "hint": "Hỏi chuyện đã xảy ra.",
+     "why": "Quá khứ → Did + V."
+    },
+    {
+     "q": "She ___ a note in the file.",
+     "o": [
+      "writed",
+      "written",
+      "wrote"
+     ],
+     "a": 2,
+     "hint": "Write là bất quy tắc.",
+     "why": "write → wrote."
+    },
+    {
+     "q": "Viết dạng quá khứ của \"take\": The nurse ___ a sample.",
+     "a": [
+      "took"
+     ],
+     "hint": "Bất quy tắc.",
+     "why": "take → took."
+    },
+    {
+     "q": "We ___ find the cause.",
+     "o": [
+      "didn't",
+      "don't",
+      "weren't"
+     ],
+     "a": 0,
+     "hint": "Phủ định quá khứ của động từ thường.",
+     "why": "didn't + V."
+    },
+    {
+     "q": "Hoàn thành câu hỏi: What did you ___ yesterday? (do)",
+     "a": [
+      "do"
+     ],
+     "hint": "Sau did dùng nguyên mẫu.",
+     "why": "did + động từ nguyên mẫu."
+    }
+   ],
+   "check": [
+    {
+     "q": "What time ___ the ambulance arrive?",
+     "o": [
+      "do",
+      "did",
+      "does"
+     ],
+     "a": 1,
+     "why": "Hỏi quá khứ → did."
+    },
+    {
+     "q": "He ___ the ward at midnight.",
+     "o": [
+      "left",
+      "leaved",
+      "leave"
+     ],
+     "a": 0,
+     "why": "leave → left."
+    },
+    {
+     "q": "Chọn câu đúng.",
+     "o": [
+      "Did he went home?",
+      "Did he go home?",
+      "Did he goes home?"
+     ],
+     "a": 1,
+     "why": "Did + nguyên mẫu."
+    },
+    {
+     "q": "Viết dạng quá khứ của \"make\": I ___ a call to the lab.",
+     "a": [
+      "made"
+     ],
+     "why": "make → made."
+    },
+    {
+     "q": "Right now I ___ the monitor.",
+     "o": [
+      "watched",
+      "watch",
+      "am watching"
+     ],
+     "a": 2,
+     "why": "Đang diễn ra → am watching."
+    },
+    {
+     "q": "Viết phủ định: He found the problem. → He ___ find the problem.",
+     "a": [
+      "didn't",
+      "did not"
+     ],
+     "why": "didn't + nguyên mẫu."
+    }
+   ],
+   "bank": [
+    {
+     "q": "I ___ him a tablet yesterday.",
+     "o": [
+      "give",
+      "given",
+      "gave"
+     ],
+     "a": 2,
+     "hint": "Hôm qua → quá khứ.",
+     "why": "give → gave."
+    },
+    {
+     "q": "Chọn câu đúng về lời nói.",
+     "o": [
+      "She didn't told us.",
+      "She not told us.",
+      "She didn't tell us."
+     ],
+     "a": 2,
+     "hint": "Sau didn't dùng nguyên mẫu.",
+     "why": "didn't + tell."
+    },
+    {
+     "q": "Every day I ___ ten patients.",
+     "o": [
+      "saw",
+      "see",
+      "am seeing"
+     ],
+     "a": 1,
+     "hint": "Việc lặp lại hằng ngày.",
+     "why": "Thói quen → hiện tại đơn."
+    },
+    {
+     "q": "Tomorrow I ___ the family.",
+     "o": [
+      "told",
+      "telling",
+      "will tell"
+     ],
+     "a": 2,
+     "hint": "Việc ở tương lai.",
+     "why": "Ngày mai → will + V."
+    },
+    {
+     "q": "He ___ the patient's name.",
+     "o": [
+      "knew",
+      "knowed",
+      "known"
+     ],
+     "a": 0,
+     "hint": "Know là bất quy tắc.",
+     "why": "know → knew."
+    },
+    {
+     "q": "___ the family come in the evening?",
+     "o": [
+      "Does",
+      "Did",
+      "Is"
+     ],
+     "a": 1,
+     "hint": "Hỏi chuyện đã qua.",
+     "why": "Quá khứ → Did."
+    },
+    {
+     "q": "Chọn câu đúng về cuộc gọi.",
+     "o": [
+      "I maked a call.",
+      "I made a call.",
+      "I did made a call."
+     ],
+     "a": 1,
+     "hint": "Make là bất quy tắc.",
+     "why": "make → made."
+    },
+    {
+     "q": "She ___ him the results.",
+     "o": [
+      "tell",
+      "told",
+      "telled"
+     ],
+     "a": 1,
+     "hint": "Tell là bất quy tắc.",
+     "why": "tell → told."
+    },
+    {
+     "q": "He ___ any pain after that.",
+     "o": [
+      "didn't have",
+      "didn't had",
+      "not had"
+     ],
+     "a": 0,
+     "hint": "Phủ định quá khứ.",
+     "why": "didn't + have."
+    },
+    {
+     "q": "We ___ a blood test last night.",
+     "o": [
+      "run",
+      "ran",
+      "runned"
+     ],
+     "a": 1,
+     "hint": "Run là bất quy tắc.",
+     "why": "run → ran."
+    },
+    {
+     "q": "Chọn câu đúng về thời gian.",
+     "o": [
+      "What time did you leave?",
+      "What time you did leave?",
+      "What time did you left?"
+     ],
+     "a": 0,
+     "hint": "Từ hỏi + did + S + V.",
+     "why": "Did + nguyên mẫu."
+    },
+    {
+     "q": "The ambulance ___ at six.",
+     "o": [
+      "came",
+      "come",
+      "comed"
+     ],
+     "a": 0,
+     "hint": "Come là bất quy tắc.",
+     "why": "come → came."
+    },
+    {
+     "q": "Viết dạng quá khứ của \"get\": We ___ the result at noon.",
+     "a": [
+      "got"
+     ],
+     "hint": "Bất quy tắc.",
+     "why": "get → got."
+    },
+    {
+     "q": "Viết dạng quá khứ của \"tell\": I ___ his wife the news.",
+     "a": [
+      "told"
+     ],
+     "hint": "Bất quy tắc.",
+     "why": "tell → told."
+    },
+    {
+     "q": "Viết dạng quá khứ của \"put\": She ___ the form on the desk.",
+     "a": [
+      "put"
+     ],
+     "hint": "Dạng quá khứ giống nguyên mẫu.",
+     "why": "put → put."
+    },
+    {
+     "q": "Viết dạng quá khứ của \"know\": I ___ the answer.",
+     "a": [
+      "knew"
+     ],
+     "hint": "Bất quy tắc.",
+     "why": "know → knew."
+    },
+    {
+     "q": "Hoàn thành: ___ he come back last night? (Did / Does)",
+     "a": [
+      "did",
+      "Did"
+     ],
+     "hint": "Hỏi chuyện đã qua.",
+     "why": "Quá khứ → Did."
+    },
+    {
+     "q": "Viết phủ định: She took the tablet. → She ___ take the tablet.",
+     "a": [
+      "didn't",
+      "did not"
+     ],
+     "hint": "Phủ định quá khứ.",
+     "why": "didn't + nguyên mẫu."
+    },
+    {
+     "q": "Viết dạng quá khứ của \"leave\": We ___ at six.",
+     "a": [
+      "left"
+     ],
+     "hint": "Bất quy tắc.",
+     "why": "leave → left."
+    },
+    {
+     "q": "Viết dạng quá khứ của \"say\": The patient ___ he felt better.",
+     "a": [
+      "said"
+     ],
+     "hint": "Bất quy tắc.",
+     "why": "say → said."
+    }
+   ]
+  },
+  "read": {
+   "id": "c19-r",
+   "type": "read",
+   "title": "Dịch: Kể lại một ca trực đêm",
+   "text": "Bác sĩ kể lại ca trực đêm trong buổi giao ban sáng.",
+   "items": [
+    {
+     "vi": "Tối qua tôi nhận ba bệnh nhân mới.",
+     "en": [
+      "I admitted three new patients last night.",
+      "Last night I admitted three new patients.",
+      "I admitted three new patients yesterday evening.",
+      "Yesterday evening I admitted three new patients."
+     ],
+     "keys": [
+      [
+       "admit",
+       "cho nhập viện"
+      ],
+      [
+       "last night",
+       "tối qua"
+      ]
+     ],
+     "frame": "I admitted … last night."
+    },
+    {
+     "vi": "Một bệnh nhân không ngủ được.",
+     "en": [
+      "One patient couldn't sleep.",
+      "One patient could not sleep.",
+      "One patient was unable to sleep.",
+      "One patient was not able to sleep."
+     ],
+     "keys": [
+      [
+       "couldn't sleep",
+       "không ngủ được"
+      ],
+      [
+       "one patient",
+       "một bệnh nhân"
+      ]
+     ],
+     "frame": "One patient …"
+    },
+    {
+     "vi": "Tôi gọi cho phòng can thiệp lúc nửa đêm.",
+     "en": [
+      "I called the cath lab at midnight.",
+      "I phoned the cath lab at midnight.",
+      "I rang the cath lab at midnight.",
+      "I called the catheter lab at midnight."
+     ],
+     "keys": [
+      [
+       "cath lab",
+       "phòng can thiệp"
+      ],
+      [
+       "at midnight",
+       "lúc nửa đêm"
+      ]
+     ],
+     "frame": "I called … at midnight."
+    },
+    {
+     "vi": "Anh có hỏi gia đình về dị ứng không?",
+     "en": [
+      "Did you ask the family about allergies?",
+      "Did you ask the family about any allergies?",
+      "Did you ask his family about allergies?",
+      "Did you ask his family about any allergies?"
+     ],
+     "keys": [
+      [
+       "Did you ask",
+       "anh có hỏi"
+      ],
+      [
+       "allergies",
+       "dị ứng"
+      ]
+     ],
+     "frame": "Did you ask … about …?"
+    },
+    {
+     "vi": "Sau đó ông ấy không bị đau ngực.",
+     "en": [
+      "He didn't have any chest pain after that.",
+      "He didn't have chest pain after that.",
+      "He had no chest pain after that.",
+      "He did not have any chest pain after that.",
+      "He didn't have any chest pain afterwards."
+     ],
+     "keys": [
+      [
+       "didn't have",
+       "đã không bị"
+      ],
+      [
+       "after that",
+       "sau đó"
+      ]
+     ],
+     "frame": "He didn't have … after that."
+    },
+    {
+     "vi": "Tôi rời bệnh viện lúc sáu giờ sáng.",
+     "en": [
+      "I left the hospital at six in the morning.",
+      "I left the hospital at 6 am.",
+      "I left the hospital at 6 a.m.",
+      "I left the hospital at six am.",
+      "I left the hospital at six o'clock in the morning."
+     ],
+     "keys": [
+      [
+       "left",
+       "đã rời"
+      ],
+      [
+       "at six",
+       "lúc sáu giờ"
+      ]
+     ],
+     "frame": "I left … at six …"
     }
    ]
   }

@@ -1,5 +1,5 @@
 // Ngữ pháp theo bước (hồ sơ CONFIG.aio), bài nằm trong lộ trình (#/gram/<mã bài>):
-// 1 Giải thích (định nghĩa + quy tắc) → 2 Làm mẫu → 3 Luyện tập (sai thì gợi ý, cho chọn lại) → 4 Lỗi hay gặp → 5 Kiểm tra cuối.
+// 1 Giải thích (định nghĩa + quy tắc) → 2 Làm mẫu → 3 Luyện tập (6 câu cố định + 10 câu rút ngẫu nhiên từ kho l.bank; sai thì gợi ý, cho chọn lại) → 4 Lỗi hay gặp → 5 Kiểm tra cuối.
 // Ba bậc thành thạo lưu ở state.gram2[mã] = { lv, best, days }: 1 Làm quen (xong luyện tập),
 // 2 Đã nắm (kiểm tra cuối từ 80%), 3 Thuần thục (đạt từ 80% thêm một lần nữa vào ngày khác).
 import * as store from '../store.js';
@@ -60,7 +60,7 @@ export default async function gram(view, [id]) {
       frame(`<div class="card"><p class="eyebrow">Đề bài</p><p><b>${esc(m.task)}</b></p>
         <p class="eyebrow">Lời giải từng bước</p><ol class="aio-model">${m.steps.map(t => `<li>${esc(t)}</li>`).join('')}</ol>
         <p class="eyebrow">Câu đích</p><div class="aio-answer">${ans} ${sayBtn(m.answer)}</div></div>`, 'Làm bài luyện tập →');
-    } else if (step === 2) quiz(l.practice, true);
+    } else if (step === 2) quiz([...l.practice, ...shuffle(l.bank || []).slice(0, 10)], true);
     else if (step === 3) frame(`<div class="card">${l.mistakes.map(m => `<div class="aio-mis"><div class="bad">✗ ${esc(m.bad)}</div><div class="good">✓ ${esc(m.good)} ${sayBtn(m.good)}</div><div class="muted small">${esc(m.why)}</div></div>`).join('')}</div>`, 'Làm kiểm tra cuối →');
     else quiz(l.check, false);
   }

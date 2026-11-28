@@ -201,6 +201,7 @@ body.aio[data-sec="test"] { --sec: var(--s-test); --sec-e: var(--e-test); --sec-
 .aio .aio-vid { background: var(--card); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); overflow: hidden; text-decoration: none; color: var(--ink); }
 .aio .aio-vid img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
 .aio .aio-vid div { padding: 8px 10px; font-weight: 700; font-size: .9rem; }
+.aio .aio-vhead { margin: 26px 0 10px; font-size: 1.15rem; display: flex; gap: 8px; align-items: center; }
 .aio .aio-q3 button { display: block; width: 100%; text-align: left; margin: 6px 0; }
 .aio .aio-q3 button.ok { border-color: #16a34a; background: #dcfce7; }
 .aio .aio-q3 button.bad { border-color: #dc2626; background: #fee2e2; }

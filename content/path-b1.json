@@ -246,6 +246,210 @@
        "a": 0,
        "why": "Việc nền: was complaining; việc xen vào: arrived."
       }
+     ],
+     "bank": [
+      {
+       "q": "While the registrar ___ the notes, the phone rang.",
+       "o": [
+        "was writing",
+        "were writing",
+        "is writing"
+       ],
+       "a": 0,
+       "hint": "Việc nền đang diễn ra, chủ ngữ số ít.",
+       "why": "While + was + V-ing với chủ ngữ số ít."
+      },
+      {
+       "q": "I ___ the report when my pager went off.",
+       "o": [
+        "were reading",
+        "am reading",
+        "was reading"
+       ],
+       "a": 2,
+       "hint": "Việc nào đang diễn ra thì việc kia xen vào?",
+       "why": "Việc nền dùng quá khứ tiếp diễn: was reading."
+      },
+      {
+       "q": "She ___ the ward at ten and went home.",
+       "o": [
+        "is leaving",
+        "left",
+        "was leaving"
+       ],
+       "a": 1,
+       "hint": "Hai việc đã xong, nối tiếp nhau.",
+       "why": "Việc đã xong, kể theo trình tự → quá khứ đơn: left."
+      },
+      {
+       "q": "He ___ down the stairs when he fell.",
+       "o": [
+        "walks",
+        "has walked",
+        "was walking"
+       ],
+       "a": 2,
+       "hint": "Việc nền kéo dài trong quá khứ.",
+       "why": "Việc đang diễn ra khi việc khác xen vào → was walking."
+      },
+      {
+       "q": "We gave oxygen and started a drip. ___, the patient felt better, so we stopped the oxygen.",
+       "o": [
+        "After that",
+        "First",
+        "To begin with"
+       ],
+       "a": 0,
+       "hint": "Từ nối chỉ bước sau, không phải bước đầu.",
+       "why": "After that nối bước tiếp theo; First và To begin with chỉ bước đầu."
+      },
+      {
+       "q": "Between nine and ten last night I ___ a stent, so I could not answer the phone.",
+       "o": [
+        "insert",
+        "was inserting",
+        "have inserted"
+       ],
+       "a": 1,
+       "hint": "Việc kéo dài trong khoảng thời gian ở quá khứ.",
+       "why": "Việc đang diễn ra trong một khoảng thời gian quá khứ → was inserting."
+      },
+      {
+       "q": "Chọn câu đúng.",
+       "o": [
+        "While I took blood, the patient was fainting.",
+        "While I was taking blood, the patient was fainted.",
+        "While I was taking blood, the patient fainted."
+       ],
+       "a": 2,
+       "hint": "Việc nền dùng tiếp diễn, việc xen vào dùng quá khứ đơn.",
+       "why": "Việc nền: was taking; việc xen vào: fainted."
+      },
+      {
+       "q": "Chọn câu đúng.",
+       "o": [
+        "She believed the diagnosis was wrong.",
+        "She was believing the diagnosis was wrong.",
+        "She was believe the diagnosis was wrong."
+       ],
+       "a": 0,
+       "hint": "Believe là động từ trạng thái.",
+       "why": "Động từ trạng thái như believe không dùng dạng tiếp diễn."
+      },
+      {
+       "q": "I ___ a cup of tea when the emergency call came.",
+       "o": [
+        "were having",
+        "am having",
+        "was having"
+       ],
+       "a": 2,
+       "hint": "Chủ ngữ I đi với was.",
+       "why": "I + was + V-ing."
+      },
+      {
+       "q": "We started the drip, gave the drug and checked the ECG. ___, we sent him to the ward.",
+       "o": [
+        "First",
+        "Finally",
+        "Firstly"
+       ],
+       "a": 1,
+       "hint": "Từ nào mở đầu bước cuối cùng?",
+       "why": "Finally dùng cho bước cuối; First và Firstly dùng cho bước đầu."
+      },
+      {
+       "q": "I ___ him yesterday and told him the results.",
+       "o": [
+        "saw",
+        "see",
+        "have seen"
+       ],
+       "a": 0,
+       "hint": "Yesterday là mốc quá khứ đã xong.",
+       "why": "Mốc quá khứ rõ ràng → quá khứ đơn: saw."
+      },
+      {
+       "q": "Last night the ward ___ very quiet when the alarm went off.",
+       "o": [
+        "were",
+        "was",
+        "is"
+       ],
+       "a": 1,
+       "hint": "Ward là danh từ số ít.",
+       "why": "Ward số ít đi với was."
+      },
+      {
+       "q": "Viết đúng dạng động từ: They (prepare) ___ the room when the patient arrived.",
+       "a": [
+        "were preparing"
+       ],
+       "hint": "They + was/were + V-ing.",
+       "why": "They + were preparing, việc nền đang diễn ra."
+      },
+      {
+       "q": "Viết đúng dạng động từ: I (take) ___ his blood pressure when he fainted.",
+       "a": [
+        "was taking"
+       ],
+       "hint": "I đi với was.",
+       "why": "Việc nền: was taking; việc xen vào: fainted."
+      },
+      {
+       "q": "Viết đúng dạng động từ: She (give) ___ him the tablet and then left.",
+       "a": [
+        "gave"
+       ],
+       "hint": "Hai việc đã xong, nối tiếp nhau.",
+       "why": "Việc đã xong theo trình tự → quá khứ đơn: gave."
+      },
+      {
+       "q": "Điền từ nối (sau đó): First, we took a history. ___, we examined him.",
+       "a": [
+        "Then",
+        "then",
+        "After that",
+        "after that",
+        "Next",
+        "next"
+       ],
+       "hint": "Từ nối cho bước thứ hai.",
+       "why": "Then, After that hoặc Next đều dùng cho bước tiếp theo."
+      },
+      {
+       "q": "Sửa lỗi: \"While I was writing the notes, the patient was collapsing.\" → While I was writing the notes, the patient ___.",
+       "a": [
+        "collapsed"
+       ],
+       "hint": "Việc xen vào dùng thì nào?",
+       "why": "Việc ngắn, xen vào → quá khứ đơn: collapsed."
+      },
+      {
+       "q": "Điền was hoặc were: The monitors ___ beeping when I came in.",
+       "a": [
+        "were"
+       ],
+       "hint": "Monitors là số nhiều.",
+       "why": "Chủ ngữ số nhiều → were."
+      },
+      {
+       "q": "Điền when hoặc while: He was crossing the road ___ a car hit him.",
+       "a": [
+        "when"
+       ],
+       "hint": "Từ nối đứng trước việc xen vào.",
+       "why": "When đứng trước việc xen vào ngắn, đã xong: a car hit him."
+      },
+      {
+       "q": "Điền was hoặc were: ___ you examining the patient when the consultant arrived?",
+       "a": [
+        "Were",
+        "were"
+       ],
+       "hint": "Chủ ngữ you.",
+       "why": "You đi với were."
+      }
      ]
     },
     {
@@ -337,6 +541,118 @@
        "k": "s",
        "en": "Finally, we transferred him to the coronary care unit.",
        "vi": "Cuối cùng chúng tôi chuyển ông ấy sang khoa mạch vành."
+      },
+      {
+       "k": "w",
+       "en": "initially",
+       "vi": "ban đầu",
+       "i": "ɪˈnɪʃəli",
+       "p": "trạng từ"
+      },
+      {
+       "k": "w",
+       "en": "subsequently",
+       "vi": "sau đó, tiếp theo",
+       "i": "ˈsʌbsɪkwəntli",
+       "p": "trạng từ"
+      },
+      {
+       "k": "w",
+       "en": "complain of",
+       "vi": "than phiền về, kêu",
+       "i": "kəmˈpleɪn əv",
+       "p": "cụm động từ"
+      },
+      {
+       "k": "w",
+       "en": "settle",
+       "vi": "dịu xuống, ổn định",
+       "i": "ˈsetl",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "deteriorate",
+       "vi": "xấu đi",
+       "i": "dɪˈtɪəriəreɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "discharge",
+       "vi": "cho xuất viện",
+       "i": "dɪsˈtʃɑːdʒ",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "complained of chest tightness",
+       "vi": "kêu tức ngực"
+      },
+      {
+       "k": "p",
+       "en": "initially he was stable",
+       "vi": "ban đầu ông ấy ổn định"
+      },
+      {
+       "k": "p",
+       "en": "his pain settled",
+       "vi": "cơn đau của ông ấy dịu xuống"
+      },
+      {
+       "k": "p",
+       "en": "subsequently he deteriorated",
+       "vi": "sau đó ông ấy xấu đi"
+      },
+      {
+       "k": "p",
+       "en": "was discharged yesterday",
+       "vi": "được cho xuất viện hôm qua"
+      },
+      {
+       "k": "p",
+       "en": "first, we checked his vital signs",
+       "vi": "đầu tiên, chúng tôi kiểm tra sinh hiệu"
+      },
+      {
+       "k": "s",
+       "en": "He complained of chest tightness when he arrived at the emergency department.",
+       "vi": "Ông ấy kêu tức ngực khi đến khoa cấp cứu."
+      },
+      {
+       "k": "s",
+       "en": "Initially, his blood pressure was stable, and he was talking normally.",
+       "vi": "Ban đầu huyết áp của ông ấy ổn định và ông ấy nói chuyện bình thường."
+      },
+      {
+       "k": "s",
+       "en": "Subsequently, his oxygen level fell, so we increased the oxygen flow.",
+       "vi": "Sau đó nồng độ oxy của ông ấy giảm, nên chúng tôi tăng lưu lượng oxy."
+      },
+      {
+       "k": "s",
+       "en": "His pain settled after we gave him nitrate under the tongue.",
+       "vi": "Cơn đau của ông ấy dịu xuống sau khi chúng tôi cho ngậm nitrat dưới lưỡi."
+      },
+      {
+       "k": "s",
+       "en": "First, we checked his vital signs, and then we started the infusion.",
+       "vi": "Đầu tiên chúng tôi kiểm tra sinh hiệu, rồi bắt đầu truyền dịch."
+      },
+      {
+       "k": "s",
+       "en": "His condition deteriorated overnight, so the registrar called me at three.",
+       "vi": "Tình trạng của ông ấy xấu đi trong đêm nên bác sĩ nội trú gọi tôi lúc ba giờ."
+      },
+      {
+       "k": "s",
+       "en": "Finally, he improved, and we discharged him two days later.",
+       "vi": "Cuối cùng ông ấy tiến triển tốt và chúng tôi cho xuất viện hai ngày sau."
+      },
+      {
+       "k": "s",
+       "en": "Before he went home, I explained his new medicines to his daughter.",
+       "vi": "Trước khi ông ấy về nhà, tôi giải thích các thuốc mới cho con gái ông."
       }
      ]
     },
@@ -429,6 +745,118 @@
        "k": "s",
        "en": "I was inserting a line while my colleague was monitoring his heart rhythm.",
        "vi": "Tôi đang đặt đường truyền trong khi đồng nghiệp theo dõi nhịp tim của ông ấy."
+      },
+      {
+       "k": "w",
+       "en": "faint",
+       "vi": "ngất, xỉu",
+       "i": "feɪnt",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "vomit",
+       "vi": "nôn",
+       "i": "ˈvɒmɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "monitor",
+       "vi": "theo dõi",
+       "i": "ˈmɒnɪtə",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "interrupt",
+       "vi": "ngắt lời, làm gián đoạn",
+       "i": "ˌɪntəˈrʌpt",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "notice",
+       "vi": "nhận thấy",
+       "i": "ˈnəʊtɪs",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "rush",
+       "vi": "lao đến, vội vàng",
+       "i": "rʌʃ",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "felt faint",
+       "vi": "thấy choáng, muốn ngất"
+      },
+      {
+       "k": "p",
+       "en": "was vomiting",
+       "vi": "đang nôn"
+      },
+      {
+       "k": "p",
+       "en": "was monitoring the screen",
+       "vi": "đang theo dõi màn hình"
+      },
+      {
+       "k": "p",
+       "en": "when the alarm sounded",
+       "vi": "khi chuông báo vang lên"
+      },
+      {
+       "k": "p",
+       "en": "while we were waiting",
+       "vi": "trong lúc chúng tôi đang chờ"
+      },
+      {
+       "k": "p",
+       "en": "rushed into the room",
+       "vi": "lao vào phòng"
+      },
+      {
+       "k": "s",
+       "en": "She was standing at the bedside when she felt faint.",
+       "vi": "Cô ấy đang đứng cạnh giường thì thấy choáng."
+      },
+      {
+       "k": "s",
+       "en": "He was vomiting while the nurse was taking his blood pressure.",
+       "vi": "Ông ấy đang nôn trong lúc điều dưỡng đo huyết áp."
+      },
+      {
+       "k": "s",
+       "en": "I noticed an irregular rhythm while I was reading the monitor.",
+       "vi": "Tôi nhận thấy nhịp không đều khi đang xem màn hình theo dõi."
+      },
+      {
+       "k": "s",
+       "en": "When the alarm sounded, the nurse was changing his drip.",
+       "vi": "Khi chuông báo vang lên, điều dưỡng đang thay bình truyền cho ông ấy."
+      },
+      {
+       "k": "s",
+       "en": "While we were waiting for the results, his pain got worse.",
+       "vi": "Trong lúc chúng tôi chờ kết quả, cơn đau của ông ấy nặng hơn."
+      },
+      {
+       "k": "s",
+       "en": "A porter interrupted us while we were discussing the plan.",
+       "vi": "Một nhân viên hộ lý ngắt lời chúng tôi khi chúng tôi đang bàn kế hoạch."
+      },
+      {
+       "k": "s",
+       "en": "The doctor rushed into the room when she heard the shout.",
+       "vi": "Bác sĩ lao vào phòng khi nghe tiếng kêu."
+      },
+      {
+       "k": "s",
+       "en": "He was resting quietly when his heart rate suddenly increased.",
+       "vi": "Ông ấy đang nghỉ yên thì nhịp tim đột ngột tăng."
       }
      ]
     },
@@ -521,6 +949,118 @@
        "k": "s",
        "en": "After that, I explained everything to his family because they were waiting outside.",
        "vi": "Sau đó tôi giải thích mọi việc cho gia đình vì họ đang đợi bên ngoài."
+      },
+      {
+       "k": "w",
+       "en": "resuscitate",
+       "vi": "hồi sức",
+       "i": "rɪˈsʌsɪteɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "intubate",
+       "vi": "đặt nội khí quản",
+       "i": "ˈɪntjubeɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "restore",
+       "vi": "khôi phục",
+       "i": "rɪˈstɔː",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "stabilise",
+       "vi": "làm ổn định",
+       "i": "ˈsteɪbəlaɪz",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "witness",
+       "vi": "người chứng kiến",
+       "i": "ˈwɪtnəs",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "airway",
+       "vi": "đường thở",
+       "i": "ˈeəweɪ",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "tried to resuscitate him",
+       "vi": "cố gắng hồi sức cho ông ấy"
+      },
+      {
+       "k": "p",
+       "en": "intubated him quickly",
+       "vi": "đặt ống nội khí quản cho ông ấy nhanh chóng"
+      },
+      {
+       "k": "p",
+       "en": "restored a normal rhythm",
+       "vi": "khôi phục nhịp bình thường"
+      },
+      {
+       "k": "p",
+       "en": "was stabilising his blood pressure",
+       "vi": "đang làm ổn định huyết áp của ông ấy"
+      },
+      {
+       "k": "p",
+       "en": "saw it happen",
+       "vi": "tận mắt thấy việc xảy ra"
+      },
+      {
+       "k": "p",
+       "en": "secured the airway",
+       "vi": "bảo đảm đường thở thông"
+      },
+      {
+       "k": "s",
+       "en": "The witness said that he was running when he fell to the floor.",
+       "vi": "Người chứng kiến nói ông ấy đang chạy thì ngã xuống sàn."
+      },
+      {
+       "k": "s",
+       "en": "While the nurses were resuscitating him, I secured the airway.",
+       "vi": "Trong lúc các điều dưỡng hồi sức cho ông ấy, tôi bảo đảm đường thở thông."
+      },
+      {
+       "k": "s",
+       "en": "We intubated him because he was not breathing properly.",
+       "vi": "Chúng tôi đặt nội khí quản cho ông ấy vì ông ấy thở không đủ."
+      },
+      {
+       "k": "s",
+       "en": "After the second shock, we restored a normal heart rhythm.",
+       "vi": "Sau cú sốc điện thứ hai, chúng tôi khôi phục nhịp tim bình thường."
+      },
+      {
+       "k": "s",
+       "en": "I was stabilising his blood pressure when the anaesthetist arrived.",
+       "vi": "Tôi đang làm ổn định huyết áp của ông ấy thì bác sĩ gây mê đến."
+      },
+      {
+       "k": "s",
+       "en": "Although we worked quickly, his lips were still blue when he reached theatre.",
+       "vi": "Dù chúng tôi làm rất nhanh, môi ông ấy vẫn tím khi vào phòng mổ."
+      },
+      {
+       "k": "s",
+       "en": "Once he was stable, we moved him to intensive care.",
+       "vi": "Khi ông ấy ổn định, chúng tôi chuyển ông ấy sang hồi sức tích cực."
+      },
+      {
+       "k": "s",
+       "en": "I wrote the notes afterwards because we were too busy during the arrest.",
+       "vi": "Sau đó tôi viết bệnh án vì lúc ngừng tim chúng tôi quá bận."
       }
      ]
     },
@@ -910,6 +1450,208 @@
        "a": 1,
        "why": "Sau dấu phẩy dùng which, không dùng that."
       }
+     ],
+     "bank": [
+      {
+       "q": "The surgeon ___ operated on him is famous.",
+       "o": [
+        "which",
+        "where",
+        "who"
+       ],
+       "a": 2,
+       "hint": "Surgeon là người.",
+       "why": "Người → who."
+      },
+      {
+       "q": "I work in a hospital ___ treats patients with heart disease.",
+       "o": [
+        "who",
+        "which",
+        "where"
+       ],
+       "a": 1,
+       "hint": "Hospital ở đây là chủ ngữ của treats, là vật.",
+       "why": "Vật làm chủ ngữ → which."
+      },
+      {
+       "q": "The unit ___ I trained is in Hanoi.",
+       "o": [
+        "which",
+        "who",
+        "where"
+       ],
+       "a": 2,
+       "hint": "Unit là nơi chốn, sau đó có I trained.",
+       "why": "Nơi chốn → where."
+      },
+      {
+       "q": "Warfarin, ___ prevents clots, needs regular blood tests.",
+       "o": [
+        "which",
+        "that",
+        "who"
+       ],
+       "a": 0,
+       "hint": "Có dấu phẩy, thuốc là vật.",
+       "why": "Có dấu phẩy chỉ dùng which, không dùng that."
+      },
+      {
+       "q": "Chọn câu đúng.",
+       "o": [
+        "The nurse which gave you the injection is Mai.",
+        "The nurse who gave you the injection is Mai.",
+        "The nurse where gave you the injection is Mai."
+       ],
+       "a": 1,
+       "hint": "Điều dưỡng là người.",
+       "why": "Người → who."
+      },
+      {
+       "q": "The medicine ___ I gave him made him sleepy.",
+       "o": [
+        "who",
+        "where",
+        "that"
+       ],
+       "a": 2,
+       "hint": "Vật, không có dấu phẩy.",
+       "why": "Vật, không có dấu phẩy → that (hoặc which)."
+      },
+      {
+       "q": "Chọn câu đúng.",
+       "o": [
+        "This is the ward where I work.",
+        "This is the ward where I work it.",
+        "This is the ward who I work."
+       ],
+       "a": 0,
+       "hint": "Where đã thay cho nơi chốn.",
+       "why": "Where thay cho nơi chốn, không thêm it."
+      },
+      {
+       "q": "The doctor ___ you met yesterday is my supervisor.",
+       "o": [
+        "where",
+        "which",
+        "who"
+       ],
+       "a": 2,
+       "hint": "Doctor là người.",
+       "why": "Người → who."
+      },
+      {
+       "q": "Heart failure, ___ affects many older people, is often missed.",
+       "o": [
+        "that",
+        "which",
+        "where"
+       ],
+       "a": 1,
+       "hint": "Có dấu phẩy, bệnh là vật.",
+       "why": "Có dấu phẩy dùng which."
+      },
+      {
+       "q": "The room ___ we keep the defibrillator is on the left.",
+       "o": [
+        "where",
+        "which",
+        "who"
+       ],
+       "a": 0,
+       "hint": "Room là nơi chốn, sau đó có we keep.",
+       "why": "Nơi chốn → where."
+      },
+      {
+       "q": "A stent is a small tube ___ keeps the artery open.",
+       "o": [
+        "who",
+        "which",
+        "where"
+       ],
+       "a": 1,
+       "hint": "Tube là vật.",
+       "why": "Vật → which."
+      },
+      {
+       "q": "Chọn câu đúng.",
+       "o": [
+        "The tablets that you take are for pain.",
+        "The tablets that you take them are for pain.",
+        "The tablets what you take are for pain."
+       ],
+       "a": 0,
+       "hint": "Không nhắc lại tân ngữ, không dùng what.",
+       "why": "Sau that không thêm them; what không dùng làm đại từ quan hệ."
+      },
+      {
+       "q": "Điền who, which hoặc where: A paramedic is a person ___ takes patients to hospital.",
+       "a": [
+        "who",
+        "that"
+       ],
+       "hint": "Paramedic là người.",
+       "why": "Người → who (that cũng được)."
+      },
+      {
+       "q": "Điền who, which hoặc where: The clinic ___ I work is near the river.",
+       "a": [
+        "where"
+       ],
+       "hint": "Clinic là nơi chốn.",
+       "why": "Nơi chốn → where."
+      },
+      {
+       "q": "Điền who, which hoặc that: The pill ___ lowers cholesterol is called a statin.",
+       "a": [
+        "which",
+        "that"
+       ],
+       "hint": "Vật, không có dấu phẩy.",
+       "why": "Vật, không dấu phẩy → which hoặc that."
+      },
+      {
+       "q": "Điền who hoặc which: Mr Nam, ___ is seventy, has high blood pressure.",
+       "a": [
+        "who"
+       ],
+       "hint": "Mr Nam là người, có dấu phẩy.",
+       "why": "Người → who."
+      },
+      {
+       "q": "Điền who hoặc which: Statins, ___ lower cholesterol, are taken at night.",
+       "a": [
+        "which"
+       ],
+       "hint": "Statin là thuốc, có dấu phẩy.",
+       "why": "Có dấu phẩy, vật → which."
+      },
+      {
+       "q": "Sửa lỗi: \"The patient who he has diabetes is in bed 4.\" → The patient ___ has diabetes is in bed 4.",
+       "a": [
+        "who",
+        "that"
+       ],
+       "hint": "Bỏ đại từ thừa he.",
+       "why": "Who đã thay cho chủ ngữ, không thêm he."
+      },
+      {
+       "q": "Nối hai câu: This is a room. We keep the drugs in it. → This is the room ___ we keep the drugs.",
+       "a": [
+        "where"
+       ],
+       "hint": "Room là nơi chốn.",
+       "why": "Nơi chốn → where."
+      },
+      {
+       "q": "Điền từ: The doctor ___ spoke to you is a cardiologist.",
+       "a": [
+        "who",
+        "that"
+       ],
+       "hint": "Doctor là người.",
+       "why": "Người → who (that cũng được)."
+      }
      ]
     },
     {
@@ -1001,6 +1743,118 @@
        "k": "s",
        "en": "A cardiologist is a doctor who treats problems of the heart.",
        "vi": "Bác sĩ tim mạch là bác sĩ điều trị các bệnh về tim."
+      },
+      {
+       "k": "w",
+       "en": "pharmacist",
+       "vi": "dược sĩ",
+       "i": "ˈfɑːməsɪst",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "surgeon",
+       "vi": "bác sĩ phẫu thuật",
+       "i": "ˈsɜːdʒən",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "valve",
+       "vi": "van tim",
+       "i": "vælv",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "chamber",
+       "vi": "buồng tim",
+       "i": "ˈtʃeɪmbə",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "vein",
+       "vi": "tĩnh mạch",
+       "i": "veɪn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "tablet",
+       "vi": "viên thuốc",
+       "i": "ˈtæblət",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a pharmacist who explains medicines",
+       "vi": "dược sĩ giải thích về thuốc"
+      },
+      {
+       "k": "p",
+       "en": "a surgeon who repairs valves",
+       "vi": "bác sĩ phẫu thuật sửa van tim"
+      },
+      {
+       "k": "p",
+       "en": "a valve which opens and closes",
+       "vi": "van tim đóng mở"
+      },
+      {
+       "k": "p",
+       "en": "the chamber that receives blood",
+       "vi": "buồng tim nhận máu"
+      },
+      {
+       "k": "p",
+       "en": "veins that return blood",
+       "vi": "các tĩnh mạch đưa máu về"
+      },
+      {
+       "k": "p",
+       "en": "a tablet which lowers pressure",
+       "vi": "viên thuốc làm hạ huyết áp"
+      },
+      {
+       "k": "s",
+       "en": "The pharmacist is the person who will explain how to take your tablets.",
+       "vi": "Dược sĩ là người sẽ giải thích cách uống thuốc của anh."
+      },
+      {
+       "k": "s",
+       "en": "A surgeon who repairs heart valves will see you next week.",
+       "vi": "Một bác sĩ phẫu thuật sửa van tim sẽ khám cho anh tuần sau."
+      },
+      {
+       "k": "s",
+       "en": "A valve is a flap which opens and closes with every heartbeat.",
+       "vi": "Van tim là nếp mô đóng mở theo mỗi nhịp tim."
+      },
+      {
+       "k": "s",
+       "en": "The upper chamber is the part that receives blood from the veins.",
+       "vi": "Buồng trên là phần nhận máu từ các tĩnh mạch."
+      },
+      {
+       "k": "s",
+       "en": "Veins are vessels which bring blood back to the heart.",
+       "vi": "Tĩnh mạch là mạch đưa máu trở về tim."
+      },
+      {
+       "k": "s",
+       "en": "This is a tablet which lowers your blood pressure.",
+       "vi": "Đây là viên thuốc làm hạ huyết áp của anh."
+      },
+      {
+       "k": "s",
+       "en": "The doctor who did your scan is a radiologist.",
+       "vi": "Bác sĩ làm siêu âm cho anh là bác sĩ chẩn đoán hình ảnh."
+      },
+      {
+       "k": "s",
+       "en": "One valve, which is on the left side, does not close fully.",
+       "vi": "Một van ở bên trái đóng không kín hoàn toàn."
       }
      ]
     },
@@ -1093,6 +1947,118 @@
        "k": "s",
        "en": "Atrial fibrillation can form a clot which may travel to the brain.",
        "vi": "Rung nhĩ có thể tạo cục máu đông, và cục máu đó có thể di chuyển lên não."
+      },
+      {
+       "k": "w",
+       "en": "cholesterol",
+       "vi": "cholesterol, mỡ máu",
+       "i": "kəˈlestərɒl",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "plaque",
+       "vi": "mảng xơ vữa",
+       "i": "plɑːk",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "narrow",
+       "vi": "hẹp lại",
+       "i": "ˈnærəʊ",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "breathless",
+       "vi": "khó thở, hụt hơi",
+       "i": "ˈbreθləs",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "tightness",
+       "vi": "cảm giác tức, thắt",
+       "i": "ˈtaɪtnəs",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "swelling",
+       "vi": "chỗ sưng, phù",
+       "i": "ˈswelɪŋ",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "cholesterol that builds up",
+       "vi": "cholesterol tích tụ"
+      },
+      {
+       "k": "p",
+       "en": "a plaque which blocks flow",
+       "vi": "mảng xơ vữa chặn dòng máu"
+      },
+      {
+       "k": "p",
+       "en": "arteries that have narrowed",
+       "vi": "các động mạch đã hẹp lại"
+      },
+      {
+       "k": "p",
+       "en": "feeling breathless",
+       "vi": "cảm thấy khó thở"
+      },
+      {
+       "k": "p",
+       "en": "tightness which spreads to the arm",
+       "vi": "cảm giác tức lan xuống tay"
+      },
+      {
+       "k": "p",
+       "en": "swelling that gets worse",
+       "vi": "chỗ phù nặng dần"
+      },
+      {
+       "k": "s",
+       "en": "Cholesterol is a fat that can build up inside your arteries.",
+       "vi": "Cholesterol là chất mỡ có thể tích tụ trong động mạch của anh."
+      },
+      {
+       "k": "s",
+       "en": "A plaque is a deposit which makes the artery narrower.",
+       "vi": "Mảng xơ vữa là chất lắng đọng làm động mạch hẹp hơn."
+      },
+      {
+       "k": "s",
+       "en": "When arteries narrow, the heart gets less blood, which causes pain.",
+       "vi": "Khi động mạch hẹp, tim nhận ít máu hơn và gây đau."
+      },
+      {
+       "k": "s",
+       "en": "Some patients feel breathless when they climb stairs.",
+       "vi": "Một số bệnh nhân thấy khó thở khi leo cầu thang."
+      },
+      {
+       "k": "s",
+       "en": "You described a tightness that spreads to your left arm.",
+       "vi": "Anh mô tả cảm giác tức lan xuống tay trái."
+      },
+      {
+       "k": "s",
+       "en": "Swelling in the legs is a sign that the heart is struggling.",
+       "vi": "Phù chân là dấu hiệu tim đang yếu."
+      },
+      {
+       "k": "s",
+       "en": "Heart failure is a condition which makes you tired and breathless.",
+       "vi": "Suy tim là tình trạng khiến anh mệt và khó thở."
+      },
+      {
+       "k": "s",
+       "en": "Your tests show a plaque that has narrowed the artery by seventy percent.",
+       "vi": "Xét nghiệm cho thấy mảng xơ vữa làm hẹp động mạch bảy mươi phần trăm."
       }
      ]
     },
@@ -1185,6 +2151,118 @@
        "k": "s",
        "en": "I understand that you are worried, and I will answer any questions that you or your family have.",
        "vi": "Tôi hiểu bác đang lo, và tôi sẽ trả lời mọi câu hỏi mà bác hoặc gia đình có."
+      },
+      {
+       "k": "w",
+       "en": "ward",
+       "vi": "khoa, buồng bệnh",
+       "i": "wɔːd",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "clinic",
+       "vi": "phòng khám",
+       "i": "ˈklɪnɪk",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "recovery",
+       "vi": "sự hồi phục",
+       "i": "rɪˈkʌvəri",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "wound",
+       "vi": "vết thương, vết mổ",
+       "i": "wuːnd",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "dizzy",
+       "vi": "chóng mặt",
+       "i": "ˈdɪzi",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "appointment",
+       "vi": "cuộc hẹn khám",
+       "i": "əˈpɔɪntmənt",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "the ward where you will stay",
+       "vi": "khoa nơi anh sẽ nằm"
+      },
+      {
+       "k": "p",
+       "en": "the clinic where we see patients",
+       "vi": "phòng khám nơi chúng tôi khám bệnh"
+      },
+      {
+       "k": "p",
+       "en": "a recovery which takes weeks",
+       "vi": "quá trình hồi phục kéo dài vài tuần"
+      },
+      {
+       "k": "p",
+       "en": "a wound that is healing",
+       "vi": "vết thương đang lành"
+      },
+      {
+       "k": "p",
+       "en": "feel dizzy",
+       "vi": "thấy chóng mặt"
+      },
+      {
+       "k": "p",
+       "en": "an appointment which I booked",
+       "vi": "cuộc hẹn mà tôi đã đặt"
+      },
+      {
+       "k": "s",
+       "en": "This is the ward where you will stay for two nights.",
+       "vi": "Đây là khoa nơi anh sẽ nằm hai đêm."
+      },
+      {
+       "k": "s",
+       "en": "The clinic where I work is open on Monday and Thursday.",
+       "vi": "Phòng khám nơi tôi làm việc mở vào thứ Hai và thứ Năm."
+      },
+      {
+       "k": "s",
+       "en": "Recovery, which usually takes a few weeks, depends on how you rest.",
+       "vi": "Hồi phục thường mất vài tuần và tùy vào việc anh nghỉ ngơi."
+      },
+      {
+       "k": "s",
+       "en": "The wound where we put the needle is small and clean.",
+       "vi": "Vết nơi chúng tôi đưa kim vào nhỏ và sạch."
+      },
+      {
+       "k": "s",
+       "en": "If you feel dizzy, which can happen with this tablet, please sit down.",
+       "vi": "Nếu anh thấy chóng mặt, điều có thể xảy ra với viên thuốc này, hãy ngồi xuống."
+      },
+      {
+       "k": "s",
+       "en": "I have booked an appointment which will take place in four weeks.",
+       "vi": "Tôi đã đặt một cuộc hẹn diễn ra sau bốn tuần."
+      },
+      {
+       "k": "s",
+       "en": "Your wife, who is waiting outside, can come in now.",
+       "vi": "Vợ anh đang chờ bên ngoài có thể vào bây giờ."
+      },
+      {
+       "k": "s",
+       "en": "The nurse who looks after you will show you where the toilet is.",
+       "vi": "Điều dưỡng chăm sóc anh sẽ chỉ chỗ nhà vệ sinh."
       }
      ]
     },
@@ -1592,6 +2670,208 @@
        "a": 0,
        "why": "I'm not sure that… là cách nói bất đồng nhẹ nhàng."
       }
+     ],
+     "bank": [
+      {
+       "q": "The patient has no fever and a normal white cell count, so it ___ be an infection.",
+       "o": [
+        "must",
+        "can't",
+        "mustn't"
+       ],
+       "a": 1,
+       "hint": "Bằng chứng cho thấy gần như chắc chắn không phải.",
+       "why": "Gần như chắc chắn không đúng → can't be."
+      },
+      {
+       "q": "His troponin is very high and the ECG shows ST elevation, so it ___ be a heart attack.",
+       "o": [
+        "must",
+        "can't",
+        "mustn't"
+       ],
+       "a": 0,
+       "hint": "Bằng chứng rất mạnh.",
+       "why": "Gần như chắc chắn đúng → must be."
+      },
+      {
+       "q": "I'm not certain, but it ___ be a pulmonary embolism.",
+       "o": [
+        "must",
+        "can't",
+        "might"
+       ],
+       "a": 2,
+       "hint": "Chưa chắc chắn.",
+       "why": "Chưa chắc → might be."
+      },
+      {
+       "q": "Chọn câu đúng.",
+       "o": [
+        "It might to be a clot.",
+        "It might be a clot.",
+        "It might being a clot."
+       ],
+       "a": 1,
+       "hint": "Sau might dùng động từ nguyên mẫu không to.",
+       "why": "might + be."
+      },
+      {
+       "q": "A colleague says the diagnosis is certain, but you are not convinced. Which reply is the most polite?",
+       "o": [
+        "That's nonsense.",
+        "You are wrong.",
+        "I see your point, but have you considered a viral cause?"
+       ],
+       "a": 2,
+       "hint": "Nhắc phần đúng trước, rồi nêu ý khác.",
+       "why": "Câu lịch sự ghi nhận ý kiến rồi gợi ý khả năng khác."
+      },
+      {
+       "q": "She just ran ten kilometres this morning, so she ___ be seriously ill.",
+       "o": [
+        "can't",
+        "must",
+        "has to be"
+       ],
+       "a": 0,
+       "hint": "Suy luận ngược với tình huống.",
+       "why": "Gần như chắc chắn không đúng → can't be."
+      },
+      {
+       "q": "Chọn câu nghĩa là \"có thể không phải do tim\".",
+       "o": [
+        "It can't be his heart.",
+        "It might not be his heart.",
+        "It must be his heart."
+       ],
+       "a": 1,
+       "hint": "Chưa chắc, không phải chắc chắn không.",
+       "why": "Might not be = có thể không phải; can't be = chắc chắn không phải."
+      },
+      {
+       "q": "Chọn câu đúng.",
+       "o": [
+        "It mustn't be asthma because he has no wheeze.",
+        "It can't being asthma because he has no wheeze.",
+        "It can't be asthma because he has no wheeze."
+       ],
+       "a": 2,
+       "hint": "Mustn't không dùng để suy đoán.",
+       "why": "Suy đoán phủ định chắc chắn dùng can't be."
+      },
+      {
+       "q": "The echo shows a large pericardial effusion. It ___ be tamponade, so we must act now.",
+       "o": [
+        "could",
+        "can't",
+        "won't"
+       ],
+       "a": 0,
+       "hint": "Khả năng cần cảnh giác.",
+       "why": "Could be diễn đạt một khả năng."
+      },
+      {
+       "q": "Dr Lan disagrees with you. Which reply is the most polite?",
+       "o": [
+        "No, that is wrong.",
+        "You don't understand.",
+        "I'm not sure that is right, but let's look at the angiogram together."
+       ],
+       "a": 2,
+       "hint": "Chọn câu mềm mỏng, đề nghị cùng xem.",
+       "why": "I'm not sure that... là cách phản biện lịch sự."
+      },
+      {
+       "q": "Từ nào diễn tả mức chắc chắn cao nhất rằng điều đó đúng?",
+       "o": [
+        "might",
+        "must",
+        "could"
+       ],
+       "a": 1,
+       "hint": "Gần như chắc chắn.",
+       "why": "Must be gần như chắc chắn đúng; might và could chỉ là có thể."
+      },
+      {
+       "q": "He has swollen ankles and is breathless lying flat. It ___ be heart failure.",
+       "o": [
+        "must",
+        "can't",
+        "mustn't"
+       ],
+       "a": 0,
+       "hint": "Các dấu hiệu điển hình.",
+       "why": "Bằng chứng mạnh → must be."
+      },
+      {
+       "q": "Điền: Chắc hẳn là rung nhĩ. → It ___ ___ atrial fibrillation.",
+       "a": [
+        "must be"
+       ],
+       "hint": "Gần như chắc chắn đúng.",
+       "why": "Must be = chắc hẳn là."
+      },
+      {
+       "q": "Điền: Không thể là cơn hen. → It ___ ___ asthma.",
+       "a": [
+        "can't be",
+        "cannot be"
+       ],
+       "hint": "Gần như chắc chắn không đúng.",
+       "why": "Can't be = không thể là."
+      },
+      {
+       "q": "Điền: Có thể là viêm màng ngoài tim. → It ___ ___ pericarditis.",
+       "a": [
+        "might be",
+        "may be",
+        "could be"
+       ],
+       "hint": "Chưa chắc.",
+       "why": "Might, may hoặc could + be đều chỉ khả năng."
+      },
+      {
+       "q": "Điền: Tôi đồng ý, nhưng tôi muốn làm lại siêu âm. → I ___, but I would like to repeat the echo.",
+       "a": [
+        "agree"
+       ],
+       "hint": "Nhắc phần đúng trước.",
+       "why": "I agree, but... là cách đồng ý rồi nêu ý khác."
+      },
+      {
+       "q": "Điền: ___ you considered an aortic dissection?",
+       "a": [
+        "Have"
+       ],
+       "hint": "Cụm hỏi lịch sự: Have you considered...?",
+       "why": "Have you considered ...? = anh đã cân nhắc ... chưa?"
+      },
+      {
+       "q": "Sửa lỗi: \"It must to be a blood clot.\" → It ___ be a blood clot.",
+       "a": [
+        "must"
+       ],
+       "hint": "Sau động từ khuyết thiếu không dùng to.",
+       "why": "Must + động từ nguyên mẫu không to."
+      },
+      {
+       "q": "Điền: Có thể không phải nhồi máu cơ tim. → It ___ ___ a heart attack.",
+       "a": [
+        "might not be",
+        "may not be"
+       ],
+       "hint": "Chưa chắc, không phải chắc chắn không.",
+       "why": "Might not / may not be = có thể không phải."
+      },
+      {
+       "q": "Điền: I am not ___ that it is angina; his pain lasts for hours.",
+       "a": [
+        "sure"
+       ],
+       "hint": "Cụm phản biện: I'm not ___ that...",
+       "why": "I'm not sure that... dùng để phản biện lịch sự."
+      }
      ]
     },
     {
@@ -1683,6 +2963,118 @@
        "k": "s",
        "en": "That must be the reason why he feels so tired all the time.",
        "vi": "Đó chắc hẳn là lý do khiến anh ấy lúc nào cũng mệt."
+      },
+      {
+       "k": "w",
+       "en": "symptom",
+       "vi": "triệu chứng",
+       "i": "ˈsɪmptəm",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "finding",
+       "vi": "kết quả, phát hiện",
+       "i": "ˈfaɪndɪŋ",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "diagnosis",
+       "vi": "chẩn đoán",
+       "i": "ˌdaɪəɡˈnəʊsɪs",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "murmur",
+       "vi": "tiếng thổi ở tim",
+       "i": "ˈmɜːmə",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "exhausted",
+       "vi": "kiệt sức",
+       "i": "ɪɡˈzɔːstɪd",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "anxious",
+       "vi": "lo lắng",
+       "i": "ˈæŋkʃəs",
+       "p": "tính từ"
+      },
+      {
+       "k": "p",
+       "en": "a typical symptom",
+       "vi": "một triệu chứng điển hình"
+      },
+      {
+       "k": "p",
+       "en": "a normal finding",
+       "vi": "một kết quả bình thường"
+      },
+      {
+       "k": "p",
+       "en": "the right diagnosis",
+       "vi": "chẩn đoán đúng"
+      },
+      {
+       "k": "p",
+       "en": "a heart murmur",
+       "vi": "tiếng thổi ở tim"
+      },
+      {
+       "k": "p",
+       "en": "must be exhausted",
+       "vi": "chắc hẳn đã kiệt sức"
+      },
+      {
+       "k": "p",
+       "en": "can't be anxious",
+       "vi": "không thể là do lo lắng"
+      },
+      {
+       "k": "s",
+       "en": "Pain in the jaw during exercise must be a symptom of angina.",
+       "vi": "Đau hàm khi gắng sức chắc hẳn là triệu chứng của đau thắt ngực."
+      },
+      {
+       "k": "s",
+       "en": "The chest X-ray is clear, so it can't be pneumonia.",
+       "vi": "X-quang ngực sạch nên không thể là viêm phổi."
+      },
+      {
+       "k": "s",
+       "en": "That finding must be important, because it explains his swollen legs.",
+       "vi": "Phát hiện đó chắc hẳn quan trọng vì giải thích được chân phù của ông ấy."
+      },
+      {
+       "k": "s",
+       "en": "She has a loud murmur, so there must be a problem with a valve.",
+       "vi": "Cô ấy có tiếng thổi lớn nên chắc hẳn có vấn đề ở một van."
+      },
+      {
+       "k": "s",
+       "en": "He works night shifts, so he must be exhausted.",
+       "vi": "Ông ấy làm ca đêm nên chắc hẳn rất kiệt sức."
+      },
+      {
+       "k": "s",
+       "en": "She looks calm, so she can't be very anxious about the procedure.",
+       "vi": "Cô ấy trông bình tĩnh nên chắc không lo lắng nhiều về thủ thuật."
+      },
+      {
+       "k": "s",
+       "en": "The diagnosis can't be heart failure, because the echo is normal.",
+       "vi": "Chẩn đoán không thể là suy tim vì siêu âm tim bình thường."
+      },
+      {
+       "k": "s",
+       "en": "His pulse is very fast, so he must be in pain or afraid.",
+       "vi": "Mạch ông ấy rất nhanh nên chắc hẳn ông ấy đang đau hoặc sợ."
       }
      ]
     },
@@ -1775,6 +3167,118 @@
        "k": "s",
        "en": "She may have a blood clot in her lung, so we should do a CT scan.",
        "vi": "Cô ấy có thể bị cục máu đông ở phổi, nên chúng ta cần chụp CT."
+      },
+      {
+       "k": "w",
+       "en": "possibly",
+       "vi": "có thể",
+       "i": "ˈpɒsəbli",
+       "p": "trạng từ"
+      },
+      {
+       "k": "w",
+       "en": "perhaps",
+       "vi": "có lẽ",
+       "i": "pəˈhæps",
+       "p": "trạng từ"
+      },
+      {
+       "k": "w",
+       "en": "infection",
+       "vi": "nhiễm trùng",
+       "i": "ɪnˈfekʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "pulmonary",
+       "vi": "thuộc phổi",
+       "i": "ˈpʌlmənəri",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "spasm",
+       "vi": "co thắt",
+       "i": "ˈspæzəm",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "rare",
+       "vi": "hiếm",
+       "i": "reə",
+       "p": "tính từ"
+      },
+      {
+       "k": "p",
+       "en": "possibly a clot",
+       "vi": "có thể là cục máu đông"
+      },
+      {
+       "k": "p",
+       "en": "perhaps he is dehydrated",
+       "vi": "có lẽ ông ấy bị mất nước"
+      },
+      {
+       "k": "p",
+       "en": "a chest infection",
+       "vi": "nhiễm trùng ngực"
+      },
+      {
+       "k": "p",
+       "en": "pulmonary embolism",
+       "vi": "thuyên tắc phổi"
+      },
+      {
+       "k": "p",
+       "en": "a coronary spasm",
+       "vi": "co thắt mạch vành"
+      },
+      {
+       "k": "p",
+       "en": "a rare cause",
+       "vi": "nguyên nhân hiếm gặp"
+      },
+      {
+       "k": "s",
+       "en": "The breathlessness might be due to a chest infection.",
+       "vi": "Tình trạng khó thở có thể do nhiễm trùng ngực."
+      },
+      {
+       "k": "s",
+       "en": "Perhaps she is dehydrated, so she could be feeling dizzy.",
+       "vi": "Có lẽ cô ấy bị mất nước nên có thể đang thấy chóng mặt."
+      },
+      {
+       "k": "s",
+       "en": "It could be a pulmonary embolism, so we should check the D-dimer.",
+       "vi": "Có thể là thuyên tắc phổi nên ta cần kiểm tra D-dimer."
+      },
+      {
+       "k": "s",
+       "en": "A coronary spasm might explain pain at rest in a young man.",
+       "vi": "Co thắt mạch vành có thể giải thích đau lúc nghỉ ở người trẻ."
+      },
+      {
+       "k": "s",
+       "en": "It may be a rare cause, but we should not ignore it.",
+       "vi": "Có thể là nguyên nhân hiếm gặp nhưng ta không nên bỏ qua."
+      },
+      {
+       "k": "s",
+       "en": "He could possibly have an infection around the heart.",
+       "vi": "Có khả năng ông ấy bị nhiễm trùng quanh tim."
+      },
+      {
+       "k": "s",
+       "en": "The murmur might not be serious, but I want an echo.",
+       "vi": "Tiếng thổi có thể không nặng nhưng tôi muốn làm siêu âm tim."
+      },
+      {
+       "k": "s",
+       "en": "It could be a side effect of the new tablet.",
+       "vi": "Có thể đó là tác dụng phụ của viên thuốc mới."
       }
      ]
     },
@@ -1867,6 +3371,118 @@
        "k": "s",
        "en": "I'm not completely convinced that it is reflux, although the symptoms are similar.",
        "vi": "Tôi chưa hoàn toàn tin đó là trào ngược, dù các triệu chứng khá giống."
+      },
+      {
+       "k": "w",
+       "en": "disagree",
+       "vi": "không đồng ý",
+       "i": "ˌdɪsəˈɡriː",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "concern",
+       "vi": "mối lo ngại",
+       "i": "kənˈsɜːn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "alternative",
+       "vi": "phương án khác",
+       "i": "ɔːlˈtɜːnətɪv",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "assume",
+       "vi": "cho rằng, giả định",
+       "i": "əˈsjuːm",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "valid",
+       "vi": "có cơ sở, hợp lý",
+       "i": "ˈvælɪd",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "argue",
+       "vi": "lập luận, tranh luận",
+       "i": "ˈɑːɡjuː",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "I respectfully disagree",
+       "vi": "tôi xin phép không đồng ý"
+      },
+      {
+       "k": "p",
+       "en": "my main concern is",
+       "vi": "mối lo chính của tôi là"
+      },
+      {
+       "k": "p",
+       "en": "an alternative explanation",
+       "vi": "một cách giải thích khác"
+      },
+      {
+       "k": "p",
+       "en": "we should not assume",
+       "vi": "ta không nên cho rằng"
+      },
+      {
+       "k": "p",
+       "en": "that is a valid point",
+       "vi": "đó là một ý có lý"
+      },
+      {
+       "k": "p",
+       "en": "I would argue that",
+       "vi": "tôi cho rằng"
+      },
+      {
+       "k": "s",
+       "en": "I respectfully disagree, because his troponin level has been rising.",
+       "vi": "Tôi xin phép không đồng ý vì troponin của ông ấy đang tăng."
+      },
+      {
+       "k": "s",
+       "en": "My main concern is that we may miss a blocked artery.",
+       "vi": "Mối lo chính của tôi là ta có thể bỏ sót động mạch bị tắc."
+      },
+      {
+       "k": "s",
+       "en": "An alternative explanation is that he has an infection.",
+       "vi": "Một cách giải thích khác là ông ấy bị nhiễm trùng."
+      },
+      {
+       "k": "s",
+       "en": "We should not assume that the pain comes from his heart.",
+       "vi": "Ta không nên cho rằng cơn đau xuất phát từ tim."
+      },
+      {
+       "k": "s",
+       "en": "That is a valid point, but I still want to do an angiogram.",
+       "vi": "Đó là ý có lý nhưng tôi vẫn muốn chụp mạch vành."
+      },
+      {
+       "k": "s",
+       "en": "I would argue that the benefits of surgery are greater than the risks.",
+       "vi": "Tôi cho rằng lợi ích của phẫu thuật lớn hơn nguy cơ."
+      },
+      {
+       "k": "s",
+       "en": "I see your concern, but have you considered his age?",
+       "vi": "Tôi hiểu mối lo của anh nhưng anh đã tính đến tuổi của ông ấy chưa?"
+      },
+      {
+       "k": "s",
+       "en": "I'm not sure that a stress test is safe for her.",
+       "vi": "Tôi không chắc xét nghiệm gắng sức an toàn với bà ấy."
       }
      ]
     },
@@ -2249,6 +3865,207 @@
        ],
        "why": "Three years là khoảng thời gian → for."
       }
+     ],
+     "bank": [
+      {
+       "q": "We ___ the new device for six months.",
+       "o": [
+        "have been testing",
+        "has been testing",
+        "are been testing"
+       ],
+       "a": 0,
+       "hint": "We đi với have been.",
+       "why": "We + have been + V-ing."
+      },
+      {
+       "q": "He has been teaching here ___ 2018.",
+       "o": [
+        "for",
+        "during",
+        "since"
+       ],
+       "a": 2,
+       "hint": "2018 là mốc thời gian.",
+       "why": "Since + mốc thời gian."
+      },
+      {
+       "q": "They have been waiting ___ three hours.",
+       "o": [
+        "since",
+        "for",
+        "from"
+       ],
+       "a": 1,
+       "hint": "Three hours là khoảng thời gian.",
+       "why": "For + khoảng thời gian."
+      },
+      {
+       "q": "Chọn cụm dùng để liệt kê ý đầu tiên của phần chính.",
+       "o": [
+        "To sum up,",
+        "Moving on to",
+        "First of all,"
+       ],
+       "a": 2,
+       "hint": "Ý đầu tiên.",
+       "why": "First of all dùng để mở ý đầu; To sum up dùng để kết."
+      },
+      {
+       "q": "How long ___ you been studying English?",
+       "o": [
+        "have",
+        "has",
+        "did"
+       ],
+       "a": 0,
+       "hint": "You đi với have.",
+       "why": "How long + have you been + V-ing?"
+      },
+      {
+       "q": "Chọn câu đúng.",
+       "o": [
+        "I have been knowing him for years.",
+        "I have known him for years.",
+        "I know him since years."
+       ],
+       "a": 1,
+       "hint": "Know là động từ trạng thái.",
+       "why": "Động từ trạng thái dùng hiện tại hoàn thành đơn: have known."
+      },
+      {
+       "q": "I have ___ the paper, so you can read it now.",
+       "o": [
+        "been writing",
+        "been written",
+        "written"
+       ],
+       "a": 2,
+       "hint": "Việc đã xong, nhấn vào kết quả.",
+       "why": "Nhấn vào kết quả đã xong → have written."
+      },
+      {
+       "q": "Her hands are covered in ink because she ___ all morning.",
+       "o": [
+        "has been writing",
+        "have been writing",
+        "has been write"
+       ],
+       "a": 0,
+       "hint": "She đi với has been.",
+       "why": "She + has been + V-ing."
+      },
+      {
+       "q": "Thank you. ___ the second part, I would like to show the data.",
+       "o": [
+        "To move on",
+        "Moved on to",
+        "Moving on to"
+       ],
+       "a": 2,
+       "hint": "Cụm chuyển ý.",
+       "why": "Moving on to... dùng để chuyển sang phần kế tiếp."
+      },
+      {
+       "q": "He has been having chest pain ___ Monday.",
+       "o": [
+        "for",
+        "since",
+        "during"
+       ],
+       "a": 1,
+       "hint": "Monday là mốc thời gian.",
+       "why": "Since + mốc thời gian."
+      },
+      {
+       "q": "Chọn câu đúng.",
+       "o": [
+        "We have been using this drug since 2015.",
+        "We have been using this drug for 2015.",
+        "We are using this drug since 2015."
+       ],
+       "a": 0,
+       "hint": "2015 là mốc thời gian.",
+       "why": "Since + mốc; thì hiện tại hoàn thành tiếp diễn."
+      },
+      {
+       "q": "My colleague ___ patients for this trial since last spring.",
+       "o": [
+        "have been recruiting",
+        "has been recruiting",
+        "is been recruiting"
+       ],
+       "a": 1,
+       "hint": "Chủ ngữ số ít.",
+       "why": "My colleague + has been + V-ing."
+      },
+      {
+       "q": "Viết đúng dạng: They (collect) ___ data since January.",
+       "a": [
+        "have been collecting"
+       ],
+       "hint": "They + have been + V-ing.",
+       "why": "Việc kéo dài từ mốc January đến nay."
+      },
+      {
+       "q": "Viết đúng dạng phủ định: He (not / sleep) ___ well for a week.",
+       "a": [
+        "has not been sleeping",
+        "hasn't been sleeping"
+       ],
+       "hint": "He + has not been + V-ing.",
+       "why": "He + hasn't been sleeping."
+      },
+      {
+       "q": "Điền for hoặc since: She has been a consultant ___ 2015.",
+       "a": [
+        "since"
+       ],
+       "hint": "2015 là mốc thời gian.",
+       "why": "Since + mốc thời gian."
+      },
+      {
+       "q": "Điền for hoặc since: I have been studying ___ two hours.",
+       "a": [
+        "for"
+       ],
+       "hint": "Two hours là khoảng thời gian.",
+       "why": "For + khoảng thời gian."
+      },
+      {
+       "q": "Điền: ___ ___ , I would like to show you the results. (Trước hết)",
+       "a": [
+        "First of all",
+        "first of all"
+       ],
+       "hint": "Cụm mở ý đầu.",
+       "why": "First of all = trước hết."
+      },
+      {
+       "q": "Điền: ___ on to the next slide, let me explain the method. (Chuyển sang)",
+       "a": [
+        "Moving",
+        "moving"
+       ],
+       "hint": "Cụm chuyển ý, dạng V-ing.",
+       "why": "Moving on to... dùng để chuyển ý."
+      },
+      {
+       "q": "Sửa lỗi: \"How long have you work here?\" → How long have you ___ working here?",
+       "a": [
+        "been"
+       ],
+       "hint": "Thiếu been.",
+       "why": "Have been + V-ing."
+      },
+      {
+       "q": "Điền trợ động từ: How long ___ the patient been waiting?",
+       "a": [
+        "has"
+       ],
+       "hint": "Patient là số ít.",
+       "why": "The patient + has been + V-ing."
+      }
      ]
     },
     {
@@ -2340,6 +4157,118 @@
        "k": "s",
        "en": "We have been following these patients for about three years.",
        "vi": "Chúng tôi đã theo dõi những bệnh nhân này khoảng ba năm."
+      },
+      {
+       "k": "w",
+       "en": "currently",
+       "vi": "hiện nay",
+       "i": "ˈkʌrəntli",
+       "p": "trạng từ"
+      },
+      {
+       "k": "w",
+       "en": "lately",
+       "vi": "gần đây",
+       "i": "ˈleɪtli",
+       "p": "trạng từ"
+      },
+      {
+       "k": "w",
+       "en": "develop",
+       "vi": "phát triển",
+       "i": "dɪˈveləp",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "supervise",
+       "vi": "giám sát, hướng dẫn",
+       "i": "ˈsuːpəvaɪz",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "collaborate",
+       "vi": "hợp tác",
+       "i": "kəˈlæbəreɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "investigate",
+       "vi": "nghiên cứu, điều tra",
+       "i": "ɪnˈvestɪɡeɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "have been developing a method",
+       "vi": "đã và đang phát triển một phương pháp"
+      },
+      {
+       "k": "p",
+       "en": "has been supervising students",
+       "vi": "đã và đang hướng dẫn sinh viên"
+      },
+      {
+       "k": "p",
+       "en": "have been collaborating with",
+       "vi": "đã và đang hợp tác với"
+      },
+      {
+       "k": "p",
+       "en": "has been investigating",
+       "vi": "đã và đang nghiên cứu"
+      },
+      {
+       "k": "p",
+       "en": "for the last six months",
+       "vi": "trong sáu tháng qua"
+      },
+      {
+       "k": "p",
+       "en": "since I joined the unit",
+       "vi": "từ khi tôi vào khoa"
+      },
+      {
+       "k": "s",
+       "en": "I have been developing a new method to measure artery stiffness.",
+       "vi": "Tôi đã và đang phát triển phương pháp mới đo độ cứng động mạch."
+      },
+      {
+       "k": "s",
+       "en": "She has been supervising two students since last September.",
+       "vi": "Cô ấy hướng dẫn hai sinh viên từ tháng Chín năm ngoái."
+      },
+      {
+       "k": "s",
+       "en": "We have been collaborating with a university in Hanoi for four years.",
+       "vi": "Chúng tôi hợp tác với một trường đại học ở Hà Nội đã bốn năm."
+      },
+      {
+       "k": "s",
+       "en": "My team has been investigating the causes of stent failure.",
+       "vi": "Nhóm tôi đang nghiên cứu nguyên nhân hỏng stent."
+      },
+      {
+       "k": "s",
+       "en": "I have been feeling very busy lately because of the new project.",
+       "vi": "Gần đây tôi rất bận vì dự án mới."
+      },
+      {
+       "k": "s",
+       "en": "He has been working on his thesis since he joined the unit.",
+       "vi": "Anh ấy làm luận văn từ khi vào khoa."
+      },
+      {
+       "k": "s",
+       "en": "Currently, we have been recruiting patients for the second phase.",
+       "vi": "Hiện nay chúng tôi đang tuyển bệnh nhân cho giai đoạn hai."
+      },
+      {
+       "k": "s",
+       "en": "They have been writing the paper for the last six months.",
+       "vi": "Họ viết bài báo này đã sáu tháng qua."
       }
      ]
     },
@@ -2432,6 +4361,118 @@
        "k": "s",
        "en": "We have been getting encouraging results, although the study is not finished yet.",
        "vi": "Chúng tôi đang thu được kết quả đáng khích lệ, dù nghiên cứu chưa kết thúc."
+      },
+      {
+       "k": "w",
+       "en": "enrol",
+       "vi": "đưa vào nghiên cứu, ghi danh",
+       "i": "ɪnˈrəʊl",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "sample",
+       "vi": "mẫu",
+       "i": "ˈsɑːmpl",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "randomise",
+       "vi": "phân ngẫu nhiên",
+       "i": "ˈrændəmaɪz",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "follow-up",
+       "vi": "theo dõi sau đó",
+       "i": "ˈfɒləʊʌp",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "placebo",
+       "vi": "giả dược",
+       "i": "pləˈsiːbəʊ",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "dose",
+       "vi": "liều",
+       "i": "dəʊs",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "have been enrolling patients",
+       "vi": "đã và đang đưa bệnh nhân vào nghiên cứu"
+      },
+      {
+       "k": "p",
+       "en": "a blood sample",
+       "vi": "mẫu máu"
+      },
+      {
+       "k": "p",
+       "en": "randomised into two groups",
+       "vi": "được chia ngẫu nhiên thành hai nhóm"
+      },
+      {
+       "k": "p",
+       "en": "a twelve-month follow-up",
+       "vi": "theo dõi mười hai tháng"
+      },
+      {
+       "k": "p",
+       "en": "a placebo group",
+       "vi": "nhóm dùng giả dược"
+      },
+      {
+       "k": "p",
+       "en": "a higher dose",
+       "vi": "liều cao hơn"
+      },
+      {
+       "k": "s",
+       "en": "We have been enrolling patients with heart failure since March.",
+       "vi": "Chúng tôi đưa bệnh nhân suy tim vào nghiên cứu từ tháng Ba."
+      },
+      {
+       "k": "s",
+       "en": "We have been taking a blood sample at every visit.",
+       "vi": "Chúng tôi lấy mẫu máu ở mỗi lần khám."
+      },
+      {
+       "k": "s",
+       "en": "The participants have been randomised into two equal groups.",
+       "vi": "Người tham gia được chia ngẫu nhiên thành hai nhóm bằng nhau."
+      },
+      {
+       "k": "s",
+       "en": "We have been doing a twelve-month follow-up with each patient.",
+       "vi": "Chúng tôi theo dõi mười hai tháng với từng bệnh nhân."
+      },
+      {
+       "k": "s",
+       "en": "One group has been receiving a placebo for six months.",
+       "vi": "Một nhóm đã dùng giả dược được sáu tháng."
+      },
+      {
+       "k": "s",
+       "en": "The other group has been taking a higher dose since the start.",
+       "vi": "Nhóm còn lại dùng liều cao hơn từ đầu."
+      },
+      {
+       "k": "s",
+       "en": "Nobody has been told which tablet they are taking.",
+       "vi": "Không ai được biết họ đang dùng viên thuốc nào."
+      },
+      {
+       "k": "s",
+       "en": "The nurses have been recording every side effect carefully.",
+       "vi": "Các điều dưỡng đã và đang ghi lại cẩn thận mọi tác dụng phụ."
       }
      ]
     },
@@ -2524,6 +4565,118 @@
        "k": "s",
        "en": "I have been working on this topic for ten years, so I'm happy to answer your questions.",
        "vi": "Tôi đã nghiên cứu chủ đề này mười năm, nên tôi rất vui được trả lời câu hỏi của quý vị."
+      },
+      {
+       "k": "w",
+       "en": "agenda",
+       "vi": "chương trình, nội dung bài nói",
+       "i": "əˈdʒendə",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "slide",
+       "vi": "trang trình chiếu",
+       "i": "slaɪd",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "conclude",
+       "vi": "kết luận",
+       "i": "kənˈkluːd",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "highlight",
+       "vi": "nhấn mạnh",
+       "i": "ˈhaɪlaɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "conclusion",
+       "vi": "phần kết luận",
+       "i": "kənˈkluːʒn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "recommend",
+       "vi": "đề xuất, khuyến cáo",
+       "i": "ˌrekəˈmend",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "let me start with",
+       "vi": "xin phép bắt đầu với"
+      },
+      {
+       "k": "p",
+       "en": "on this slide",
+       "vi": "trên trang trình chiếu này"
+      },
+      {
+       "k": "p",
+       "en": "I would like to highlight",
+       "vi": "tôi muốn nhấn mạnh"
+      },
+      {
+       "k": "p",
+       "en": "turning to the next point",
+       "vi": "chuyển sang ý tiếp theo"
+      },
+      {
+       "k": "p",
+       "en": "in conclusion",
+       "vi": "tóm lại"
+      },
+      {
+       "k": "p",
+       "en": "we recommend that",
+       "vi": "chúng tôi đề xuất rằng"
+      },
+      {
+       "k": "s",
+       "en": "Let me start with a short look at the agenda for this talk.",
+       "vi": "Xin phép bắt đầu bằng cái nhìn ngắn về nội dung bài nói."
+      },
+      {
+       "k": "s",
+       "en": "On this slide, you can see what we have been measuring.",
+       "vi": "Trên trang này quý vị thấy chúng tôi đã đo những gì."
+      },
+      {
+       "k": "s",
+       "en": "I would like to highlight that the effect has been consistent since the start.",
+       "vi": "Tôi muốn nhấn mạnh rằng tác dụng ổn định từ đầu."
+      },
+      {
+       "k": "s",
+       "en": "Turning to the next point, I will describe the side effects.",
+       "vi": "Chuyển sang ý tiếp theo, tôi sẽ nói về tác dụng phụ."
+      },
+      {
+       "k": "s",
+       "en": "First of all, I will explain how we chose the patients.",
+       "vi": "Trước hết tôi sẽ giải thích cách chúng tôi chọn bệnh nhân."
+      },
+      {
+       "k": "s",
+       "en": "In conclusion, the new treatment has been safe so far.",
+       "vi": "Tóm lại, cho đến nay phương pháp mới an toàn."
+      },
+      {
+       "k": "s",
+       "en": "We recommend that larger studies should be done.",
+       "vi": "Chúng tôi đề xuất nên làm các nghiên cứu lớn hơn."
+      },
+      {
+       "k": "s",
+       "en": "Thank you for listening, and I am happy to take questions.",
+       "vi": "Cảm ơn quý vị đã lắng nghe, tôi sẵn lòng trả lời câu hỏi."
       }
      ]
     },
@@ -2909,6 +5062,204 @@
        ],
        "why": "Quá khứ đơn bị động: was carried out."
       }
+     ],
+     "bank": [
+      {
+       "q": "The ECG ___ at the start of each visit.",
+       "o": [
+        "records",
+        "is recording",
+        "is recorded"
+       ],
+       "a": 2,
+       "hint": "ECG là vật bị tác động, việc lặp lại.",
+       "why": "Hiện tại đơn bị động: is recorded."
+      },
+      {
+       "q": "The tablets ___ by the pharmacist yesterday.",
+       "o": [
+        "are prepared",
+        "were prepared",
+        "prepared"
+       ],
+       "a": 1,
+       "hint": "Yesterday là mốc quá khứ, chủ ngữ là vật.",
+       "why": "Quá khứ đơn bị động: were prepared."
+      },
+      {
+       "q": "The incidence of stroke fell ___ 8 percent.",
+       "o": [
+        "from",
+        "at",
+        "by"
+       ],
+       "a": 2,
+       "hint": "Chỉ mức thay đổi.",
+       "why": "Fell by + mức thay đổi."
+      },
+      {
+       "q": "The mean age rose ___ 54 to 61 years.",
+       "o": [
+        "from",
+        "by",
+        "at"
+       ],
+       "a": 0,
+       "hint": "Có hai mốc, từ đến.",
+       "why": "Rose from ... to ..."
+      },
+      {
+       "q": "Chọn câu đúng.",
+       "o": [
+        "The samples was collected daily.",
+        "The samples were collected daily.",
+        "The samples collected were daily by."
+       ],
+       "a": 1,
+       "hint": "Samples số nhiều.",
+       "why": "Samples + were + quá khứ phân từ."
+      },
+      {
+       "q": "Why ___ these patients excluded from the trial?",
+       "o": [
+        "did",
+        "have",
+        "were"
+       ],
+       "a": 2,
+       "hint": "Câu hỏi bị động quá khứ.",
+       "why": "Were + chủ ngữ + quá khứ phân từ."
+      },
+      {
+       "q": "Participants ___ allowed to take other drugs.",
+       "o": [
+        "were not",
+        "did not",
+        "have not"
+       ],
+       "a": 0,
+       "hint": "Bị động phủ định.",
+       "why": "Were not + quá khứ phân từ."
+      },
+      {
+       "q": "Heart rate ___ every ten minutes during surgery.",
+       "o": [
+        "monitors",
+        "is monitor",
+        "is monitored"
+       ],
+       "a": 2,
+       "hint": "Việc lặp lại, bị động.",
+       "why": "Is + quá khứ phân từ."
+      },
+      {
+       "q": "Chọn câu bị động đúng.",
+       "o": [
+        "The stent inserted by the surgeon yesterday.",
+        "The stent was inserted by the surgeon.",
+        "The stent was insert by the surgeon."
+       ],
+       "a": 1,
+       "hint": "Dùng was + quá khứ phân từ.",
+       "why": "Was inserted là quá khứ phân từ đúng."
+      },
+      {
+       "q": "Mortality decreased from 12 percent ___ 9 percent.",
+       "o": [
+        "to",
+        "by",
+        "at"
+       ],
+       "a": 0,
+       "hint": "Từ mốc đầu đến mốc cuối.",
+       "why": "From ... to ..."
+      },
+      {
+       "q": "The blood samples ___ in the lab.",
+       "o": [
+        "was tested",
+        "were tested",
+        "are testing"
+       ],
+       "a": 1,
+       "hint": "Samples số nhiều, bị động.",
+       "why": "Were tested."
+      },
+      {
+       "q": "Cách đọc đúng của 30%: ___",
+       "o": [
+        "thirty percent",
+        "thirty per cents",
+        "thirty percents"
+       ],
+       "a": 0,
+       "hint": "Percent không thêm s.",
+       "why": "Percent không thêm s sau số."
+      },
+      {
+       "q": "Viết bị động hiện tại: Blood samples (take) ___ every morning.",
+       "a": [
+        "are taken"
+       ],
+       "hint": "Samples số nhiều, việc lặp lại.",
+       "why": "Are + quá khứ phân từ."
+      },
+      {
+       "q": "Viết bị động quá khứ: The questionnaires (send) ___ to all patients.",
+       "a": [
+        "were sent"
+       ],
+       "hint": "Questionnaires số nhiều.",
+       "why": "Were + quá khứ phân từ: sent."
+      },
+      {
+       "q": "Viết bị động hiện tại: The drug (give) ___ twice a day.",
+       "a": [
+        "is given"
+       ],
+       "hint": "Drug số ít.",
+       "why": "Is given."
+      },
+      {
+       "q": "Điền quá khứ phân từ: Ten patients were not ___ in the final analysis. (include)",
+       "a": [
+        "included"
+       ],
+       "hint": "Phủ định bị động.",
+       "why": "Were not + included."
+      },
+      {
+       "q": "Điền giới từ: Systolic pressure increased ___ 6 mmHg.",
+       "a": [
+        "by"
+       ],
+       "hint": "Chỉ mức thay đổi.",
+       "why": "Increased by + mức thay đổi."
+      },
+      {
+       "q": "Điền giới từ: Heart rate fell from 88 ___ 72 beats per minute.",
+       "a": [
+        "to"
+       ],
+       "hint": "Mốc cuối.",
+       "why": "Fell from ... to ..."
+      },
+      {
+       "q": "Sửa lỗi: \"The patients was divided into two groups.\" → The patients ___ divided into two groups.",
+       "a": [
+        "were"
+       ],
+       "hint": "Patients số nhiều.",
+       "why": "Patients + were."
+      },
+      {
+       "q": "Điền trợ động từ: How ___ the patients recruited?",
+       "a": [
+        "were"
+       ],
+       "hint": "Patients số nhiều, quá khứ.",
+       "why": "How were + chủ ngữ + quá khứ phân từ?"
+      }
      ]
     },
     {
@@ -3000,6 +5351,118 @@
        "k": "s",
        "en": "All the results were recorded because we wanted to compare them later.",
        "vi": "Mọi kết quả đều được ghi lại vì chúng tôi muốn so sánh chúng sau này."
+      },
+      {
+       "k": "w",
+       "en": "allocate",
+       "vi": "phân bổ, xếp ngẫu nhiên vào nhóm",
+       "i": "ˈæləkeɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "consent",
+       "vi": "sự đồng ý",
+       "i": "kənˈsent",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "enrol",
+       "vi": "đưa vào nghiên cứu",
+       "i": "ɪnˈrəʊl",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "assess",
+       "vi": "đánh giá",
+       "i": "əˈses",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "questionnaire",
+       "vi": "bảng câu hỏi",
+       "i": "ˌkwestʃəˈneə",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "exclude",
+       "vi": "loại trừ",
+       "i": "ɪkˈskluːd",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "were allocated to",
+       "vi": "được xếp vào"
+      },
+      {
+       "k": "p",
+       "en": "was obtained from",
+       "vi": "được lấy từ"
+      },
+      {
+       "k": "p",
+       "en": "were excluded from the study",
+       "vi": "bị loại khỏi nghiên cứu"
+      },
+      {
+       "k": "p",
+       "en": "is checked by",
+       "vi": "được kiểm tra bởi"
+      },
+      {
+       "k": "p",
+       "en": "were asked to complete",
+       "vi": "được yêu cầu hoàn thành"
+      },
+      {
+       "k": "p",
+       "en": "was approved by the ethics committee",
+       "vi": "được hội đồng đạo đức phê duyệt"
+      },
+      {
+       "k": "s",
+       "en": "Written consent was obtained from every patient.",
+       "vi": "Mọi bệnh nhân đều được lấy văn bản đồng ý."
+      },
+      {
+       "k": "s",
+       "en": "Patients with kidney failure were excluded from the trial.",
+       "vi": "Bệnh nhân suy thận bị loại khỏi thử nghiệm."
+      },
+      {
+       "k": "s",
+       "en": "Sixty patients were allocated to the treatment group.",
+       "vi": "Sáu mươi bệnh nhân được xếp vào nhóm điều trị."
+      },
+      {
+       "k": "s",
+       "en": "The questionnaire was completed by all participants at baseline.",
+       "vi": "Tất cả người tham gia đều hoàn thành bảng câu hỏi lúc ban đầu."
+      },
+      {
+       "k": "s",
+       "en": "Symptoms are assessed by a cardiologist at each visit.",
+       "vi": "Triệu chứng được bác sĩ tim mạch đánh giá ở mỗi lần khám."
+      },
+      {
+       "k": "s",
+       "en": "Only patients over 40 were enrolled in the study.",
+       "vi": "Chỉ bệnh nhân trên 40 tuổi được đưa vào nghiên cứu."
+      },
+      {
+       "k": "s",
+       "en": "The study was approved by the ethics committee before it started.",
+       "vi": "Nghiên cứu được hội đồng đạo đức phê duyệt trước khi bắt đầu."
+      },
+      {
+       "k": "s",
+       "en": "Blood samples were taken from each patient and sent to the laboratory.",
+       "vi": "Mẫu máu được lấy từ mỗi bệnh nhân và gửi đến phòng xét nghiệm."
       }
      ]
     },
@@ -3092,6 +5555,118 @@
        "k": "s",
        "en": "About 40 percent of the patients were women, and most of them were over 60.",
        "vi": "Khoảng 40 phần trăm bệnh nhân là nữ, và phần lớn trên 60 tuổi."
+      },
+      {
+       "k": "w",
+       "en": "rise",
+       "vi": "tăng lên",
+       "i": "raɪz",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "decline",
+       "vi": "giảm đi",
+       "i": "dɪˈklaɪn",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "figure",
+       "vi": "con số",
+       "i": "ˈfɪɡə",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "approximately",
+       "vi": "khoảng, xấp xỉ",
+       "i": "əˈprɒksɪmətli",
+       "p": "trạng từ"
+      },
+      {
+       "k": "w",
+       "en": "double",
+       "vi": "tăng gấp đôi",
+       "i": "ˈdʌbl",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "remain",
+       "vi": "giữ nguyên, vẫn",
+       "i": "rɪˈmeɪn",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "rose from 20 to 35",
+       "vi": "tăng từ 20 lên 35"
+      },
+      {
+       "k": "p",
+       "en": "declined by a third",
+       "vi": "giảm một phần ba"
+      },
+      {
+       "k": "p",
+       "en": "remained stable at",
+       "vi": "giữ ổn định ở mức"
+      },
+      {
+       "k": "p",
+       "en": "a rise of three percent",
+       "vi": "mức tăng ba phần trăm"
+      },
+      {
+       "k": "p",
+       "en": "approximately half of",
+       "vi": "khoảng một nửa số"
+      },
+      {
+       "k": "p",
+       "en": "doubled in five years",
+       "vi": "tăng gấp đôi trong năm năm"
+      },
+      {
+       "k": "s",
+       "en": "The number of cases rose from 20 to 35 in one year.",
+       "vi": "Số ca tăng từ 20 lên 35 trong một năm."
+      },
+      {
+       "k": "s",
+       "en": "The death rate declined by a third after the new programme started.",
+       "vi": "Tỷ lệ tử vong giảm một phần ba sau khi chương trình mới bắt đầu."
+      },
+      {
+       "k": "s",
+       "en": "Blood sugar remained stable at 6.5 mmol/L throughout the study.",
+       "vi": "Đường huyết giữ ổn định ở mức 6,5 mmol/L suốt nghiên cứu."
+      },
+      {
+       "k": "s",
+       "en": "Approximately half of the patients had high blood pressure.",
+       "vi": "Khoảng một nửa số bệnh nhân bị tăng huyết áp."
+      },
+      {
+       "k": "s",
+       "en": "The number of heart operations doubled in five years.",
+       "vi": "Số ca phẫu thuật tim tăng gấp đôi trong năm năm."
+      },
+      {
+       "k": "s",
+       "en": "The figure for women was slightly lower than the figure for men.",
+       "vi": "Con số ở nữ thấp hơn một chút so với ở nam."
+      },
+      {
+       "k": "s",
+       "en": "There was a rise of three percent in the use of statins.",
+       "vi": "Việc dùng statin tăng ba phần trăm."
+      },
+      {
+       "k": "s",
+       "en": "Body weight rose by two kilos, but blood pressure remained the same.",
+       "vi": "Cân nặng tăng hai ký, nhưng huyết áp vẫn như cũ."
       }
      ]
     },
@@ -3184,6 +5759,118 @@
        "k": "s",
        "en": "The figures in the last column were not analysed because some data were missing.",
        "vi": "Các số liệu ở cột cuối không được phân tích vì thiếu một số dữ liệu."
+      },
+      {
+       "k": "w",
+       "en": "column",
+       "vi": "cột (trong bảng)",
+       "i": "ˈkɒləm",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "row",
+       "vi": "hàng (trong bảng)",
+       "i": "rəʊ",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "summary",
+       "vi": "bản tóm tắt",
+       "i": "ˈsʌməri",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "significant",
+       "vi": "có ý nghĩa, đáng kể",
+       "i": "sɪɡˈnɪfɪkənt",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "overall",
+       "vi": "nhìn chung",
+       "i": "ˌəʊvərˈɔːl",
+       "p": "trạng từ"
+      },
+      {
+       "k": "w",
+       "en": "illustrate",
+       "vi": "minh họa",
+       "i": "ˈɪləstreɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "in the last row",
+       "vi": "ở hàng cuối cùng"
+      },
+      {
+       "k": "p",
+       "en": "the figure below shows",
+       "vi": "hình bên dưới cho thấy"
+      },
+      {
+       "k": "p",
+       "en": "a significant difference",
+       "vi": "sự khác biệt có ý nghĩa"
+      },
+      {
+       "k": "p",
+       "en": "overall, the results",
+       "vi": "nhìn chung, kết quả"
+      },
+      {
+       "k": "p",
+       "en": "is summarised in Table 1",
+       "vi": "được tóm tắt trong Bảng 1"
+      },
+      {
+       "k": "p",
+       "en": "according to the chart",
+       "vi": "theo biểu đồ"
+      },
+      {
+       "k": "s",
+       "en": "The results are summarised in Table 1.",
+       "vi": "Kết quả được tóm tắt trong Bảng 1."
+      },
+      {
+       "k": "s",
+       "en": "The first column shows the age of each patient.",
+       "vi": "Cột đầu tiên cho thấy tuổi của từng bệnh nhân."
+      },
+      {
+       "k": "s",
+       "en": "The average values are given in the last row of the table.",
+       "vi": "Các giá trị trung bình được ghi ở hàng cuối của bảng."
+      },
+      {
+       "k": "s",
+       "en": "A significant difference was found between the two groups.",
+       "vi": "Người ta tìm thấy sự khác biệt có ý nghĩa giữa hai nhóm."
+      },
+      {
+       "k": "s",
+       "en": "Overall, the new treatment was well tolerated by the patients.",
+       "vi": "Nhìn chung, bệnh nhân dung nạp tốt phương pháp điều trị mới."
+      },
+      {
+       "k": "s",
+       "en": "This chart illustrates how the number of admissions changed each month.",
+       "vi": "Biểu đồ này minh họa số ca nhập viện thay đổi thế nào mỗi tháng."
+      },
+      {
+       "k": "s",
+       "en": "According to the chart, the lowest figure was recorded in July.",
+       "vi": "Theo biểu đồ, con số thấp nhất được ghi nhận vào tháng Bảy."
+      },
+      {
+       "k": "s",
+       "en": "The figure below shows the trend in cholesterol levels over ten years.",
+       "vi": "Hình bên dưới cho thấy xu hướng cholesterol trong mười năm."
       }
      ]
     },
@@ -3564,6 +6251,206 @@
        ],
        "why": "As far as I know = theo như tôi biết."
       }
+     ],
+     "bank": [
+      {
+       "q": "Could you tell me ___ the trial started?",
+       "o": [
+        "when did",
+        "when",
+        "did when"
+       ],
+       "a": 1,
+       "hint": "Câu hỏi gián tiếp không đảo.",
+       "why": "Gián tiếp: từ hỏi + chủ ngữ + động từ."
+      },
+      {
+       "q": "Do you know what time ___?",
+       "o": [
+        "the clinic opens",
+        "does the clinic open",
+        "opens the clinic"
+       ],
+       "a": 0,
+       "hint": "Không dùng does trong câu hỏi gián tiếp.",
+       "why": "Giữ trật tự khẳng định: the clinic opens."
+      },
+      {
+       "q": "The patients were all adults, ___?",
+       "o": [
+        "were they",
+        "aren't they",
+        "weren't they"
+       ],
+       "a": 2,
+       "hint": "Khẳng định thì đuôi phủ định, cùng trợ động từ.",
+       "why": "Were → weren't they."
+      },
+      {
+       "q": "The drug is not expensive, ___?",
+       "o": [
+        "isn't it",
+        "is it",
+        "does it"
+       ],
+       "a": 1,
+       "hint": "Phủ định thì đuôi khẳng định.",
+       "why": "Is not → is it?"
+      },
+      {
+       "q": "Could you tell me ___ the results are significant?",
+       "o": [
+        "that",
+        "what",
+        "if"
+       ],
+       "a": 2,
+       "hint": "Câu hỏi Có/Không gián tiếp.",
+       "why": "If hoặc whether dùng cho câu hỏi Có/Không."
+      },
+      {
+       "q": "Chọn câu đúng.",
+       "o": [
+        "Can you tell me where the lab is?",
+        "Can you tell me where is the lab?",
+        "Can you tell me where does the lab is?"
+       ],
+       "a": 0,
+       "hint": "Không đảo trật tự.",
+       "why": "Where + chủ ngữ + động từ."
+      },
+      {
+       "q": "They didn't use a control group, ___?",
+       "o": [
+        "didn't they",
+        "did they",
+        "do they"
+       ],
+       "a": 1,
+       "hint": "Phủ định, trợ động từ did.",
+       "why": "Didn't → did they?"
+      },
+      {
+       "q": "I do not understand. Could you ___ that, please?",
+       "o": [
+        "to repeat",
+        "repeating",
+        "repeat"
+       ],
+       "a": 2,
+       "hint": "Sau could dùng động từ nguyên mẫu.",
+       "why": "Could you repeat that?"
+      },
+      {
+       "q": "Someone asks a question you cannot answer. Which is the best reply?",
+       "o": [
+        "I'm afraid I don't have that data, but I will check.",
+        "I don't know and it is not important.",
+        "That's a stupid question."
+       ],
+       "a": 0,
+       "hint": "Nói rõ giới hạn và hứa kiểm tra lại.",
+       "why": "Trả lời lịch sự khi chưa chắc: nói rõ giới hạn và hứa kiểm tra."
+      },
+      {
+       "q": "I wonder ___ the sample was big enough.",
+       "o": [
+        "that",
+        "what",
+        "whether"
+       ],
+       "a": 2,
+       "hint": "Câu hỏi Có/Không gián tiếp.",
+       "why": "Whether dùng cho câu hỏi Có/Không."
+      },
+      {
+       "q": "Chọn câu đúng.",
+       "o": [
+        "He is a cardiologist, doesn't he?",
+        "He is a cardiologist, isn't he?",
+        "He is a cardiologist, is he?"
+       ],
+       "a": 1,
+       "hint": "Đuôi dùng lại trợ động từ be.",
+       "why": "Is → isn't he?"
+      },
+      {
+       "q": "Could you tell me how many patients ___ in the study?",
+       "o": [
+        "took part",
+        "did take part",
+        "took they part"
+       ],
+       "a": 0,
+       "hint": "Không dùng did trong câu gián tiếp.",
+       "why": "Trật tự khẳng định: took part."
+      },
+      {
+       "q": "Viết lại gián tiếp: \"How long did the study last?\" → Could you tell me how long ___",
+       "a": [
+        "the study lasted"
+       ],
+       "hint": "Không dùng did.",
+       "why": "Từ hỏi + chủ ngữ + động từ quá khứ: the study lasted."
+      },
+      {
+       "q": "Viết lại: \"Is the drug safe?\" → I was wondering ___ the drug is safe.",
+       "a": [
+        "if",
+        "whether"
+       ],
+       "hint": "Câu hỏi Có/Không.",
+       "why": "If hoặc whether."
+      },
+      {
+       "q": "Điền đuôi: The results are clear, ___?",
+       "a": [
+        "aren't they"
+       ],
+       "hint": "Khẳng định thì đuôi phủ định.",
+       "why": "Are → aren't they?"
+      },
+      {
+       "q": "Điền đuôi: You did not use a placebo, ___?",
+       "a": [
+        "did you"
+       ],
+       "hint": "Phủ định thì đuôi khẳng định.",
+       "why": "Did not → did you?"
+      },
+      {
+       "q": "Sửa lỗi: \"Do you know where does he work?\" → Do you know where he ___?",
+       "a": [
+        "works"
+       ],
+       "hint": "Không dùng does.",
+       "why": "Where + chủ ngữ + động từ chia: works."
+      },
+      {
+       "q": "Điền: That is a good question. I will ___ back to you on that. (liên hệ lại)",
+       "a": [
+        "get",
+        "come"
+       ],
+       "hint": "Cụm hứa trả lời sau.",
+       "why": "Get back to you hoặc come back to you."
+      },
+      {
+       "q": "Điền đuôi: She can speak English, ___?",
+       "a": [
+        "can't she"
+       ],
+       "hint": "Dùng lại can.",
+       "why": "Can → can't she?"
+      },
+      {
+       "q": "Điền: To the ___ of my knowledge, no such study exists.",
+       "a": [
+        "best"
+       ],
+       "hint": "Cụm cố định khi chưa chắc.",
+       "why": "To the best of my knowledge = theo hiểu biết của tôi."
+      }
      ]
     },
     {
@@ -3655,6 +6542,118 @@
        "k": "s",
        "en": "Can you tell me if the sample was large enough to show a difference?",
        "vi": "Anh cho tôi biết mẫu có đủ lớn để cho thấy sự khác biệt không?"
+      },
+      {
+       "k": "w",
+       "en": "enquire",
+       "vi": "hỏi, thắc mắc",
+       "i": "ɪnˈkwaɪə",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "whether",
+       "vi": "liệu, có... hay không",
+       "i": "ˈweðə",
+       "p": "liên từ"
+      },
+      {
+       "k": "w",
+       "en": "funding",
+       "vi": "kinh phí",
+       "i": "ˈfʌndɪŋ",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "method",
+       "vi": "phương pháp",
+       "i": "ˈmeθəd",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "outcome",
+       "vi": "kết cục, kết quả",
+       "i": "ˈaʊtkʌm",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "relevant",
+       "vi": "liên quan",
+       "i": "ˈreləvənt",
+       "p": "tính từ"
+      },
+      {
+       "k": "p",
+       "en": "could you tell me why",
+       "vi": "anh có thể cho tôi biết vì sao"
+      },
+      {
+       "k": "p",
+       "en": "do you happen to know",
+       "vi": "anh có tình cờ biết"
+      },
+      {
+       "k": "p",
+       "en": "I would like to know whether",
+       "vi": "tôi muốn biết liệu"
+      },
+      {
+       "k": "p",
+       "en": "can I ask how",
+       "vi": "tôi có thể hỏi là làm thế nào"
+      },
+      {
+       "k": "p",
+       "en": "would you mind telling me",
+       "vi": "phiền anh cho tôi biết"
+      },
+      {
+       "k": "p",
+       "en": "I wonder if",
+       "vi": "tôi tự hỏi liệu"
+      },
+      {
+       "k": "s",
+       "en": "Could you tell me why the second group was smaller?",
+       "vi": "Anh có thể cho tôi biết vì sao nhóm thứ hai nhỏ hơn không?"
+      },
+      {
+       "k": "s",
+       "en": "Do you happen to know who paid for the funding?",
+       "vi": "Anh có tình cờ biết ai tài trợ kinh phí không?"
+      },
+      {
+       "k": "s",
+       "en": "I would like to know whether the method was tested before.",
+       "vi": "Tôi muốn biết phương pháp này đã được thử trước đó chưa."
+      },
+      {
+       "k": "s",
+       "en": "Can I ask how the main outcome was measured?",
+       "vi": "Tôi có thể hỏi kết cục chính được đo bằng cách nào không?"
+      },
+      {
+       "k": "s",
+       "en": "Would you mind telling me which patients were included?",
+       "vi": "Phiền anh cho tôi biết những bệnh nhân nào được đưa vào?"
+      },
+      {
+       "k": "s",
+       "en": "I wonder if these findings are relevant to younger patients.",
+       "vi": "Tôi tự hỏi liệu những phát hiện này có liên quan đến bệnh nhân trẻ hơn không."
+      },
+      {
+       "k": "s",
+       "en": "I would like to enquire about the side effects you mentioned.",
+       "vi": "Tôi muốn hỏi thêm về các tác dụng phụ mà anh đã nói."
+      },
+      {
+       "k": "s",
+       "en": "Could you tell me what you think the main limitation is?",
+       "vi": "Anh có thể cho tôi biết hạn chế chính theo anh là gì không?"
       }
      ]
     },
@@ -3747,6 +6746,118 @@
        "k": "s",
        "en": "The new drug works well, but it is expensive, isn't it?",
        "vi": "Thuốc mới có tác dụng tốt nhưng đắt, đúng không?"
+      },
+      {
+       "k": "w",
+       "en": "convincing",
+       "vi": "thuyết phục",
+       "i": "kənˈvɪnsɪŋ",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "obvious",
+       "vi": "rõ ràng",
+       "i": "ˈɒbviəs",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "expensive",
+       "vi": "đắt",
+       "i": "ɪkˈspensɪv",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "sufficient",
+       "vi": "đủ",
+       "i": "səˈfɪʃnt",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "unusual",
+       "vi": "bất thường",
+       "i": "ʌnˈjuːʒuəl",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "effective",
+       "vi": "hiệu quả",
+       "i": "ɪˈfektɪv",
+       "p": "tính từ"
+      },
+      {
+       "k": "p",
+       "en": "isn't that right",
+       "vi": "đúng không ạ"
+      },
+      {
+       "k": "p",
+       "en": "aren't you",
+       "vi": "phải không (anh)"
+      },
+      {
+       "k": "p",
+       "en": "didn't they",
+       "vi": "phải không (họ)"
+      },
+      {
+       "k": "p",
+       "en": "haven't we",
+       "vi": "chúng ta đã... phải không"
+      },
+      {
+       "k": "p",
+       "en": "can't they",
+       "vi": "họ có thể mà, đúng không"
+      },
+      {
+       "k": "p",
+       "en": "doesn't it",
+       "vi": "đúng không (hiện tại đơn)"
+      },
+      {
+       "k": "s",
+       "en": "The sample was large enough, wasn't it?",
+       "vi": "Cỡ mẫu đủ lớn, đúng không?"
+      },
+      {
+       "k": "s",
+       "en": "You haven't published the full results yet, have you?",
+       "vi": "Anh chưa công bố đầy đủ kết quả, phải không?"
+      },
+      {
+       "k": "s",
+       "en": "It's an effective treatment, isn't it?",
+       "vi": "Đây là phương pháp điều trị hiệu quả, đúng không?"
+      },
+      {
+       "k": "s",
+       "en": "They didn't use a placebo, did they?",
+       "vi": "Họ không dùng giả dược, phải không?"
+      },
+      {
+       "k": "s",
+       "en": "Most patients tolerated the drug well, didn't they?",
+       "vi": "Hầu hết bệnh nhân dung nạp thuốc tốt, phải không?"
+      },
+      {
+       "k": "s",
+       "en": "You can share the slides with us, can't you?",
+       "vi": "Anh có thể chia sẻ slide cho chúng tôi, đúng không?"
+      },
+      {
+       "k": "s",
+       "en": "Nobody dropped out of the study, did they?",
+       "vi": "Không ai bỏ dở nghiên cứu, phải không?"
+      },
+      {
+       "k": "s",
+       "en": "This result is quite unusual, isn't it?",
+       "vi": "Kết quả này khá bất thường, đúng không?"
       }
      ]
     },
@@ -3839,6 +6950,118 @@
        "k": "s",
        "en": "Thank you for your question; I'll check the data and send you an answer by email.",
        "vi": "Cảm ơn câu hỏi của anh; tôi sẽ kiểm tra số liệu và gửi câu trả lời qua email."
+      },
+      {
+       "k": "w",
+       "en": "elaborate",
+       "vi": "nói rõ thêm",
+       "i": "ɪˈlæbəreɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "apologise",
+       "vi": "xin lỗi",
+       "i": "əˈpɒlədʒaɪz",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "estimate",
+       "vi": "ước tính",
+       "i": "ˈestɪmət",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "assume",
+       "vi": "cho rằng, giả định",
+       "i": "əˈsjuːm",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "speculate",
+       "vi": "phỏng đoán",
+       "i": "ˈspekjuleɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "uncertain",
+       "vi": "không chắc chắn",
+       "i": "ʌnˈsɜːtn",
+       "p": "tính từ"
+      },
+      {
+       "k": "p",
+       "en": "could you say that again",
+       "vi": "anh nói lại được không"
+      },
+      {
+       "k": "p",
+       "en": "what do you mean by",
+       "vi": "anh có ý gì khi nói"
+      },
+      {
+       "k": "p",
+       "en": "I'm not sure about",
+       "vi": "tôi không chắc về"
+      },
+      {
+       "k": "p",
+       "en": "I'd need to check",
+       "vi": "tôi cần kiểm tra lại"
+      },
+      {
+       "k": "p",
+       "en": "that's beyond the scope",
+       "vi": "việc đó nằm ngoài phạm vi"
+      },
+      {
+       "k": "p",
+       "en": "I'll get back to you",
+       "vi": "tôi sẽ trả lời anh sau"
+      },
+      {
+       "k": "s",
+       "en": "Sorry, could you say that again more slowly, please?",
+       "vi": "Xin lỗi, anh nói lại chậm hơn được không?"
+      },
+      {
+       "k": "s",
+       "en": "Could you elaborate on what you mean by high risk?",
+       "vi": "Anh có thể nói rõ hơn ý anh về nguy cơ cao không?"
+      },
+      {
+       "k": "s",
+       "en": "I apologise, but I'm not sure about that figure.",
+       "vi": "Tôi xin lỗi, nhưng tôi không chắc về con số đó."
+      },
+      {
+       "k": "s",
+       "en": "I'd need to check the data before I give you an estimate.",
+       "vi": "Tôi cần kiểm tra số liệu trước khi đưa ra ước tính."
+      },
+      {
+       "k": "s",
+       "en": "That's beyond the scope of this study, I'm afraid.",
+       "vi": "Tôi e là điều đó nằm ngoài phạm vi nghiên cứu này."
+      },
+      {
+       "k": "s",
+       "en": "I would assume so, but I can't say for certain.",
+       "vi": "Tôi cho là vậy, nhưng tôi không dám chắc."
+      },
+      {
+       "k": "s",
+       "en": "I don't want to speculate without enough evidence.",
+       "vi": "Tôi không muốn phỏng đoán khi chưa đủ bằng chứng."
+      },
+      {
+       "k": "s",
+       "en": "We are uncertain about the long-term effects, but I'll get back to you.",
+       "vi": "Chúng tôi chưa chắc về tác động lâu dài, nhưng tôi sẽ trả lời anh sau."
       }
      ]
     },
@@ -4219,6 +7442,205 @@
        "a": 1,
        "why": "If + quá khứ đơn, would + V."
       }
+     ],
+     "bank": [
+      {
+       "q": "If I had more time, I ___ the paper.",
+       "o": [
+        "would read",
+        "will read",
+        "read"
+       ],
+       "a": 0,
+       "hint": "Điều kiện loại 2: would + V.",
+       "why": "If + quá khứ đơn, would + V."
+      },
+      {
+       "q": "If he ___ a doctor, he would help.",
+       "o": [
+        "will be",
+        "is",
+        "were"
+       ],
+       "a": 2,
+       "hint": "Điều kiện loại 2.",
+       "why": "If + were cho mọi ngôi."
+      },
+      {
+       "q": "She ___ run every day, but now she walks.",
+       "o": [
+        "use to",
+        "used to",
+        "uses to"
+       ],
+       "a": 1,
+       "hint": "Thói quen đã bỏ.",
+       "why": "Used to + V."
+      },
+      {
+       "q": "Did you ___ smoke?",
+       "o": [
+        "used to",
+        "using to",
+        "use to"
+       ],
+       "a": 2,
+       "hint": "Câu hỏi dùng did.",
+       "why": "Did + chủ ngữ + use to + V."
+      },
+      {
+       "q": "He enjoys ___ patients.",
+       "o": [
+        "helping",
+        "to help",
+        "help"
+       ],
+       "a": 0,
+       "hint": "Enjoy + V-ing.",
+       "why": "Enjoy đi với V-ing."
+      },
+      {
+       "q": "She decided ___ the job.",
+       "o": [
+        "leaving",
+        "to leave",
+        "leave"
+       ],
+       "a": 1,
+       "hint": "Decide + to V.",
+       "why": "Decide đi với to + V."
+      },
+      {
+       "q": "If we ___ a bigger team, we would finish sooner.",
+       "o": [
+        "would have",
+        "have",
+        "had"
+       ],
+       "a": 2,
+       "hint": "Mệnh đề If dùng quá khứ đơn.",
+       "why": "If + had."
+      },
+      {
+       "q": "Chọn câu đúng.",
+       "o": [
+        "If I were you, I would rest.",
+        "If I was you, I will rest.",
+        "If I were you, I will rest."
+       ],
+       "a": 0,
+       "hint": "Lời khuyên, loại 2.",
+       "why": "If I were you, I would + V."
+      },
+      {
+       "q": "He quit ___ after the warning.",
+       "o": [
+        "to smoke",
+        "smoke",
+        "smoking"
+       ],
+       "a": 2,
+       "hint": "Quit + V-ing.",
+       "why": "Quit đi với V-ing."
+      },
+      {
+       "q": "I managed ___ the problem quickly.",
+       "o": [
+        "solving",
+        "to solve",
+        "solve"
+       ],
+       "a": 1,
+       "hint": "Manage + to V.",
+       "why": "Manage đi với to + V."
+      },
+      {
+       "q": "What ___ you do if you lost your job?",
+       "o": [
+        "would",
+        "will",
+        "did"
+       ],
+       "a": 0,
+       "hint": "Điều kiện loại 2.",
+       "why": "Would + chủ ngữ + V."
+      },
+      {
+       "q": "Chọn câu đúng.",
+       "o": [
+        "I didn't used to like coffee.",
+        "I didn't use to like coffee.",
+        "I not used to like coffee."
+       ],
+       "a": 1,
+       "hint": "Phủ định: didn't use to.",
+       "why": "Didn't + use to + V."
+      },
+      {
+       "q": "Viết đúng dạng: If it (rain) ___ tomorrow, we would stay inside.",
+       "a": [
+        "rained"
+       ],
+       "hint": "Mệnh đề If loại 2.",
+       "why": "If + quá khứ đơn: rained."
+      },
+      {
+       "q": "Viết đúng dạng: She suggested (take) ___ a break.",
+       "a": [
+        "taking"
+       ],
+       "hint": "Suggest + V-ing.",
+       "why": "Suggest đi với V-ing."
+      },
+      {
+       "q": "Viết đúng dạng: He decided (call) ___ the ambulance.",
+       "a": [
+        "to call"
+       ],
+       "hint": "Decide + to V.",
+       "why": "Decide đi với to + V."
+      },
+      {
+       "q": "Viết đúng dạng: If he (be) ___ younger, he would run a marathon.",
+       "a": [
+        "were",
+        "was"
+       ],
+       "hint": "Dạng dùng cho mọi ngôi.",
+       "why": "If + were cho mọi ngôi."
+      },
+      {
+       "q": "Điền: We ___ to live in a small flat, but now we have a house.",
+       "a": [
+        "used"
+       ],
+       "hint": "Thói quen đã bỏ.",
+       "why": "Used to + V."
+      },
+      {
+       "q": "Viết đúng dạng: You should keep (take) ___ your tablets.",
+       "a": [
+        "taking"
+       ],
+       "hint": "Keep + V-ing.",
+       "why": "Keep đi với V-ing."
+      },
+      {
+       "q": "Điền would hoặc will: If I won the lottery, I ___ travel the world.",
+       "a": [
+        "would"
+       ],
+       "hint": "Điều kiện loại 2.",
+       "why": "If + quá khứ đơn, would + V."
+      },
+      {
+       "q": "Sửa lỗi: \"He didn't used to drink.\" → He didn't ___ to drink.",
+       "a": [
+        "use"
+       ],
+       "hint": "Sau didn't dùng nguyên mẫu.",
+       "why": "Didn't use to."
+      }
      ]
     },
     {
@@ -4310,6 +7732,118 @@
        "k": "s",
        "en": "He used to take his tablets regularly, but he stopped after he felt better.",
        "vi": "Trước đây ông ấy uống thuốc đều đặn, nhưng đã ngừng sau khi thấy khoẻ hơn."
+      },
+      {
+       "k": "w",
+       "en": "lifestyle",
+       "vi": "lối sống",
+       "i": "ˈlaɪfstaɪl",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "alcohol",
+       "vi": "rượu bia",
+       "i": "ˈælkəhɒl",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "sedentary",
+       "vi": "ít vận động",
+       "i": "ˈsedntri",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "weight",
+       "vi": "cân nặng",
+       "i": "weɪt",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "diet",
+       "vi": "chế độ ăn",
+       "i": "ˈdaɪət",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "snack",
+       "vi": "bữa ăn nhẹ",
+       "i": "snæk",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "used to be",
+       "vi": "trước đây từng là"
+      },
+      {
+       "k": "p",
+       "en": "didn't use to",
+       "vi": "trước đây không hay"
+      },
+      {
+       "k": "p",
+       "en": "never used to",
+       "vi": "trước đây chưa bao giờ"
+      },
+      {
+       "k": "p",
+       "en": "used to walk to work",
+       "vi": "trước đây đi bộ đi làm"
+      },
+      {
+       "k": "p",
+       "en": "used to skip breakfast",
+       "vi": "trước đây hay bỏ bữa sáng"
+      },
+      {
+       "k": "p",
+       "en": "used to live near",
+       "vi": "trước đây sống gần"
+      },
+      {
+       "k": "s",
+       "en": "I used to have a very sedentary lifestyle.",
+       "vi": "Trước đây tôi có lối sống rất ít vận động."
+      },
+      {
+       "k": "s",
+       "en": "He used to drink alcohol every weekend.",
+       "vi": "Trước đây ông ấy uống rượu bia mỗi cuối tuần."
+      },
+      {
+       "k": "s",
+       "en": "My weight used to be much higher than it is now.",
+       "vi": "Cân nặng của tôi trước đây cao hơn bây giờ nhiều."
+      },
+      {
+       "k": "s",
+       "en": "We never used to eat snacks between meals.",
+       "vi": "Trước đây chúng tôi không bao giờ ăn vặt giữa các bữa."
+      },
+      {
+       "k": "s",
+       "en": "She didn't use to care about her diet, but now she does.",
+       "vi": "Trước đây cô ấy không quan tâm chế độ ăn, nhưng bây giờ thì có."
+      },
+      {
+       "k": "s",
+       "en": "Did you use to skip breakfast before you changed your diet?",
+       "vi": "Trước khi đổi chế độ ăn, anh có hay bỏ bữa sáng không?"
+      },
+      {
+       "k": "s",
+       "en": "Many of my patients used to walk to work, but now they drive.",
+       "vi": "Nhiều bệnh nhân của tôi trước đây đi bộ đi làm, nhưng giờ họ lái xe."
+      },
+      {
+       "k": "s",
+       "en": "I used to live near a park, so I walked there every evening.",
+       "vi": "Trước đây tôi sống gần công viên nên tối nào cũng đi bộ ở đó."
       }
      ]
     },
@@ -4402,6 +7936,118 @@
        "k": "s",
        "en": "He managed to lose five kilos although he was very busy.",
        "vi": "Ông ấy đã giảm được năm ký dù rất bận."
+      },
+      {
+       "k": "w",
+       "en": "consider",
+       "vi": "cân nhắc",
+       "i": "kənˈsɪdə",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "enjoy",
+       "vi": "thích",
+       "i": "ɪnˈdʒɔɪ",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "decide",
+       "vi": "quyết định",
+       "i": "dɪˈsaɪd",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "refuse",
+       "vi": "từ chối",
+       "i": "rɪˈfjuːz",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "practise",
+       "vi": "luyện tập",
+       "i": "ˈpræktɪs",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "give up",
+       "vi": "từ bỏ",
+       "i": "ɡɪv ʌp",
+       "p": "cụm động từ"
+      },
+      {
+       "k": "p",
+       "en": "enjoy walking",
+       "vi": "thích đi bộ"
+      },
+      {
+       "k": "p",
+       "en": "decided to cut down",
+       "vi": "quyết định giảm bớt"
+      },
+      {
+       "k": "p",
+       "en": "refuse to take",
+       "vi": "từ chối dùng"
+      },
+      {
+       "k": "p",
+       "en": "keep taking",
+       "vi": "tiếp tục dùng"
+      },
+      {
+       "k": "p",
+       "en": "give up smoking",
+       "vi": "bỏ thuốc lá"
+      },
+      {
+       "k": "p",
+       "en": "plan to start",
+       "vi": "dự định bắt đầu"
+      },
+      {
+       "k": "s",
+       "en": "She enjoys walking in the park after dinner.",
+       "vi": "Cô ấy thích đi bộ trong công viên sau bữa tối."
+      },
+      {
+       "k": "s",
+       "en": "He decided to cut down on fatty food.",
+       "vi": "Ông ấy quyết định giảm bớt đồ ăn nhiều dầu mỡ."
+      },
+      {
+       "k": "s",
+       "en": "Some patients refuse to take medicine when they feel well.",
+       "vi": "Một số bệnh nhân từ chối uống thuốc khi thấy khỏe."
+      },
+      {
+       "k": "s",
+       "en": "You should keep taking the tablets even if you feel better.",
+       "vi": "Anh nên tiếp tục uống thuốc dù thấy khỏe hơn."
+      },
+      {
+       "k": "s",
+       "en": "I advise you to give up smoking as soon as possible.",
+       "vi": "Tôi khuyên anh bỏ thuốc lá càng sớm càng tốt."
+      },
+      {
+       "k": "s",
+       "en": "Have you considered joining a walking group?",
+       "vi": "Anh đã cân nhắc tham gia nhóm đi bộ chưa?"
+      },
+      {
+       "k": "s",
+       "en": "I plan to start swimming twice a week.",
+       "vi": "Tôi dự định bắt đầu bơi hai lần một tuần."
+      },
+      {
+       "k": "s",
+       "en": "He practises breathing exercises every morning to reduce stress.",
+       "vi": "Mỗi sáng ông ấy tập thở để giảm căng thẳng."
       }
      ]
     },
@@ -4494,6 +8140,118 @@
        "k": "s",
        "en": "If you took your tablets regularly, you would need fewer visits to the clinic.",
        "vi": "Nếu anh uống thuốc đều đặn, anh sẽ ít phải đến phòng khám hơn."
+      },
+      {
+       "k": "w",
+       "en": "improve",
+       "vi": "cải thiện",
+       "i": "ɪmˈpruːv",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "reduce",
+       "vi": "giảm bớt",
+       "i": "rɪˈdjuːs",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "temptation",
+       "vi": "sự cám dỗ",
+       "i": "tempˈteɪʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "benefit",
+       "vi": "lợi ích",
+       "i": "ˈbenɪfɪt",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "advice",
+       "vi": "lời khuyên",
+       "i": "ədˈvaɪs",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "cut down",
+       "vi": "giảm bớt",
+       "i": "kʌt daʊn",
+       "p": "cụm động từ"
+      },
+      {
+       "k": "p",
+       "en": "if I had more time",
+       "vi": "nếu tôi có nhiều thời gian hơn"
+      },
+      {
+       "k": "p",
+       "en": "if you were in my position",
+       "vi": "nếu anh ở vào vị trí của tôi"
+      },
+      {
+       "k": "p",
+       "en": "would feel better",
+       "vi": "sẽ cảm thấy khỏe hơn"
+      },
+      {
+       "k": "p",
+       "en": "wouldn't be so tired",
+       "vi": "sẽ không mệt đến thế"
+      },
+      {
+       "k": "p",
+       "en": "what if you tried",
+       "vi": "nếu anh thử thì sao"
+      },
+      {
+       "k": "p",
+       "en": "if he lost weight",
+       "vi": "nếu ông ấy giảm cân"
+      },
+      {
+       "k": "s",
+       "en": "If I had more time, I would exercise every day.",
+       "vi": "Nếu có nhiều thời gian hơn, tôi sẽ tập thể dục mỗi ngày."
+      },
+      {
+       "k": "s",
+       "en": "If you cut down on sugar, your health would improve.",
+       "vi": "Nếu anh giảm đường, sức khỏe anh sẽ tốt lên."
+      },
+      {
+       "k": "s",
+       "en": "If he lost weight, his blood pressure would be lower.",
+       "vi": "Nếu ông ấy giảm cân, huyết áp sẽ thấp hơn."
+      },
+      {
+       "k": "s",
+       "en": "You wouldn't be so tired if you slept earlier.",
+       "vi": "Anh sẽ không mệt đến thế nếu ngủ sớm hơn."
+      },
+      {
+       "k": "s",
+       "en": "If I were you, I would follow the doctor's advice.",
+       "vi": "Nếu tôi là anh, tôi sẽ làm theo lời khuyên của bác sĩ."
+      },
+      {
+       "k": "s",
+       "en": "If you avoided temptation, it would be easier to quit.",
+       "vi": "Nếu anh tránh cám dỗ, việc bỏ thuốc sẽ dễ hơn."
+      },
+      {
+       "k": "s",
+       "en": "What would happen if you reduced your salt intake?",
+       "vi": "Điều gì sẽ xảy ra nếu anh giảm lượng muối ăn vào?"
+      },
+      {
+       "k": "s",
+       "en": "If she knew the benefits of exercise, she would start today.",
+       "vi": "Nếu cô ấy biết lợi ích của việc tập thể dục, cô ấy sẽ bắt đầu ngay hôm nay."
       }
      ]
     },
@@ -4873,6 +8631,205 @@
        "a": 1,
        "why": "Told + người + that."
       }
+     ],
+     "bank": [
+      {
+       "q": "\"I am tired,\" she said. → She said that she ___ tired.",
+       "o": [
+        "is",
+        "has been",
+        "was"
+       ],
+       "a": 2,
+       "hint": "Lùi thì.",
+       "why": "Hiện tại đơn lùi thành quá khứ đơn."
+      },
+      {
+       "q": "\"I will call you,\" he said. → He said that he ___ call me.",
+       "o": [
+        "will",
+        "would",
+        "did"
+       ],
+       "a": 1,
+       "hint": "Lùi thì của will.",
+       "why": "Will → would."
+      },
+      {
+       "q": "She asked me ___ I wanted a coffee.",
+       "o": [
+        "that",
+        "what",
+        "if"
+       ],
+       "a": 2,
+       "hint": "Câu hỏi Có/Không tường thuật.",
+       "why": "If hoặc whether."
+      },
+      {
+       "q": "He told me ___ the door.",
+       "o": [
+        "to close",
+        "close",
+        "closing"
+       ],
+       "a": 0,
+       "hint": "Told + người + to V.",
+       "why": "Told sb to + V."
+      },
+      {
+       "q": "The doctor advised him ___ more water.",
+       "o": [
+        "drink",
+        "to drink",
+        "drinking"
+       ],
+       "a": 1,
+       "hint": "Advise + người + to V.",
+       "why": "Advised sb to + V."
+      },
+      {
+       "q": "I am writing ___ ask about the schedule.",
+       "o": [
+        "for",
+        "that",
+        "to"
+       ],
+       "a": 2,
+       "hint": "Cụm mở đầu thư.",
+       "why": "I am writing to + V."
+      },
+      {
+       "q": "I look forward ___ you soon.",
+       "o": [
+        "to seeing",
+        "to see",
+        "for seeing"
+       ],
+       "a": 0,
+       "hint": "Look forward to + V-ing.",
+       "why": "Look forward to + V-ing."
+      },
+      {
+       "q": "Chọn câu đúng.",
+       "o": [
+        "She asked where did I work.",
+        "She asked where I do work.",
+        "She asked where I worked."
+       ],
+       "a": 2,
+       "hint": "Trật tự khẳng định, lùi thì.",
+       "why": "Where + chủ ngữ + động từ lùi thì."
+      },
+      {
+       "q": "\"Do not touch the wound,\" the nurse said. → The nurse told me ___ the wound.",
+       "o": [
+        "don't touch",
+        "not to touch",
+        "not touch"
+       ],
+       "a": 1,
+       "hint": "Told + người + not to V.",
+       "why": "Told sb not to + V."
+      },
+      {
+       "q": "Which sentence is the most formal?",
+       "o": [
+        "I would be grateful if you could send me the file.",
+        "Send me the file now!",
+        "Give me the file."
+       ],
+       "a": 0,
+       "hint": "Chọn câu lịch sự trang trọng.",
+       "why": "I would be grateful if you could... là cụm trang trọng."
+      },
+      {
+       "q": "\"We have finished,\" they said. → They said that they ___ finished.",
+       "o": [
+        "would have",
+        "had",
+        "will"
+       ],
+       "a": 1,
+       "hint": "Lùi thì.",
+       "why": "Hiện tại hoàn thành → quá khứ hoàn thành: had finished."
+      },
+      {
+       "q": "\"Did you take the pills?\" → He asked me ___ the pills.",
+       "o": [
+        "if I had taken",
+        "did I take",
+        "if did I take"
+       ],
+       "a": 0,
+       "hint": "Câu hỏi tường thuật.",
+       "why": "If + S + had + quá khứ phân từ."
+      },
+      {
+       "q": "\"I am feeling better,\" he said. → He said that he ___ feeling better.",
+       "a": [
+        "was"
+       ],
+       "hint": "Lùi thì.",
+       "why": "Am → was."
+      },
+      {
+       "q": "\"I can come tomorrow,\" she said. → She said that she ___ come the next day.",
+       "a": [
+        "could"
+       ],
+       "hint": "Lùi thì của can.",
+       "why": "Can → could."
+      },
+      {
+       "q": "\"Take this tablet,\" the doctor said to me. → The doctor told me ___ this tablet.",
+       "a": [
+        "to take"
+       ],
+       "hint": "Told + người + to V.",
+       "why": "Told sb to + V."
+      },
+      {
+       "q": "\"Where is the lab?\" she asked. → She asked where the lab ___.",
+       "a": [
+        "was"
+       ],
+       "hint": "Lùi thì.",
+       "why": "Is → was."
+      },
+      {
+       "q": "Điền: I am writing ___ confirm your appointment.",
+       "a": [
+        "to"
+       ],
+       "hint": "Cụm mở đầu thư.",
+       "why": "I am writing to + V."
+      },
+      {
+       "q": "Viết đúng dạng: I look forward to (meet) ___ you.",
+       "a": [
+        "meeting"
+       ],
+       "hint": "Look forward to + V-ing.",
+       "why": "Look forward to + V-ing."
+      },
+      {
+       "q": "\"Do you smoke?\" → The doctor asked me ___ I smoked.",
+       "a": [
+        "if",
+        "whether"
+       ],
+       "hint": "Câu hỏi Có/Không.",
+       "why": "If hoặc whether."
+      },
+      {
+       "q": "Điền: He advised me ___ to take the tablets on an empty stomach.",
+       "a": [
+        "not"
+       ],
+       "hint": "Lời khuyên phủ định.",
+       "why": "Advised sb not to + V."
+      }
      ]
     },
     {
@@ -4964,6 +8921,118 @@
        "k": "s",
        "en": "My colleague said that the ward was full, so he couldn't admit anyone else.",
        "vi": "Đồng nghiệp tôi nói rằng khoa đã đầy nên anh ấy không thể nhận thêm ai."
+      },
+      {
+       "k": "w",
+       "en": "complain",
+       "vi": "phàn nàn, kêu",
+       "i": "kəmˈpleɪn",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "deny",
+       "vi": "phủ nhận",
+       "i": "dɪˈnaɪ",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "suggest",
+       "vi": "đề xuất",
+       "i": "səˈdʒest",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "insist",
+       "vi": "khăng khăng",
+       "i": "ɪnˈsɪst",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "announce",
+       "vi": "thông báo",
+       "i": "əˈnaʊns",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "add",
+       "vi": "nói thêm",
+       "i": "æd",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "said that she was",
+       "vi": "nói rằng cô ấy đang"
+      },
+      {
+       "k": "p",
+       "en": "told us that",
+       "vi": "nói với chúng tôi rằng"
+      },
+      {
+       "k": "p",
+       "en": "asked if he could",
+       "vi": "hỏi liệu ông ấy có thể"
+      },
+      {
+       "k": "p",
+       "en": "wanted to know whether",
+       "vi": "muốn biết liệu"
+      },
+      {
+       "k": "p",
+       "en": "had already left",
+       "vi": "đã rời đi rồi"
+      },
+      {
+       "k": "p",
+       "en": "would call back",
+       "vi": "sẽ gọi lại"
+      },
+      {
+       "k": "s",
+       "en": "The patient complained that he had felt breathless for a week.",
+       "vi": "Bệnh nhân kêu là anh ấy bị khó thở một tuần nay."
+      },
+      {
+       "k": "s",
+       "en": "She said that she was waiting for the test results.",
+       "vi": "Cô ấy nói rằng cô ấy đang chờ kết quả xét nghiệm."
+      },
+      {
+       "k": "s",
+       "en": "He denied that he had missed any tablets.",
+       "vi": "Ông ấy phủ nhận việc đã bỏ lỡ viên thuốc nào."
+      },
+      {
+       "k": "s",
+       "en": "My colleague suggested that we should repeat the scan.",
+       "vi": "Đồng nghiệp tôi đề xuất rằng chúng tôi nên chụp lại."
+      },
+      {
+       "k": "s",
+       "en": "The manager told us that the meeting would start at nine.",
+       "vi": "Quản lý nói với chúng tôi rằng cuộc họp sẽ bắt đầu lúc chín giờ."
+      },
+      {
+       "k": "s",
+       "en": "She asked if he could attend the conference in May.",
+       "vi": "Cô ấy hỏi liệu anh ấy có thể dự hội nghị vào tháng Năm không."
+      },
+      {
+       "k": "s",
+       "en": "The nurse announced that the doctor had already left.",
+       "vi": "Điều dưỡng thông báo rằng bác sĩ đã rời đi rồi."
+      },
+      {
+       "k": "s",
+       "en": "He added that he would call back after the ward round.",
+       "vi": "Anh ấy nói thêm là sẽ gọi lại sau khi đi buồng."
       }
      ]
     },
@@ -5056,6 +9125,118 @@
        "k": "s",
        "en": "The patient asked me to explain the results to his wife.",
        "vi": "Bệnh nhân nhờ tôi giải thích kết quả cho vợ ông ấy."
+      },
+      {
+       "k": "w",
+       "en": "warn",
+       "vi": "cảnh báo",
+       "i": "wɔːn",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "encourage",
+       "vi": "khuyến khích",
+       "i": "ɪnˈkʌrɪdʒ",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "order",
+       "vi": "yêu cầu, chỉ định",
+       "i": "ˈɔːdə",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "persuade",
+       "vi": "thuyết phục",
+       "i": "pəˈsweɪd",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "instruct",
+       "vi": "hướng dẫn, chỉ thị",
+       "i": "ɪnˈstrʌkt",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "allow",
+       "vi": "cho phép",
+       "i": "əˈlaʊ",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "warned me not to",
+       "vi": "cảnh báo tôi đừng"
+      },
+      {
+       "k": "p",
+       "en": "encouraged us to",
+       "vi": "khuyến khích chúng tôi"
+      },
+      {
+       "k": "p",
+       "en": "told her to wait",
+       "vi": "bảo cô ấy chờ"
+      },
+      {
+       "k": "p",
+       "en": "asked him not to",
+       "vi": "đề nghị anh ấy đừng"
+      },
+      {
+       "k": "p",
+       "en": "persuaded the patient to",
+       "vi": "thuyết phục bệnh nhân"
+      },
+      {
+       "k": "p",
+       "en": "instructed the team to",
+       "vi": "chỉ thị cho nhóm"
+      },
+      {
+       "k": "s",
+       "en": "The doctor warned him not to lift heavy objects.",
+       "vi": "Bác sĩ cảnh báo ông ấy đừng nhấc vật nặng."
+      },
+      {
+       "k": "s",
+       "en": "My supervisor encouraged me to submit the paper.",
+       "vi": "Người hướng dẫn khuyến khích tôi nộp bài báo."
+      },
+      {
+       "k": "s",
+       "en": "The consultant ordered a repeat blood test for the next day.",
+       "vi": "Bác sĩ chuyên khoa chỉ định xét nghiệm máu lại vào ngày hôm sau."
+      },
+      {
+       "k": "s",
+       "en": "We persuaded the patient to stay in hospital overnight.",
+       "vi": "Chúng tôi thuyết phục bệnh nhân ở lại viện qua đêm."
+      },
+      {
+       "k": "s",
+       "en": "She instructed the team to prepare the cath lab.",
+       "vi": "Cô ấy chỉ thị cho nhóm chuẩn bị phòng can thiệp."
+      },
+      {
+       "k": "s",
+       "en": "The hospital doesn't allow visitors to enter after eight.",
+       "vi": "Bệnh viện không cho khách vào sau tám giờ."
+      },
+      {
+       "k": "s",
+       "en": "He told her to wait outside until the procedure finished.",
+       "vi": "Anh ấy bảo cô ấy chờ bên ngoài đến khi thủ thuật xong."
+      },
+      {
+       "k": "s",
+       "en": "The nurse asked him not to eat anything before the test.",
+       "vi": "Điều dưỡng đề nghị ông ấy đừng ăn gì trước khi làm xét nghiệm."
       }
      ]
     },
@@ -5148,6 +9329,118 @@
        "k": "s",
        "en": "Please let me know if the date is convenient for you.",
        "vi": "Xin cho tôi biết ngày đó có thuận tiện với ông không."
+      },
+      {
+       "k": "w",
+       "en": "enquiry",
+       "vi": "câu hỏi, yêu cầu thông tin",
+       "i": "ɪnˈkwaɪəri",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "appreciate",
+       "vi": "trân trọng, cảm kích",
+       "i": "əˈpriːʃieɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "assistance",
+       "vi": "sự giúp đỡ",
+       "i": "əˈsɪstəns",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "refer",
+       "vi": "chuyển (bệnh nhân), đề cập",
+       "i": "rɪˈfɜː",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "sincerely",
+       "vi": "chân thành",
+       "i": "sɪnˈsɪəli",
+       "p": "trạng từ"
+      },
+      {
+       "k": "w",
+       "en": "attach",
+       "vi": "đính kèm",
+       "i": "əˈtætʃ",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "Dear Dr Brown",
+       "vi": "Kính gửi bác sĩ Brown"
+      },
+      {
+       "k": "p",
+       "en": "Thank you for your prompt reply",
+       "vi": "cảm ơn anh đã trả lời nhanh"
+      },
+      {
+       "k": "p",
+       "en": "I would appreciate your advice",
+       "vi": "tôi rất mong nhận được lời khuyên của anh"
+      },
+      {
+       "k": "p",
+       "en": "Kind regards",
+       "vi": "trân trọng"
+      },
+      {
+       "k": "p",
+       "en": "I am pleased to inform you",
+       "vi": "tôi vui mừng thông báo"
+      },
+      {
+       "k": "p",
+       "en": "Should you require further information",
+       "vi": "nếu anh cần thêm thông tin"
+      },
+      {
+       "k": "s",
+       "en": "Thank you for your prompt reply to my enquiry.",
+       "vi": "Cảm ơn anh đã trả lời nhanh thắc mắc của tôi."
+      },
+      {
+       "k": "s",
+       "en": "I would appreciate your assistance with this case.",
+       "vi": "Tôi rất cảm kích nếu anh hỗ trợ ca này."
+      },
+      {
+       "k": "s",
+       "en": "I am writing to refer a patient with unstable angina.",
+       "vi": "Tôi viết thư này để chuyển một bệnh nhân đau thắt ngực không ổn định."
+      },
+      {
+       "k": "s",
+       "en": "I have attached the discharge summary for your reference.",
+       "vi": "Tôi đã đính kèm tóm tắt ra viện để anh tham khảo."
+      },
+      {
+       "k": "s",
+       "en": "I am pleased to inform you that your abstract has been accepted.",
+       "vi": "Tôi vui mừng thông báo rằng bản tóm tắt của anh đã được chấp nhận."
+      },
+      {
+       "k": "s",
+       "en": "Should you require further information, please do not hesitate to contact me.",
+       "vi": "Nếu anh cần thêm thông tin, xin đừng ngần ngại liên hệ tôi."
+      },
+      {
+       "k": "s",
+       "en": "I would appreciate your advice on the best treatment option.",
+       "vi": "Tôi rất mong nhận được lời khuyên của anh về lựa chọn điều trị tốt nhất."
+      },
+      {
+       "k": "s",
+       "en": "Thank you for your time, and I look forward to your reply.",
+       "vi": "Cảm ơn anh đã dành thời gian, tôi mong nhận được hồi âm."
       }
      ]
     },
