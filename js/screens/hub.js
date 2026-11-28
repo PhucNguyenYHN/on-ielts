@@ -17,7 +17,7 @@ export default async function hub(view, [kind = 'type']) {
   const all = P.lessons.filter(l => l.type === kind);
   const nx = all.find(l => !isDone(s, l));
   const done = all.filter(l => isDone(s, l)).length;
-  const extra = kind === 'words' ? `<a class="btn" href="#/flash">Ôn thẻ đến hạn</a><a class="btn ghost" href="#/vocab">Kho từ</a>` : '';
+  const extra = kind === 'read' ? `<a class="btn" href="#/trans/random">Dịch ngẫu nhiên 10 câu</a><a class="btn ghost" href="#/reader">Đọc báo song ngữ</a>` : kind === 'words' ? `<a class="btn" href="#/flash">Ôn thẻ đến hạn</a><a class="btn ghost" href="#/vocab">Kho từ</a>` : '';
   view.innerHTML = `<div class="aio-hub-head"><p class="eyebrow">${done}/${all.length} bài · Lộ trình ${esc(P.path.level)}</p><h1>${HEAD[kind][0]}.</h1><p>${HEAD[kind][1]}</p>
       <div class="row" style="margin-top:12px">${nx ? `<a class="btn" href="${lessonHref(nx)}">Học tiếp: ${esc(nx.title)} →</a>` : ''}${extra}</div></div>
     ${P.path.chapters.map((c, ci) => {

@@ -31,6 +31,7 @@ export default async function pathScreen(view, [sub, id]) {
         <div class="kpi"><b>${sm.known}/${sm.words}</b><span>Từ đã học, đã biết</span></div>
       </div>
       <p class="meta" style="margin:10px 0 0">⏱ ${DAILY_MINUTES} phút mỗi ngày: còn khoảng <b>${sm.weeks} tuần</b> để xong ${esc(P.path.level)}. Mục tiêu: ${esc(P.path.goal)}.</p>
+      <div class="row" style="margin-top:10px;justify-content:space-between;align-items:center"><span>📝 <b>Bài kiểm tra lên cấp</b> ${s.lvtest?.[P.path.level]?.pass ? '<span class="badge done">Đã đạt</span>' : s.lvtest?.[P.path.level] ? `<span class="badge">${s.lvtest[P.path.level].pct}%</span>` : ''}</span><a class="btn ghost" href="#/lvtest">Làm bài →</a></div>
     </div>
 
     ${P.path.chapters.map((c, ci) => {

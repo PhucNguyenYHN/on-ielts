@@ -50,8 +50,9 @@ export default async function home2(view) {
     ['vocab', '#/hub/words', 'cards', `${sm.words} từ`, 'Từ vựng', 'Học từ mới, ôn khi sắp quên'],
     ['grammar', '#/hub/grammar', 'grammar', `${cnt('grammar')} bài`, 'Ngữ pháp', 'Học từng bước, đủ mọi cấp'],
     ['read', '#/hub/read', 'translate', `${cnt('read')} bài`, 'Đọc & dịch', 'Dịch từng câu, chấm hai tầng'],
+    ['dict', '#/dict', 'book', 'Tra cứu', 'Từ điển', 'Nghĩa, cách đọc và ví dụ'],
     ['video', '#/video', 'video', 'YouTube', 'Video', 'Chép chính tả, nhại giọng, quiz'],
-    ['speak', '#/speak', 'mic', 'Hội thoại', 'Luyện nói', 'Tự giới thiệu, công việc, hội thảo'],
+    ['speak', '#/phon', 'volume', '44 âm', 'Phát âm', 'Khẩu hình, cặp âm dễ nhầm'],
     ['path', '#/path', 'route', `${P.path.level}`, 'Lộ trình', `${P.path.levels[0]} đến ${P.path.levels.at(-1)}, theo từng chương`],
   ];
   const d0 = new Date();

@@ -1,0 +1,25 @@
+.aio .dc-search { display: flex; gap: 8px; margin: 12px 0 18px; }
+.aio .dc-search .aio-in { flex: 1; min-width: 0; }
+.aio .dc-sec { margin: 18px 0 8px; font-weight: 800; }
+.aio .dc-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.aio .dc-chip { display: inline-block; padding: 6px 12px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); box-shadow: 0 2px 0 var(--edge); color: var(--ink); text-decoration: none; font-weight: 600; font-size: 14px; }
+.aio .dc-chip:hover { background: var(--sec); }
+.aio .dc-quick { display: flex; gap: 6px; margin-left: auto; }
+.aio .dc-quick .aio-in { width: 140px; min-height: 36px; padding: 4px 10px; }
+.aio .dc-cols { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 14px; }
+@media (min-width: 900px) { .aio .dc-cols { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; } }
+.aio .dc-card { background: var(--card); border: 1px solid var(--line); box-shadow: 0 3px 0 var(--edge); border-radius: 16px; padding: 18px; }
+.aio .dc-gap { height: 14px; }
+.aio .dc-word { font-size: 38px; font-weight: 900; line-height: 1.1; margin: 0 0 8px; word-break: break-word; }
+.aio .dc-pos { display: inline-block; padding: 3px 10px; border-radius: 999px; background: var(--sec); color: var(--sec-i); border: 1px solid var(--sec-e); font-size: 13px; font-weight: 700; margin: 0 6px 6px 0; }
+.aio .dc-ipa { display: flex; flex-wrap: wrap; gap: 16px; margin: 8px 0 14px; }
+.aio .dc-ipa > span { display: inline-flex; align-items: center; gap: 6px; }
+.aio .dc-ipa b { font-size: 12px; color: var(--muted); }
+.aio .dc-meaning { margin-top: 16px; padding-top: 12px; border-top: 1px dashed var(--line); }
+.aio .dc-def { margin: 10px 0; display: grid; grid-template-columns: 26px 1fr; gap: 8px; }
+.aio .dc-n { width: 24px; height: 24px; border-radius: 50%; background: var(--sec); color: var(--sec-i); font-size: 13px; font-weight: 800; display: grid; place-items: center; }
+.aio .dc-vi { color: var(--sec-i); font-weight: 600; margin-top: 2px; }
+.aio .dc-vi:empty { display: none; }
+.aio .dc-ex { margin-top: 6px; color: var(--muted); font-style: italic; }
+.aio .dc-actions { margin-top: 16px; }
+.aio .dc-empty { text-align: center; padding: 28px 12px; }

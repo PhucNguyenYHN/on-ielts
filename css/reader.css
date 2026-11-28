@@ -1,0 +1,20 @@
+/* Đọc báo song ngữ (js/screens/reader.js) */
+.aio .rd-new { display: grid; gap: 8px; margin: 14px 0; }
+.aio .rd-new .row { align-items: center; gap: 8px; }
+.aio .rd-new .row .aio-in { flex: 1; }
+.aio .rd-new textarea { width: 100%; min-height: 150px; resize: vertical; }
+.aio .rd-h { margin: 20px 0 10px; }
+.aio .rd-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.aio .rd-card { display: grid; gap: 6px; text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 3px 0 var(--edge); padding: 14px; }
+.aio .rd-card:hover { border-color: var(--sec-e); }
+.aio .rd-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 16px; align-items: start; margin-top: 14px; }
+.aio .rd-main { padding: 18px 20px; font-size: 1.06rem; line-height: 1.75; }
+.aio .rd-para { margin: 0 0 1.1em; }
+.aio .rd-s { cursor: pointer; border-radius: 6px; padding: 1px 2px; }
+.aio .rd-s:hover .rd-en { background: var(--sec); }
+.aio .rd-s.seen .rd-en { color: var(--muted); }
+.aio .rd-s.open .rd-en { background: var(--sec); color: var(--sec-i); }
+.aio .rd-vi { display: block; margin: 4px 0 8px 12px; padding: 6px 10px; border-left: 3px solid var(--sec-e); background: var(--card-2); border-radius: 0 10px 10px 0; font-size: .95rem; color: var(--ink); }
+.aio .rd-sw { display: flex; align-items: center; gap: 8px; margin-top: 12px; font-size: .92rem; cursor: pointer; }
+.aio .rd-del { margin-top: 14px; padding-top: 10px; border-top: 1px dashed var(--line); }
+@media (max-width: 820px) { .aio .rd-wrap { grid-template-columns: 1fr; } }

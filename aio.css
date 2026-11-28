@@ -213,3 +213,13 @@ body.aio[data-sec="test"] { --sec: var(--s-test); --sec-e: var(--e-test); --sec-
 .aio a.card.aio-xp { display: flex !important; flex-direction: row; align-items: center; gap: 14px; padding: 12px 16px; }
 .aio .aio-xp .aio-lv { width: 64px; flex: none; }
 .aio .aio-xp .bar { margin: 6px 0 4px; }
+body.aio[data-sec="dict"] { --sec: var(--s-dict); --sec-e: var(--e-dict); --sec-i: var(--i-dict); }
+.aio [data-skill="dict"] { --c: var(--i-dict); --cs: var(--s-dict); --ce: var(--e-dict); }
+.aio .aio-lvpick { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin: 10px 0; }
+.aio .aio-lvpick button { text-align: left; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px; box-shadow: 0 2px 0 var(--edge); cursor: pointer; }
+.aio .aio-lvpick button b { display: block; font-size: 1.2rem; }
+.aio .aio-lvpick button span { font-weight: 700; font-size: .85rem; }
+.aio .aio-lvpick button small { display: block; color: var(--muted); font-size: .75rem; margin-top: 4px; }
+.aio .aio-lvpick button.on { background: var(--sec); border-color: var(--sec-i); }
+.aio [data-goals] .btn.on { background: var(--sec); border-color: var(--sec-i); }
+@media (min-width: 1100px) { .aio .aio-secs { grid-template-columns: repeat(8, 1fr); } .aio .aio-sec { min-height: 140px; } }

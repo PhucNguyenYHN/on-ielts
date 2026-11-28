@@ -1,8 +1,11 @@
 // Lộ trình kiểu AIO (hồ sơ có CONFIG.aio): cấp → chương → bài (gõ câu hoặc nhóm từ).
 // Tiến độ lưu trong state.path: mã bài -> { done, acc (% đúng lần đầu), ts, n (số lần làm) }.
 import { loadContent } from './util.js';
+import * as store from './store.js';
 
-export const DAILY_MINUTES = 30;
+// Phút học mỗi ngày: người học chọn trong Cài đặt (state.prefs.dailyMin), mặc định 30
+export let DAILY_MINUTES = store.get().prefs?.dailyMin || 30;
+export function setDailyMinutes(n) { DAILY_MINUTES = n; store.update(s => { s.prefs.dailyMin = n; }); }
 
 // Dạng bài: tên hiển thị, màu (data-skill), đường dẫn
 export const KINDS = {
@@ -25,6 +28,8 @@ export async function loadPath() {
   // Kho từ chung: từ của lộ trình bổ sung phiên âm, nghĩa, ví dụ cho từ trùng trong vocab.json
   const byW = Object.fromEntries(vocab.map(v => [v.w, v]));
   for (const [w, v] of Object.entries(path.words || {})) byW[w] = { ...(byW[w] || {}), ...v, t: byW[w]?.t || 'Lộ trình' };
+  // Từ người học tự lưu từ Từ điển
+  for (const [w, v] of Object.entries(store.get().mywords || {})) byW[w] ||= v;
   const lessons = path.chapters.flatMap((c, ci) => c.lessons.map((l, li) => ({ ...l, chapter: c, ci, li })));
   return { path, lessons, byW, lessonOf: id => lessons.find(l => l.id === id) };
 }

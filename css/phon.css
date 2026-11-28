@@ -1,0 +1,41 @@
+/* Phát âm (#/phon). Cần nạp sau aio.css. */
+.aio .phon-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 10px; margin-bottom: 18px; }
+.aio .phon-cell { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 6px; text-decoration: none; color: var(--ink);
+  background: var(--card); border: 1px solid var(--line); box-shadow: 0 3px 0 var(--edge); border-radius: 16px; }
+.aio .phon-cell:hover { border-color: var(--sec-i); }
+.aio .phon-cell.done { background: var(--sec); border-color: var(--sec-e); }
+.aio .phon-sym { font-size: 2rem; line-height: 1.2; color: var(--sec-i); font-weight: 700; }
+.aio .phon-key { font-weight: 600; }
+.aio .phon-acc button { padding: 8px 14px; }
+
+.aio .phon-cols { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+@media (max-width: 800px) { .aio .phon-cols { grid-template-columns: 1fr; } }
+.aio .phon-hero { text-align: center; }
+.aio .phon-huge { font-size: 5.5rem; line-height: 1.1; font-weight: 700; color: var(--sec-i); background: var(--sec); border-radius: 18px; padding: 8px 0; margin-bottom: 10px; }
+.aio .phon-keyline { display: flex; justify-content: center; align-items: center; gap: 8px; font-size: 1.4rem; margin-bottom: 4px; }
+.aio .phon-hero .aio-chips { justify-content: center; }
+.aio .phon-pair { display: flex; align-items: center; gap: 12px; padding: 6px 0; border-bottom: 1px dashed var(--line); }
+.aio .phon-pair:last-child { border-bottom: 0; }
+.aio .phon-pair span { flex: 1; font-weight: 600; }
+.aio .phon-pair em { font-style: normal; font-size: .8rem; }
+.aio .phon-vn { background: #fff7e0; border: 1px solid #f0d78a; box-shadow: 0 3px 0 #ecd58f; border-radius: 14px; padding: 12px 16px; margin: 12px 0; }
+.aio .phon-vn p { margin: 4px 0 0; }
+
+.aio .phon-part { display: block; text-decoration: none; color: var(--ink); margin-bottom: 12px; }
+.aio .phon-part:hover { border-color: var(--sec-i); }
+.aio .phon-part.done { border-color: var(--sec-e); background: var(--sec); }
+.aio .phon-sq { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 6px; }
+.aio .phon-sq i { width: 18px; height: 18px; border-radius: 5px; border: 1px solid var(--line); background: var(--card-2); }
+.aio .phon-sq i.on { background: var(--sec-i); border-color: var(--sec-i); }
+
+.aio .phon-quiz { max-width: 640px; margin: 0 auto; text-align: center; }
+.aio .phon-q-actions { justify-content: center; margin: 12px 0; flex-wrap: wrap; }
+.aio .phon-opts { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin: 12px 0; }
+.aio .phon-opts button { min-width: 140px; padding: 14px 18px; font-size: 1.2rem; font-weight: 600; cursor: pointer; }
+.aio .phon-opts button.ok { background: #dff5e1; border-color: #4caf50; }
+.aio .phon-opts button.bad { background: #fde3e1; border-color: #e5534b; }
+.aio .phon-ans { min-height: 1.6em; margin: 8px 0; }
+.aio .phon-target { font-size: 1.7rem; font-weight: 700; margin: 10px 0; line-height: 1.4; }
+.aio .phon-result { max-width: 520px; margin: 0 auto; text-align: center; }
+.aio .phon-result .row { justify-content: center; }
+.aio .phon-quiz [data-mic].on { background: #e5534b; border-color: #e5534b; color: #fff; }

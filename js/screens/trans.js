@@ -3,7 +3,7 @@
 // Tầng 2 (khi bấm "Bản dịch của tôi cũng đúng!"): gửi máy chủ; có Gemini thì chấm ngay, không thì routine tối chấm.
 // Câu chờ chấm lưu ở state.trq = [{ id, lesson, vi, given, ts, res? }].
 import * as store from '../store.js';
-import { esc } from '../util.js';
+import { esc, shuffle } from '../util.js';
 import { say, stop } from '../tts.js';
 import { confetti } from '../fx.js';
 import { loadPath, saveLesson, nextLessons, lessonHref } from '../path.js';
@@ -35,9 +35,17 @@ export function match(given, refs) {
   return best;
 }
 
+// Vòng ngẫu nhiên: 10 câu trộn từ mọi bài 'read'
+function randomLesson(P) {
+  const items = shuffle(P.lessons.filter(x => x.type === 'read').flatMap(x => x.items || [])).slice(0, 10);
+  return { id: 'random', type: 'read', title: 'Ngẫu nhiên', chapter: { title: 'Ngẫu nhiên' }, items };
+}
+
 export default async function trans(view, [id]) {
   const P = await loadPath();
-  const l = P.lessonOf(id);
+  const isRand = id === 'random';
+  const l = isRand ? randomLesson(P) : P.lessonOf(id);
+  if (isRand && !l.items.length) { view.innerHTML = '<a class="btn ghost" href="#/hub/read">← Đọc & dịch</a><p>Chưa có câu nào để luyện.</p>'; return; }
   if (!l || l.type !== 'read') { view.innerHTML = '<a class="btn ghost" href="#/hub/read">← Đọc & dịch</a><p>Không tìm thấy bài.</p>'; return; }
   const lang = () => store.get().prefs?.accent || 'en-GB';
   let i = 0, hints = 0, solved = false, did = 0, right = 0, run = 0, bestRun = 0;
@@ -64,7 +72,7 @@ export default async function trans(view, [id]) {
     const it = l.items[i];
     hints = 0; solved = false;
     view.innerHTML = `<div class="aio-top"><a class="btn ghost" href="#/hub/read">← Đọc & dịch</a>
-        <div class="aio-title"><span class="muted small">Luyện dịch từng câu · ${esc(l.chapter.title)}</span><b>${esc(l.title)}</b></div>
+        <div class="aio-title"><span class="muted small">Luyện dịch từng câu ${isRand ? '/' : '·'} ${esc(l.chapter.title)}</span><b>${esc(l.title)}</b></div>
         <span class="badge">Câu ${i + 1}/${l.items.length}</span></div>
       <div class="aio-trans"><div>
         <div class="aio-src"><span class="muted small">⇄ Dịch sang tiếng Anh</span><p>${esc(it.vi)}</p></div>
@@ -178,13 +186,13 @@ export default async function trans(view, [id]) {
 
   function finish() {
     const acc = did ? Math.round(right / did * 100) : 0;
-    saveLesson(store, l.id, acc);
+    if (!isRand) saveLesson(store, l.id, acc);
     addXP(store, 5);
-    const [nx] = nextLessons(store.get(), P.lessons);
+    const [nx] = isRand ? [] : nextLessons(store.get(), P.lessons);
     view.innerHTML = `<div class="card result-big"><h2>Xong bài dịch</h2><p class="meta">${esc(l.title)}</p>
       <div class="kpis"><div class="kpi"><b>${right}/${did}</b><span>Câu đúng</span></div><div class="kpi"><b>${bestRun}</b><span>Đúng liền dài nhất</span></div><div class="kpi"><b>${log.filter(x => x.ok === null).length}</b><span>Chờ AI chấm</span></div></div>
-      <div class="row" style="justify-content:center;margin-top:12px">${nx ? `<a class="btn" href="${lessonHref(nx)}">Bài tiếp: ${esc(nx.title)} →</a>` : ''}<a class="btn ghost" href="#/trans/${l.id}" data-again>Làm lại</a><a class="btn ghost" href="#/hub/read">Đọc & dịch</a></div></div>`;
-    view.querySelector('[data-again]').onclick = e => { e.preventDefault(); i = 0; did = right = run = 0; log.length = 0; show(); };
+      <div class="row" style="justify-content:center;margin-top:12px">${nx ? `<a class="btn" href="${lessonHref(nx)}">Bài tiếp: ${esc(nx.title)} →</a>` : ''}<a class="btn ghost" href="#/trans/${l.id}" data-again>${isRand ? 'Vòng mới' : 'Làm lại'}</a><a class="btn ghost" href="#/hub/read">Đọc & dịch</a></div></div>`;
+    view.querySelector('[data-again]').onclick = e => { e.preventDefault(); if (isRand) l.items = randomLesson(P).items; i = 0; did = right = run = 0; log.length = 0; show(); };
     if (acc >= 80) confetti(60);
   }
 
