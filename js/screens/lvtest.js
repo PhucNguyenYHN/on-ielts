@@ -5,7 +5,7 @@ import * as store from '../store.js';
 import { esc, shuffle } from '../util.js';
 import { say, stop } from '../tts.js';
 import { confetti } from '../fx.js';
-import { loadPath } from '../path.js';
+import { loadPath, setLevel } from '../path.js';
 import { addXP } from '../xp.js';
 import { match } from './trans.js';
 
@@ -79,12 +79,13 @@ export default async function lvtest(view) {
     const pct = Math.round(right / Q.length * 100), pass = pct >= 80;
     store.update(s => { (s.lvtest ||= {})[lvl] = { pct: Math.max(pct, s.lvtest[lvl]?.pct || 0), ts: Date.now(), pass: pass || !!s.lvtest[lvl]?.pass }; });
     if (pass) addXP(store, 50);
-    const next = P.path.levels[P.path.levels.indexOf(lvl) + 1];
+    const next = P.path.levels.includes(lvl) ? P.path.levels[P.path.levels.indexOf(lvl) + 1] : null;
     view.innerHTML = `<div class="card result-big"><h2>${pass ? `Đạt cấp ${esc(lvl)} 🎉` : 'Chưa đạt lần này'}</h2><p class="meta">${right}/${Q.length} câu đúng · ${pct}%</p>
       <div class="kpis">${Object.entries(by).map(([k, [a, b]]) => `<div class="kpi"><b>${a}/${b}</b><span>${esc(k)}</span></div>`).join('')}</div>
-      <p class="meta">${pass ? (next ? `Anh có thể chuyển trình độ sang ${esc(next)} trong Cài đặt. Lộ trình ${esc(next)} sẽ được bổ sung dần.` : '') : 'Ôn lại phần có điểm thấp rồi làm lại. Cần từ 80%.'}</p>
-      <div class="row" style="justify-content:center;margin-top:10px"><a class="btn" href="#/path">Về Lộ trình</a>${pass ? '<a class="btn ghost" href="#/settings">Cài đặt trình độ</a>' : '<a class="btn ghost" href="#/lvtest" data-again>Làm lại</a>'}</div></div>`;
+      <p class="meta">${pass ? (next ? `Anh có thể chuyển sang lộ trình ${esc(next)}.` : '') : 'Ôn lại phần có điểm thấp rồi làm lại. Cần từ 80%.'}</p>
+      <div class="row" style="justify-content:center;margin-top:10px"><a class="btn" href="#/path">Về Lộ trình</a>${pass && next && P.levels.includes(next) ? `<a class="btn ghost" href="#/path" data-up="${next}">Học lộ trình ${next} →</a>` : pass ? '<a class="btn ghost" href="#/settings">Cài đặt trình độ</a>' : '<a class="btn ghost" href="#/lvtest" data-again>Làm lại</a>'}</div></div>`;
     view.querySelector('[data-again]')?.addEventListener('click', e => { e.preventDefault(); location.reload(); });
+    view.querySelector('[data-up]')?.addEventListener('click', e => setLevel(e.currentTarget.dataset.up));
     if (pass) confetti(120);
   }
 

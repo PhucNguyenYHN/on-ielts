@@ -1,0 +1,4536 @@
+{
+ "level": "TMCT",
+ "levels": [
+  "A1",
+  "A2",
+  "B1",
+  "B2"
+ ],
+ "goal": "Thuật ngữ tim mạch can thiệp: giải phẫu, dụng cụ, PCI, sinh lý, thuốc, biến chứng, STEMI, cấu trúc, nói với bệnh nhân",
+ "chapters": [
+  {
+   "id": "cv1",
+   "title": "Giải phẫu động mạch vành",
+   "note": "thân chung, LAD, nhánh chéo, LCx, nhánh bờ tù, RCA, PDA, ưu thế, đoạn gần/giữa/xa, bàng hệ, nhánh vách",
+   "lessons": [
+    {
+     "id": "cv1-w",
+     "type": "words",
+     "title": "Từ: các động mạch vành",
+     "words": [
+      "left main coronary artery",
+      "left anterior descending artery",
+      "diagonal branch",
+      "left circumflex artery",
+      "obtuse marginal branch",
+      "right coronary artery",
+      "posterior descending artery",
+      "coronary dominance",
+      "ostium",
+      "collateral circulation",
+      "septal branch"
+     ]
+    },
+    {
+     "id": "cv1-t1",
+     "type": "type",
+     "title": "Thuật ngữ: tên mạch và các đoạn",
+     "items": [
+      {
+       "k": "w",
+       "en": "artery",
+       "vi": "động mạch",
+       "i": "ˈɑːtəri",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "branch",
+       "vi": "nhánh",
+       "i": "brɑːntʃ",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "segment",
+       "vi": "đoạn (mạch)",
+       "i": "ˈseɡmənt",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "proximal",
+       "vi": "gần (đoạn gần)",
+       "i": "ˈprɒksɪml",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "distal",
+       "vi": "xa (đoạn xa)",
+       "i": "ˈdɪstl",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "bifurcation",
+       "vi": "chỗ chia đôi",
+       "i": "ˌbaɪfɜːˈkeɪʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "supply",
+       "vi": "cấp máu cho",
+       "i": "səˈplaɪ",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "the proximal segment",
+       "vi": "đoạn gần"
+      },
+      {
+       "k": "p",
+       "en": "the mid segment",
+       "vi": "đoạn giữa"
+      },
+      {
+       "k": "p",
+       "en": "the distal segment",
+       "vi": "đoạn xa"
+      },
+      {
+       "k": "p",
+       "en": "arise from the aorta",
+       "vi": "xuất phát từ động mạch chủ"
+      },
+      {
+       "k": "p",
+       "en": "a dominant right coronary artery",
+       "vi": "động mạch vành phải ưu thế"
+      },
+      {
+       "k": "s",
+       "en": "The LAD supplies the front wall of the heart.",
+       "vi": "Động mạch liên thất trước cấp máu cho thành trước của tim."
+      },
+      {
+       "k": "s",
+       "en": "The left main divides into the LAD and the circumflex.",
+       "vi": "Thân chung chia thành động mạch liên thất trước và động mạch mũ."
+      },
+      {
+       "k": "s",
+       "en": "The RCA arises from the right coronary cusp.",
+       "vi": "Động mạch vành phải xuất phát từ xoang vành phải."
+      }
+     ]
+    },
+    {
+     "id": "cv1-t2",
+     "type": "type",
+     "title": "Nói về giải phẫu trong phòng can thiệp",
+     "items": [
+      {
+       "k": "w",
+       "en": "ostial",
+       "vi": "thuộc lỗ xuất phát",
+       "i": "ˈɒstiəl",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "dominant",
+       "vi": "ưu thế",
+       "i": "ˈdɒmɪnənt",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "myocardium",
+       "vi": "cơ tim",
+       "i": "ˌmaɪəʊˈkɑːdiəm",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a right-dominant system",
+       "vi": "hệ ưu thế phải"
+      },
+      {
+       "k": "p",
+       "en": "a large first diagonal",
+       "vi": "nhánh chéo thứ nhất lớn"
+      },
+      {
+       "k": "p",
+       "en": "the mid LAD",
+       "vi": "đoạn giữa LAD"
+      },
+      {
+       "k": "p",
+       "en": "collateral flow from the RCA",
+       "vi": "dòng bàng hệ từ động mạch vành phải"
+      },
+      {
+       "k": "s",
+       "en": "Is this a right-dominant or left-dominant system?",
+       "vi": "Đây là hệ ưu thế phải hay ưu thế trái?"
+      },
+      {
+       "k": "s",
+       "en": "The ostium of the RCA looks normal.",
+       "vi": "Lỗ xuất phát của động mạch vành phải nhìn bình thường."
+      },
+      {
+       "k": "s",
+       "en": "There is an ostial stenosis in the circumflex.",
+       "vi": "Có hẹp ở lỗ xuất phát của động mạch mũ."
+      },
+      {
+       "k": "s",
+       "en": "The first septal branch is small.",
+       "vi": "Nhánh vách thứ nhất nhỏ."
+      },
+      {
+       "k": "s",
+       "en": "The distal RCA fills through collaterals from the left side.",
+       "vi": "Đoạn xa động mạch vành phải được lấp đầy qua bàng hệ từ bên trái."
+      },
+      {
+       "k": "s",
+       "en": "The LAD wraps around the apex.",
+       "vi": "Động mạch liên thất trước vòng quanh mỏm tim."
+      },
+      {
+       "k": "s",
+       "en": "Where does the PDA come from?",
+       "vi": "Động mạch liên thất sau xuất phát từ đâu?"
+      },
+      {
+       "k": "s",
+       "en": "The obtuse marginal supplies the lateral wall.",
+       "vi": "Nhánh bờ tù cấp máu cho thành bên."
+      }
+     ]
+    },
+    {
+     "id": "cv1-r",
+     "type": "read",
+     "title": "Dịch: mô tả giải phẫu mạch vành",
+     "text": "Anh mô tả giải phẫu mạch vành của một bệnh nhân cho đồng nghiệp nước ngoài.",
+     "items": [
+      {
+       "vi": "Thân chung chia thành động mạch liên thất trước và động mạch mũ.",
+       "en": [
+        "The left main divides into the LAD and the circumflex.",
+        "The left main divides into the LAD and the LCx.",
+        "The left main artery divides into the LAD and the circumflex.",
+        "The left main splits into the LAD and the circumflex.",
+        "The left main coronary artery divides into the left anterior descending and the circumflex."
+       ],
+       "keys": [
+        [
+         "left main",
+         "thân chung"
+        ],
+        [
+         "divide into",
+         "chia thành"
+        ],
+        [
+         "circumflex / LCx",
+         "động mạch mũ"
+        ]
+       ],
+       "frame": "The left main divides into the … and the …"
+      },
+      {
+       "vi": "Bệnh nhân này có động mạch vành phải ưu thế.",
+       "en": [
+        "This patient has a dominant right coronary artery.",
+        "This patient has a dominant RCA.",
+        "The RCA is dominant in this patient.",
+        "This patient is right dominant.",
+        "This patient has a right-dominant system."
+       ],
+       "keys": [
+        [
+         "dominant",
+         "ưu thế"
+        ],
+        [
+         "right coronary artery / RCA",
+         "động mạch vành phải"
+        ]
+       ],
+       "frame": "This patient has a dominant …"
+      },
+      {
+       "vi": "Nhánh chéo thứ nhất xuất phát từ đoạn gần của LAD.",
+       "en": [
+        "The first diagonal arises from the proximal LAD.",
+        "The first diagonal branch arises from the proximal LAD.",
+        "The first diagonal originates from the proximal LAD.",
+        "The first diagonal comes off the proximal LAD.",
+        "The first diagonal arises from the proximal left anterior descending artery."
+       ],
+       "keys": [
+        [
+         "diagonal",
+         "nhánh chéo"
+        ],
+        [
+         "arise from",
+         "xuất phát từ"
+        ],
+        [
+         "proximal",
+         "đoạn gần"
+        ]
+       ],
+       "frame": "The first … arises from the … LAD."
+      },
+      {
+       "vi": "Nhánh bờ tù xuất phát từ đoạn giữa của động mạch mũ.",
+       "en": [
+        "The obtuse marginal arises from the mid circumflex.",
+        "The obtuse marginal arises from the mid LCx.",
+        "The obtuse marginal branch arises from the mid circumflex.",
+        "The OM arises from the mid circumflex.",
+        "The obtuse marginal comes off the mid circumflex."
+       ],
+       "keys": [
+        [
+         "obtuse marginal",
+         "nhánh bờ tù"
+        ],
+        [
+         "mid",
+         "giữa"
+        ]
+       ],
+       "frame": "The … arises from the mid …"
+      },
+      {
+       "vi": "Động mạch liên thất sau xuất phát từ động mạch vành phải.",
+       "en": [
+        "The posterior descending artery arises from the RCA.",
+        "The PDA arises from the RCA.",
+        "The posterior descending artery arises from the right coronary artery.",
+        "The PDA comes off the RCA.",
+        "The PDA originates from the RCA."
+       ],
+       "keys": [
+        [
+         "posterior descending artery / PDA",
+         "động mạch liên thất sau"
+        ],
+        [
+         "arise from",
+         "xuất phát từ"
+        ]
+       ],
+       "frame": "The PDA arises from the …"
+      },
+      {
+       "vi": "Có tuần hoàn bàng hệ từ động mạch vành phải đến LAD.",
+       "en": [
+        "There is collateral circulation from the RCA to the LAD.",
+        "There is collateral flow from the RCA to the LAD.",
+        "There are collaterals from the RCA to the LAD.",
+        "Collateral circulation goes from the RCA to the LAD."
+       ],
+       "keys": [
+        [
+         "collateral circulation",
+         "tuần hoàn bàng hệ"
+        ],
+        [
+         "from … to …",
+         "từ … đến …"
+        ]
+       ],
+       "frame": "There is collateral circulation from the … to the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cv2",
+   "title": "Phòng can thiệp và dụng cụ",
+   "note": "cath lab, đường vào quay/đùi, sheath, guiding, guidewire, bóng, stent, bơm áp lực, thuốc cản quang, cầm máu",
+   "lessons": [
+    {
+     "id": "cv2-w",
+     "type": "words",
+     "title": "Từ: phòng can thiệp và dụng cụ",
+     "words": [
+      "cath lab",
+      "radial access",
+      "femoral access",
+      "sheath",
+      "guiding catheter",
+      "guidewire",
+      "balloon",
+      "drug-eluting stent",
+      "inflation device",
+      "contrast medium",
+      "fluoroscopy",
+      "closure device"
+     ]
+    },
+    {
+     "id": "cv2-t1",
+     "type": "type",
+     "title": "Thuật ngữ: dụng cụ và đường vào",
+     "items": [
+      {
+       "k": "w",
+       "en": "catheter",
+       "vi": "ống thông",
+       "i": "ˈkæθɪtə",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "puncture",
+       "vi": "chọc (mạch); chỗ chọc",
+       "i": "ˈpʌŋktʃə",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "haemostasis",
+       "vi": "cầm máu",
+       "i": "ˌhiːməʊˈsteɪsɪs",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "radiation",
+       "vi": "tia xạ, bức xạ",
+       "i": "ˌreɪdiˈeɪʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "heparin",
+       "vi": "heparin",
+       "i": "ˈhepərɪn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "deploy",
+       "vi": "nong và bung (stent)",
+       "i": "dɪˈplɔɪ",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "inflate",
+       "vi": "bơm căng",
+       "i": "ɪnˈfleɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "a TR band",
+       "vi": "băng ép động mạch quay (TR band)"
+      },
+      {
+       "k": "p",
+       "en": "a 6 French sheath",
+       "vi": "sheath cỡ 6F"
+      },
+      {
+       "k": "p",
+       "en": "radial artery spasm",
+       "vi": "co thắt động mạch quay"
+      },
+      {
+       "k": "p",
+       "en": "cross the lesion with a wire",
+       "vi": "đưa dây dẫn qua tổn thương"
+      },
+      {
+       "k": "p",
+       "en": "deploy a stent",
+       "vi": "nong và bung stent"
+      },
+      {
+       "k": "s",
+       "en": "We will use the radial artery.",
+       "vi": "Chúng tôi sẽ dùng động mạch quay."
+      },
+      {
+       "k": "s",
+       "en": "The TR band is inflated with air to stop the bleeding.",
+       "vi": "Băng TR band được bơm hơi để cầm máu."
+      },
+      {
+       "k": "s",
+       "en": "Please keep your wrist still.",
+       "vi": "Xin giữ yên cổ tay."
+      }
+     ]
+    },
+    {
+     "id": "cv2-t2",
+     "type": "type",
+     "title": "Nói chuyện trong phòng can thiệp",
+     "items": [
+      {
+       "k": "w",
+       "en": "spasm",
+       "vi": "co thắt",
+       "i": "ˈspæzəm",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "deflate",
+       "vi": "xả hơi, xả bóng",
+       "i": "ˌdiːˈfleɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "withdraw",
+       "vi": "rút ra",
+       "i": "wɪðˈdrɔː",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "flush the sheath",
+       "vi": "bơm rửa sheath"
+      },
+      {
+       "k": "p",
+       "en": "a 0.014 inch wire",
+       "vi": "dây dẫn 0,014 inch"
+      },
+      {
+       "k": "p",
+       "en": "hold the pressure",
+       "vi": "giữ áp lực"
+      },
+      {
+       "k": "p",
+       "en": "a little less contrast",
+       "vi": "bớt thuốc cản quang một chút"
+      },
+      {
+       "k": "s",
+       "en": "Please flush the sheath with saline.",
+       "vi": "Xin bơm rửa sheath bằng nước muối."
+      },
+      {
+       "k": "s",
+       "en": "Can I have a workhorse wire, please?",
+       "vi": "Cho tôi một dây dẫn thông thường, được không?"
+      },
+      {
+       "k": "s",
+       "en": "Give the heparin now, please.",
+       "vi": "Xin tiêm heparin ngay bây giờ."
+      },
+      {
+       "k": "s",
+       "en": "Inflate to twelve atmospheres.",
+       "vi": "Bơm lên mười hai atm."
+      },
+      {
+       "k": "s",
+       "en": "Deflate the balloon slowly.",
+       "vi": "Xả bóng từ từ."
+      },
+      {
+       "k": "s",
+       "en": "Let us use less contrast. His kidneys are not good.",
+       "vi": "Ta dùng ít thuốc cản quang thôi. Thận ông ấy không tốt."
+      },
+      {
+       "k": "s",
+       "en": "You may feel some pressure at your wrist.",
+       "vi": "Bác có thể thấy hơi tức ở cổ tay."
+      },
+      {
+       "k": "s",
+       "en": "We will close the groin with a closure device.",
+       "vi": "Chúng tôi sẽ đóng bẹn bằng dụng cụ đóng mạch."
+      }
+     ]
+    },
+    {
+     "id": "cv2-r",
+     "type": "read",
+     "title": "Dịch: báo cáo một ca can thiệp",
+     "text": "Anh trình bày các bước của một ca can thiệp cho đồng nghiệp nước ngoài.",
+     "items": [
+      {
+       "vi": "Chúng tôi chọc động mạch quay phải.",
+       "en": [
+        "We punctured the right radial artery.",
+        "We accessed the right radial artery.",
+        "We gained access via the right radial artery.",
+        "We obtained access through the right radial artery.",
+        "We punctured the right radial."
+       ],
+       "keys": [
+        [
+         "puncture",
+         "chọc"
+        ],
+        [
+         "radial artery",
+         "động mạch quay"
+        ]
+       ],
+       "frame": "We punctured the right …"
+      },
+      {
+       "vi": "Chúng tôi đưa ống thông can thiệp 6F vào thân chung.",
+       "en": [
+        "We engaged the left main with a 6F guiding catheter.",
+        "We engaged the left main with a 6 French guiding catheter.",
+        "We engaged the left main using a 6F guiding catheter.",
+        "We put a 6F guiding catheter into the left main.",
+        "We placed a 6F guiding catheter in the left main."
+       ],
+       "keys": [
+        [
+         "guiding catheter",
+         "ống thông can thiệp"
+        ],
+        [
+         "engage",
+         "đưa vào (lỗ mạch)"
+        ],
+        [
+         "left main",
+         "thân chung"
+        ]
+       ],
+       "frame": "We engaged the … with a … guiding catheter."
+      },
+      {
+       "vi": "Dây dẫn đã qua được tổn thương.",
+       "en": [
+        "The guidewire crossed the lesion.",
+        "The wire crossed the lesion.",
+        "The guidewire has crossed the lesion.",
+        "The wire has crossed the lesion."
+       ],
+       "keys": [
+        [
+         "guidewire",
+         "dây dẫn"
+        ],
+        [
+         "cross",
+         "đi qua"
+        ],
+        [
+         "lesion",
+         "tổn thương"
+        ]
+       ],
+       "frame": "The … crossed the …"
+      },
+      {
+       "vi": "Chúng tôi nong tổn thương bằng bóng rồi đặt một stent phủ thuốc.",
+       "en": [
+        "We dilated the lesion with a balloon and then implanted a drug-eluting stent.",
+        "We dilated the lesion with a balloon and then deployed a drug-eluting stent.",
+        "We dilated the lesion with a balloon, then deployed a drug-eluting stent.",
+        "We dilated the lesion with a balloon and then placed a drug-eluting stent.",
+        "We dilated the lesion with a balloon and then deployed a DES."
+       ],
+       "keys": [
+        [
+         "dilate",
+         "nong"
+        ],
+        [
+         "balloon",
+         "bóng"
+        ],
+        [
+         "drug-eluting stent",
+         "stent phủ thuốc"
+        ]
+       ],
+       "frame": "We dilated the lesion with a … and then … a …"
+      },
+      {
+       "vi": "Stent được nong với áp lực mười tám atm.",
+       "en": [
+        "The stent was inflated at 18 atm.",
+        "The stent was inflated to 18 atm.",
+        "The stent was deployed at 18 atm.",
+        "The stent was inflated at eighteen atmospheres.",
+        "The stent was deployed at 18 atmospheres."
+       ],
+       "keys": [
+        [
+         "stent",
+         "stent"
+        ],
+        [
+         "inflate / deploy",
+         "nong / bung"
+        ],
+        [
+         "atm",
+         "atm"
+        ]
+       ],
+       "frame": "The stent was inflated at … atm."
+      },
+      {
+       "vi": "Sau thủ thuật, chúng tôi rút sheath và băng ép bằng TR band.",
+       "en": [
+        "After the procedure, we removed the sheath and applied a TR band.",
+        "After the procedure we removed the sheath and applied a TR band.",
+        "After the procedure, we removed the sheath and put on a TR band.",
+        "After the procedure, we took out the sheath and applied a TR band.",
+        "At the end of the procedure, we removed the sheath and applied a TR band."
+       ],
+       "keys": [
+        [
+         "remove the sheath",
+         "rút sheath"
+        ],
+        [
+         "apply a TR band",
+         "băng ép bằng TR band"
+        ]
+       ],
+       "frame": "After the procedure, we removed the … and applied a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cv3",
+   "title": "Chụp mạch vành và mô tả tổn thương",
+   "note": "hẹp, tắc, vôi hóa, huyết khối, dòng chảy TIMI, ngoằn ngoèo, các góc chụp LAO/RAO/cranial/caudal, CTO",
+   "lessons": [
+    {
+     "id": "cv3-w",
+     "type": "words",
+     "title": "Từ: mô tả tổn thương",
+     "words": [
+      "coronary angiography",
+      "stenosis",
+      "occlusion",
+      "lesion",
+      "calcification",
+      "thrombus",
+      "TIMI flow",
+      "tortuosity",
+      "percent diameter stenosis",
+      "chronic total occlusion",
+      "projection"
+     ]
+    },
+    {
+     "id": "cv3-t1",
+     "type": "type",
+     "title": "Thuật ngữ: tổn thương và góc chụp",
+     "items": [
+      {
+       "k": "w",
+       "en": "angiogram",
+       "vi": "phim chụp mạch",
+       "i": "ˈændiəɡræm",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "severe",
+       "vi": "nặng",
+       "i": "sɪˈvɪə",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "significant",
+       "vi": "có ý nghĩa",
+       "i": "sɪɡˈnɪfɪkənt",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "eccentric",
+       "vi": "lệch tâm",
+       "i": "ɪkˈsentrɪk",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "calcified",
+       "vi": "bị vôi hóa",
+       "i": "ˈkælsɪfaɪd",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "cranial",
+       "vi": "hướng đầu",
+       "i": "ˈkreɪniəl",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "caudal",
+       "vi": "hướng chân",
+       "i": "ˈkɔːdl",
+       "p": "tính từ"
+      },
+      {
+       "k": "p",
+       "en": "an LAO cranial view",
+       "vi": "góc chụp chếch trước trái đầu"
+      },
+      {
+       "k": "p",
+       "en": "an RAO caudal view",
+       "vi": "góc chụp chếch trước phải chân"
+      },
+      {
+       "k": "p",
+       "en": "TIMI 3 flow",
+       "vi": "dòng chảy TIMI 3"
+      },
+      {
+       "k": "p",
+       "en": "a 90 percent stenosis",
+       "vi": "hẹp 90%"
+      },
+      {
+       "k": "p",
+       "en": "a tortuous vessel",
+       "vi": "mạch ngoằn ngoèo"
+      },
+      {
+       "k": "s",
+       "en": "The angiogram shows a tight stenosis.",
+       "vi": "Phim chụp mạch cho thấy một chỗ hẹp khít."
+      },
+      {
+       "k": "s",
+       "en": "The vessel is tortuous and calcified.",
+       "vi": "Mạch ngoằn ngoèo và vôi hóa."
+      },
+      {
+       "k": "s",
+       "en": "There is TIMI 2 flow in the distal vessel.",
+       "vi": "Có dòng chảy TIMI 2 ở đoạn xa của mạch."
+      }
+     ]
+    },
+    {
+     "id": "cv3-t2",
+     "type": "type",
+     "title": "Đọc phim và nói về góc chụp",
+     "items": [
+      {
+       "k": "w",
+       "en": "overlap",
+       "vi": "chồng lấp",
+       "i": "ˌəʊvəˈlæp",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "foreshortening",
+       "vi": "co ngắn (do góc chụp)",
+       "i": "fɔːˈʃɔːtnɪŋ",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "filling",
+       "vi": "sự lấp đầy thuốc cản quang",
+       "i": "ˈfɪlɪŋ",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "LAO",
+       "vi": "chếch trước trái"
+      },
+      {
+       "k": "p",
+       "en": "a cranial angulation",
+       "vi": "góc chếch đầu"
+      },
+      {
+       "k": "p",
+       "en": "the culprit lesion",
+       "vi": "tổn thương thủ phạm"
+      },
+      {
+       "k": "p",
+       "en": "a slow filling vessel",
+       "vi": "mạch lấp đầy chậm"
+      },
+      {
+       "k": "s",
+       "en": "Can we get a cranial view, please?",
+       "vi": "Cho tôi một góc chụp hướng đầu, được không?"
+      },
+      {
+       "k": "s",
+       "en": "Can we take an RAO caudal view?",
+       "vi": "Ta chụp góc chếch phải hướng chân nhé?"
+      },
+      {
+       "k": "s",
+       "en": "The vessels overlap in this view.",
+       "vi": "Các mạch chồng lấp nhau ở góc chụp này."
+      },
+      {
+       "k": "s",
+       "en": "There is foreshortening of the LAD here.",
+       "vi": "LAD bị co ngắn ở chỗ này."
+      },
+      {
+       "k": "s",
+       "en": "Is there thrombus in the lesion?",
+       "vi": "Trong tổn thương có huyết khối không?"
+      },
+      {
+       "k": "s",
+       "en": "The lesion is about 80 percent.",
+       "vi": "Tổn thương hẹp khoảng 80%."
+      },
+      {
+       "k": "s",
+       "en": "The flow is TIMI 3 and there is no dissection.",
+       "vi": "Dòng chảy TIMI 3 và không có bóc tách."
+      },
+      {
+       "k": "s",
+       "en": "The stent is well apposed.",
+       "vi": "Stent áp sát thành mạch tốt."
+      }
+     ]
+    },
+    {
+     "id": "cv3-r",
+     "type": "read",
+     "title": "Dịch: đọc kết quả chụp mạch vành",
+     "text": "Anh đọc kết quả chụp mạch vành của một bệnh nhân cho đồng nghiệp nước ngoài.",
+     "items": [
+      {
+       "vi": "Chụp mạch vành cho thấy hẹp nặng ở đoạn gần động mạch liên thất trước.",
+       "en": [
+        "Coronary angiography shows a severe stenosis in the proximal LAD.",
+        "Coronary angiography shows a severe stenosis of the proximal LAD.",
+        "Coronary angiography showed a severe stenosis in the proximal LAD.",
+        "The angiogram shows a severe stenosis in the proximal LAD.",
+        "Angiography shows severe stenosis of the proximal LAD."
+       ],
+       "keys": [
+        [
+         "coronary angiography",
+         "chụp mạch vành"
+        ],
+        [
+         "severe stenosis",
+         "hẹp nặng"
+        ],
+        [
+         "proximal",
+         "đoạn gần"
+        ]
+       ],
+       "frame": "Coronary angiography shows a … stenosis in the …"
+      },
+      {
+       "vi": "Tổn thương vôi hóa nặng.",
+       "en": [
+        "The lesion is heavily calcified.",
+        "The lesion is severely calcified.",
+        "There is heavy calcification of the lesion.",
+        "The lesion has heavy calcification."
+       ],
+       "keys": [
+        [
+         "lesion",
+         "tổn thương"
+        ],
+        [
+         "calcified",
+         "vôi hóa"
+        ]
+       ],
+       "frame": "The lesion is … calcified."
+      },
+      {
+       "vi": "Động mạch vành phải có tắc hoàn toàn mạn tính ở đoạn giữa.",
+       "en": [
+        "The RCA has a chronic total occlusion in the mid segment.",
+        "The RCA has a CTO in the mid segment.",
+        "There is a chronic total occlusion in the mid RCA.",
+        "There is a CTO in the mid RCA.",
+        "The mid RCA has a chronic total occlusion."
+       ],
+       "keys": [
+        [
+         "chronic total occlusion / CTO",
+         "tắc hoàn toàn mạn tính"
+        ],
+        [
+         "mid",
+         "giữa"
+        ]
+       ],
+       "frame": "The RCA has a … in the mid segment."
+      },
+      {
+       "vi": "Sau can thiệp, dòng chảy đạt TIMI 3.",
+       "en": [
+        "After the procedure, there is TIMI 3 flow.",
+        "After PCI, there is TIMI 3 flow.",
+        "After the procedure, the flow is TIMI 3.",
+        "After PCI, the flow is TIMI 3.",
+        "After the procedure, we have TIMI 3 flow.",
+        "After the procedure, TIMI 3 flow was achieved."
+       ],
+       "keys": [
+        [
+         "TIMI 3 flow",
+         "dòng chảy TIMI 3"
+        ],
+        [
+         "after",
+         "sau"
+        ]
+       ],
+       "frame": "After the procedure, there is … flow."
+      },
+      {
+       "vi": "Chúng tôi cần một góc chụp chếch trước trái hướng đầu để thấy rõ chỗ chia đôi.",
+       "en": [
+        "We need an LAO cranial view to see the bifurcation clearly.",
+        "We need an LAO cranial view to see the bifurcation well.",
+        "We need an LAO cranial projection to see the bifurcation clearly.",
+        "We need a LAO cranial view to see the bifurcation clearly."
+       ],
+       "keys": [
+        [
+         "LAO cranial view",
+         "góc chụp chếch trước trái hướng đầu"
+        ],
+        [
+         "bifurcation",
+         "chỗ chia đôi"
+        ]
+       ],
+       "frame": "We need a … view to see the … clearly."
+      },
+      {
+       "vi": "Mạch máu rất ngoằn ngoèo.",
+       "en": [
+        "The vessel is very tortuous.",
+        "The vessel is highly tortuous.",
+        "The artery is very tortuous.",
+        "This vessel is very tortuous.",
+        "The vessel is extremely tortuous."
+       ],
+       "keys": [
+        [
+         "tortuous",
+         "ngoằn ngoèo"
+        ],
+        [
+         "vessel",
+         "mạch máu"
+        ]
+       ],
+       "frame": "The vessel is very …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cv4",
+   "title": "Can thiệp mạch vành qua da (PCI)",
+   "note": "các bước PCI, đặt stent, nong sau, tổn thương chỗ chia nhánh, kết quả cuối",
+   "lessons": [
+    {
+     "id": "cv4-w",
+     "type": "words",
+     "title": "Từ: các bước can thiệp mạch vành",
+     "words": [
+      "percutaneous coronary intervention (PCI)",
+      "predilatation",
+      "stent deployment",
+      "post-dilatation",
+      "drug-eluting stent (DES)",
+      "non-compliant balloon",
+      "bifurcation lesion",
+      "provisional stenting",
+      "kissing balloon",
+      "side branch",
+      "residual stenosis",
+      "nominal pressure"
+     ]
+    },
+    {
+     "id": "cv4-t1",
+     "type": "type",
+     "title": "Thuật ngữ: dụng cụ và thao tác PCI",
+     "items": [
+      {
+       "k": "w",
+       "en": "stent",
+       "vi": "stent (giá đỡ mạch vành)",
+       "i": "stent",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "guidewire",
+       "vi": "dây dẫn",
+       "i": "ˈɡaɪdwaɪə(r)",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "balloon",
+       "vi": "bóng nong",
+       "i": "bəˈluːn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "lesion",
+       "vi": "tổn thương",
+       "i": "ˈliːʒn",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "catheter",
+       "vi": "ống thông",
+       "i": "ˈkæθɪtə(r)",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "inflate",
+       "vi": "bơm (bóng)",
+       "i": "ɪnˈfleɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "deflate",
+       "vi": "xả (bóng)",
+       "i": "diːˈfleɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "inflate the balloon",
+       "vi": "bơm bóng"
+      },
+      {
+       "k": "p",
+       "en": "cross the lesion",
+       "vi": "đưa dây qua tổn thương"
+      },
+      {
+       "k": "p",
+       "en": "advance the stent",
+       "vi": "đẩy stent đến vị trí"
+      },
+      {
+       "k": "p",
+       "en": "deploy the stent",
+       "vi": "thả (bung) stent"
+      },
+      {
+       "k": "p",
+       "en": "wire the side branch",
+       "vi": "đưa dây vào nhánh bên"
+      },
+      {
+       "k": "s",
+       "en": "We will predilate the lesion first.",
+       "vi": "Trước tiên chúng ta sẽ nong trước tổn thương."
+      },
+      {
+       "k": "s",
+       "en": "The stent was deployed at nominal pressure.",
+       "vi": "Stent được bung ở áp lực danh định."
+      },
+      {
+       "k": "s",
+       "en": "There is no residual stenosis.",
+       "vi": "Không còn hẹp tồn lưu."
+      }
+     ]
+    },
+    {
+     "id": "cv4-t2",
+     "type": "type",
+     "title": "Nói trong phòng can thiệp: stent và chỗ chia nhánh",
+     "items": [
+      {
+       "k": "w",
+       "en": "proximal",
+       "vi": "đoạn gần",
+       "i": "ˈprɒksɪml",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "distal",
+       "vi": "đoạn xa",
+       "i": "ˈdɪstl",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "optimise",
+       "vi": "tối ưu hoá",
+       "i": "ˈɒptɪmaɪz",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "kissing balloon inflation",
+       "vi": "nong chụm đôi hai bóng"
+      },
+      {
+       "k": "p",
+       "en": "provisional stenting strategy",
+       "vi": "chiến lược đặt stent có chọn lọc"
+      },
+      {
+       "k": "p",
+       "en": "high-pressure post-dilatation",
+       "vi": "nong sau áp lực cao"
+      },
+      {
+       "k": "p",
+       "en": "a good final result",
+       "vi": "kết quả cuối tốt"
+      },
+      {
+       "k": "s",
+       "en": "Can you advance the wire into the side branch, please?",
+       "vi": "Anh đưa dây vào nhánh bên giúp tôi nhé?"
+      },
+      {
+       "k": "s",
+       "en": "Let us predilate with a two-point-five balloon.",
+       "vi": "Chúng ta nong trước bằng bóng 2,5."
+      },
+      {
+       "k": "s",
+       "en": "Inflate to fourteen atmospheres and hold for ten seconds.",
+       "vi": "Bơm đến 14 atm và giữ mười giây."
+      },
+      {
+       "k": "s",
+       "en": "The stent is well expanded, but I want to post-dilate.",
+       "vi": "Stent nở tốt, nhưng tôi muốn nong sau."
+      },
+      {
+       "k": "s",
+       "en": "We lost the side branch wire, so we need to rewire.",
+       "vi": "Chúng ta bị tuột dây nhánh bên nên phải đưa dây lại."
+      },
+      {
+       "k": "s",
+       "en": "This is a true bifurcation, so I will use provisional stenting.",
+       "vi": "Đây là chỗ chia nhánh thực sự nên tôi sẽ đặt stent có chọn lọc."
+      },
+      {
+       "k": "s",
+       "en": "Let us do a final kissing balloon inflation.",
+       "vi": "Chúng ta nong chụm đôi lần cuối."
+      },
+      {
+       "k": "s",
+       "en": "The final angiogram shows TIMI 3 flow and no residual stenosis.",
+       "vi": "Chụp mạch cuối cho thấy dòng chảy TIMI 3 và không còn hẹp tồn lưu."
+      }
+     ]
+    },
+    {
+     "id": "cv4-r",
+     "type": "read",
+     "title": "Dịch: ghi chép một ca PCI",
+     "text": "Một bác sĩ mô tả ca can thiệp tổn thương chỗ chia nhánh cho đồng nghiệp nước ngoài.",
+     "items": [
+      {
+       "vi": "Tổn thương nằm ở chỗ chia nhánh của động mạch liên thất trước.",
+       "en": [
+        "The lesion is at the bifurcation of the LAD.",
+        "The lesion is at the bifurcation of the left anterior descending artery.",
+        "The lesion is located at the LAD bifurcation.",
+        "The lesion is at the LAD bifurcation.",
+        "There is a lesion at the bifurcation of the LAD."
+       ],
+       "keys": [
+        [
+         "bifurcation",
+         "chỗ chia nhánh"
+        ],
+        [
+         "lesion",
+         "tổn thương"
+        ]
+       ],
+       "frame": "The lesion is at the … of the …"
+      },
+      {
+       "vi": "Chúng tôi nong trước bằng bóng 2,5 mm.",
+       "en": [
+        "We predilated with a 2.5 mm balloon.",
+        "We pre-dilated with a 2.5 mm balloon.",
+        "We did predilatation with a 2.5 mm balloon.",
+        "We performed predilatation with a 2.5 mm balloon.",
+        "We predilated the lesion with a 2.5 mm balloon."
+       ],
+       "keys": [
+        [
+         "predilate",
+         "nong trước"
+        ],
+        [
+         "balloon",
+         "bóng"
+        ]
+       ],
+       "frame": "We predilated with a … balloon."
+      },
+      {
+       "vi": "Chúng tôi đặt một stent phủ thuốc ở nhánh chính.",
+       "en": [
+        "We implanted a drug-eluting stent in the main vessel.",
+        "We placed a drug-eluting stent in the main vessel.",
+        "We implanted a drug-eluting stent in the main branch.",
+        "We deployed a drug-eluting stent in the main vessel.",
+        "We placed a DES in the main vessel.",
+        "We implanted a DES in the main branch."
+       ],
+       "keys": [
+        [
+         "drug-eluting stent",
+         "stent phủ thuốc"
+        ],
+        [
+         "main vessel",
+         "nhánh chính"
+        ]
+       ],
+       "frame": "We implanted a … stent in the …"
+      },
+      {
+       "vi": "Sau đó chúng tôi nong sau bằng bóng không đàn hồi.",
+       "en": [
+        "Then we post-dilated with a non-compliant balloon.",
+        "Then we did post-dilatation with a non-compliant balloon.",
+        "We then post-dilated with a non-compliant balloon.",
+        "Then we performed post-dilatation with a non-compliant balloon.",
+        "After that, we post-dilated with a non-compliant balloon."
+       ],
+       "keys": [
+        [
+         "post-dilate",
+         "nong sau"
+        ],
+        [
+         "non-compliant balloon",
+         "bóng không đàn hồi"
+        ]
+       ],
+       "frame": "Then we post-dilated with a …"
+      },
+      {
+       "vi": "Nhánh bên nhỏ nên chúng tôi không đặt stent vào đó.",
+       "en": [
+        "The side branch is small, so we did not stent it.",
+        "The side branch is small, so we didn't stent it.",
+        "The side branch was small, so we did not stent it.",
+        "The side branch was small, so we didn't stent it.",
+        "The side branch is small, so we did not place a stent in it."
+       ],
+       "keys": [
+        [
+         "side branch",
+         "nhánh bên"
+        ],
+        [
+         "small",
+         "nhỏ"
+        ]
+       ],
+       "frame": "The side branch is …, so we did not …"
+      },
+      {
+       "vi": "Kết quả cuối cùng tốt, không còn hẹp tồn lưu.",
+       "en": [
+        "The final result is good, with no residual stenosis.",
+        "The final result is good and there is no residual stenosis.",
+        "The final result is good. There is no residual stenosis.",
+        "The final result was good, with no residual stenosis.",
+        "The final result was good and there was no residual stenosis.",
+        "We have a good final result with no residual stenosis."
+       ],
+       "keys": [
+        [
+         "final result",
+         "kết quả cuối"
+        ],
+        [
+         "residual stenosis",
+         "hẹp tồn lưu"
+        ]
+       ],
+       "frame": "The final result is …, with no …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cv5",
+   "title": "Đánh giá sinh lý và hình ảnh nội mạch",
+   "note": "FFR/iFR, IVUS, OCT, đọc kết quả stent, chuẩn bị đo",
+   "lessons": [
+    {
+     "id": "cv5-w",
+     "type": "words",
+     "title": "Từ: sinh lý và hình ảnh nội mạch",
+     "words": [
+      "fractional flow reserve (FFR)",
+      "instantaneous wave-free ratio (iFR)",
+      "intravascular ultrasound (IVUS)",
+      "optical coherence tomography (OCT)",
+      "minimal lumen area (MLA)",
+      "stent malapposition",
+      "stent underexpansion",
+      "edge dissection",
+      "plaque burden",
+      "adenosine",
+      "pressure wire"
+     ]
+    },
+    {
+     "id": "cv5-t1",
+     "type": "type",
+     "title": "Thuật ngữ: đo sinh lý và đọc hình ảnh",
+     "items": [
+      {
+       "k": "w",
+       "en": "FFR",
+       "vi": "phân suất dự trữ lưu lượng vành",
+       "i": "ˌef ef ˈɑː(r)",
+       "p": "viết tắt"
+      },
+      {
+       "k": "w",
+       "en": "iFR",
+       "vi": "chỉ số iFR",
+       "i": "ˌaɪ ef ˈɑː(r)",
+       "p": "viết tắt"
+      },
+      {
+       "k": "w",
+       "en": "IVUS",
+       "vi": "siêu âm trong lòng mạch",
+       "i": "ˈaɪvəs",
+       "p": "viết tắt"
+      },
+      {
+       "k": "w",
+       "en": "OCT",
+       "vi": "chụp cắt lớp quang học",
+       "i": "ˌəʊ siː ˈtiː",
+       "p": "viết tắt"
+      },
+      {
+       "k": "w",
+       "en": "lumen",
+       "vi": "lòng mạch",
+       "i": "ˈluːmən",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "threshold",
+       "vi": "ngưỡng",
+       "i": "ˈθreʃhəʊld",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "calibrate",
+       "vi": "hiệu chuẩn",
+       "i": "ˈkælɪbreɪt",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "measure the FFR",
+       "vi": "đo FFR"
+      },
+      {
+       "k": "p",
+       "en": "a haemodynamically significant lesion",
+       "vi": "tổn thương có ý nghĩa huyết động"
+      },
+      {
+       "k": "p",
+       "en": "pull back the catheter",
+       "vi": "kéo ống thông lùi lại"
+      },
+      {
+       "k": "p",
+       "en": "fibrous cap",
+       "vi": "vỏ xơ"
+      },
+      {
+       "k": "p",
+       "en": "intermediate stenosis",
+       "vi": "hẹp mức độ trung bình"
+      },
+      {
+       "k": "s",
+       "en": "The FFR cut-off value is 0.80.",
+       "vi": "Ngưỡng FFR là 0,80."
+      },
+      {
+       "k": "s",
+       "en": "We need adenosine for maximal hyperaemia.",
+       "vi": "Chúng ta cần adenosine để gây giãn mạch tối đa."
+      },
+      {
+       "k": "s",
+       "en": "IVUS will help us choose the stent size.",
+       "vi": "IVUS sẽ giúp chúng ta chọn kích cỡ stent."
+      }
+     ]
+    },
+    {
+     "id": "cv5-t2",
+     "type": "type",
+     "title": "Nói trong phòng can thiệp: đọc FFR, IVUS, OCT",
+     "items": [
+      {
+       "k": "w",
+       "en": "hyperaemia",
+       "vi": "tình trạng giãn mạch tối đa",
+       "i": "ˌhaɪpəˈriːmiə",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "drift",
+       "vi": "trôi (số đo)",
+       "i": "drɪft",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "expansion",
+       "vi": "độ nở",
+       "i": "ɪkˈspænʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "normalise the pressure",
+       "vi": "cân chỉnh áp lực về cùng mức"
+      },
+      {
+       "k": "p",
+       "en": "start the pullback",
+       "vi": "bắt đầu kéo dây lùi"
+      },
+      {
+       "k": "p",
+       "en": "the stent is well apposed",
+       "vi": "stent áp sát tốt"
+      },
+      {
+       "k": "p",
+       "en": "flush with contrast",
+       "vi": "bơm đẩy thuốc cản quang"
+      },
+      {
+       "k": "s",
+       "en": "Let us normalise the wire and then cross the lesion.",
+       "vi": "Chúng ta cân chỉnh dây rồi mới đưa qua tổn thương."
+      },
+      {
+       "k": "s",
+       "en": "The wire is in the distal vessel. Can we start the adenosine?",
+       "vi": "Dây đã ở đoạn xa mạch. Ta bắt đầu truyền adenosine được chưa?"
+      },
+      {
+       "k": "s",
+       "en": "The FFR is 0.74, so this lesion needs a stent.",
+       "vi": "FFR là 0,74 nên tổn thương này cần đặt stent."
+      },
+      {
+       "k": "s",
+       "en": "We should check for pressure drift at the end.",
+       "vi": "Cuối cùng chúng ta nên kiểm tra độ trôi áp lực."
+      },
+      {
+       "k": "s",
+       "en": "Please flush the catheter with contrast and start the pullback.",
+       "vi": "Làm ơn bơm thuốc cản quang qua ống thông và bắt đầu kéo lùi."
+      },
+      {
+       "k": "s",
+       "en": "The stent is well apposed, with no edge dissection.",
+       "vi": "Stent áp sát tốt, không có bóc tách ở bờ."
+      },
+      {
+       "k": "s",
+       "en": "OCT shows underexpansion, so I will post-dilate with a bigger balloon.",
+       "vi": "OCT cho thấy stent nở không đủ nên tôi sẽ nong sau bằng bóng lớn hơn."
+      },
+      {
+       "k": "s",
+       "en": "The minimal lumen area is small, but the plaque burden is not high.",
+       "vi": "Diện tích lòng mạch tối thiểu nhỏ nhưng gánh nặng mảng xơ vữa không cao."
+      }
+     ]
+    },
+    {
+     "id": "cv5-r",
+     "type": "read",
+     "title": "Dịch: báo cáo đo sinh lý và hình ảnh",
+     "text": "Một bác sĩ đọc kết quả FFR và IVUS của một ca tổn thương mức độ trung bình.",
+     "items": [
+      {
+       "vi": "FFR của tổn thương này là 0,72.",
+       "en": [
+        "The FFR of this lesion is 0.72.",
+        "The FFR for this lesion is 0.72.",
+        "The FFR of the lesion is 0.72.",
+        "This lesion has an FFR of 0.72.",
+        "This lesion's FFR is 0.72."
+       ],
+       "keys": [
+        [
+         "FFR",
+         "phân suất dự trữ lưu lượng vành"
+        ],
+        [
+         "lesion",
+         "tổn thương"
+        ]
+       ],
+       "frame": "The FFR of this lesion is …"
+      },
+      {
+       "vi": "Chúng tôi đo iFR mà không dùng adenosine.",
+       "en": [
+        "We measured the iFR without adenosine.",
+        "We measured iFR without adenosine.",
+        "We measured the iFR without using adenosine.",
+        "We measured the iFR and did not use adenosine.",
+        "We checked the iFR without adenosine."
+       ],
+       "keys": [
+        [
+         "measure",
+         "đo"
+        ],
+        [
+         "without",
+         "không (dùng)"
+        ]
+       ],
+       "frame": "We measured the iFR without …"
+      },
+      {
+       "vi": "IVUS cho thấy gánh nặng mảng xơ vữa lớn ở thân chung.",
+       "en": [
+        "IVUS shows a large plaque burden in the left main.",
+        "IVUS showed a large plaque burden in the left main.",
+        "IVUS shows a high plaque burden in the left main.",
+        "IVUS showed a high plaque burden in the left main.",
+        "IVUS shows a large plaque burden in the left main artery.",
+        "IVUS showed a large plaque burden in the left main artery."
+       ],
+       "keys": [
+        [
+         "plaque burden",
+         "gánh nặng mảng xơ vữa"
+        ],
+        [
+         "left main",
+         "thân chung"
+        ]
+       ],
+       "frame": "IVUS showed a large … in the …"
+      },
+      {
+       "vi": "Diện tích lòng mạch tối thiểu là bốn milimét vuông.",
+       "en": [
+        "The minimal lumen area is four square millimetres.",
+        "The minimal lumen area is 4 square millimetres.",
+        "The minimal lumen area is 4 mm2.",
+        "The minimum lumen area is four square millimetres.",
+        "The minimum lumen area is 4 square millimetres.",
+        "The MLA is four square millimetres.",
+        "The MLA is 4 mm2."
+       ],
+       "keys": [
+        [
+         "minimal lumen area",
+         "diện tích lòng mạch tối thiểu"
+        ],
+        [
+         "square millimetre",
+         "milimét vuông"
+        ]
+       ],
+       "frame": "The minimal lumen area is …"
+      },
+      {
+       "vi": "OCT cho thấy stent áp sát kém ở bờ gần.",
+       "en": [
+        "OCT shows stent malapposition at the proximal edge.",
+        "OCT showed stent malapposition at the proximal edge.",
+        "OCT shows malapposition at the proximal edge of the stent.",
+        "OCT showed malapposition at the proximal edge of the stent.",
+        "OCT shows that the stent is malapposed at the proximal edge.",
+        "OCT shows the stent is malapposed at the proximal edge."
+       ],
+       "keys": [
+        [
+         "malapposition",
+         "áp sát kém"
+        ],
+        [
+         "proximal edge",
+         "bờ gần"
+        ]
+       ],
+       "frame": "OCT showed … at the proximal edge."
+      },
+      {
+       "vi": "Stent nở không đủ nên chúng tôi nong sau.",
+       "en": [
+        "The stent is underexpanded, so we post-dilated.",
+        "The stent was underexpanded, so we post-dilated.",
+        "The stent is underexpanded, so we did post-dilatation.",
+        "The stent was underexpanded, so we did post-dilatation.",
+        "There is stent underexpansion, so we post-dilated.",
+        "There was stent underexpansion, so we post-dilated."
+       ],
+       "keys": [
+        [
+         "underexpanded",
+         "nở không đủ"
+        ],
+        [
+         "post-dilate",
+         "nong sau"
+        ]
+       ],
+       "frame": "The stent is underexpanded, so we …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cv6",
+   "title": "Thuốc dùng trong can thiệp",
+   "note": "kháng kết tập tiểu cầu kép, heparin và ACT, thuốc trong thủ thuật, nguy cơ chảy máu",
+   "lessons": [
+    {
+     "id": "cv6-w",
+     "type": "words",
+     "title": "Từ: thuốc trong và quanh PCI",
+     "words": [
+      "dual antiplatelet therapy (DAPT)",
+      "aspirin",
+      "P2Y12 inhibitor",
+      "clopidogrel",
+      "ticagrelor",
+      "prasugrel",
+      "loading dose",
+      "unfractionated heparin (UFH)",
+      "activated clotting time (ACT)",
+      "glycoprotein IIb/IIIa inhibitor",
+      "intracoronary nitroglycerin",
+      "bleeding risk"
+     ]
+    },
+    {
+     "id": "cv6-t1",
+     "type": "type",
+     "title": "Thuật ngữ: thuốc chống đông và chống kết tập tiểu cầu",
+     "items": [
+      {
+       "k": "w",
+       "en": "antiplatelet",
+       "vi": "chống kết tập tiểu cầu",
+       "i": "ˌæntiˈpleɪtlət",
+       "p": "tính từ"
+      },
+      {
+       "k": "w",
+       "en": "anticoagulant",
+       "vi": "thuốc chống đông",
+       "i": "ˌæntikəʊˈæɡjələnt",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "platelet",
+       "vi": "tiểu cầu",
+       "i": "ˈpleɪtlət",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "bolus",
+       "vi": "liều tiêm nhanh",
+       "i": "ˈbəʊləs",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "bleed",
+       "vi": "chảy máu",
+       "i": "bliːd",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "DAPT",
+       "vi": "kháng kết tập tiểu cầu kép",
+       "i": "ˈdæpt",
+       "p": "viết tắt"
+      },
+      {
+       "k": "w",
+       "en": "ACT",
+       "vi": "thời gian đông máu hoạt hoá",
+       "i": "ˌeɪ siː ˈtiː",
+       "p": "viết tắt"
+      },
+      {
+       "k": "p",
+       "en": "give a loading dose",
+       "vi": "cho liều nạp"
+      },
+      {
+       "k": "p",
+       "en": "stop the anticoagulation",
+       "vi": "ngưng thuốc chống đông"
+      },
+      {
+       "k": "p",
+       "en": "a high bleeding risk",
+       "vi": "nguy cơ chảy máu cao"
+      },
+      {
+       "k": "p",
+       "en": "twelve months of DAPT",
+       "vi": "DAPT trong mười hai tháng"
+      },
+      {
+       "k": "p",
+       "en": "check the ACT",
+       "vi": "kiểm tra ACT"
+      },
+      {
+       "k": "s",
+       "en": "Aspirin and ticagrelor are given together.",
+       "vi": "Aspirin và ticagrelor được dùng cùng nhau."
+      },
+      {
+       "k": "s",
+       "en": "Heparin is given as a bolus at the start.",
+       "vi": "Heparin được tiêm nhanh ngay từ đầu thủ thuật."
+      },
+      {
+       "k": "s",
+       "en": "Nitroglycerin relieves coronary spasm.",
+       "vi": "Nitroglycerin làm giảm co thắt mạch vành."
+      }
+     ]
+    },
+    {
+     "id": "cv6-t2",
+     "type": "type",
+     "title": "Nói trong phòng can thiệp: dùng thuốc và nguy cơ chảy máu",
+     "items": [
+      {
+       "k": "w",
+       "en": "spasm",
+       "vi": "co thắt",
+       "i": "ˈspæzəm",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "reverse",
+       "vi": "đảo ngược tác dụng (thuốc)",
+       "i": "rɪˈvɜːs",
+       "p": "động từ"
+      },
+      {
+       "k": "w",
+       "en": "adherence",
+       "vi": "sự tuân thủ dùng thuốc",
+       "i": "ədˈhɪərəns",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "on top of aspirin",
+       "vi": "dùng thêm vào aspirin"
+      },
+      {
+       "k": "p",
+       "en": "switch to clopidogrel",
+       "vi": "đổi sang clopidogrel"
+      },
+      {
+       "k": "p",
+       "en": "stop the heparin",
+       "vi": "ngưng heparin"
+      },
+      {
+       "k": "p",
+       "en": "a weight-adjusted dose",
+       "vi": "liều tính theo cân nặng"
+      },
+      {
+       "k": "s",
+       "en": "Did she take aspirin and a P2Y12 inhibitor before coming in?",
+       "vi": "Chị ấy có uống aspirin và thuốc ức chế P2Y12 trước khi đến không?"
+      },
+      {
+       "k": "s",
+       "en": "Please give a 180 mg loading dose of ticagrelor now.",
+       "vi": "Làm ơn cho liều nạp ticagrelor 180 mg ngay bây giờ."
+      },
+      {
+       "k": "s",
+       "en": "Give seventy units per kilogram of heparin and check the ACT in five minutes.",
+       "vi": "Cho heparin 70 đơn vị mỗi kg và kiểm tra ACT sau năm phút."
+      },
+      {
+       "k": "s",
+       "en": "The ACT is too low, so we need another bolus.",
+       "vi": "ACT còn quá thấp nên cần thêm một liều tiêm nhanh."
+      },
+      {
+       "k": "s",
+       "en": "Can we have intracoronary nitroglycerin, please? I think there is spasm.",
+       "vi": "Cho tôi nitroglycerin trong mạch vành được không? Tôi nghĩ có co thắt."
+      },
+      {
+       "k": "s",
+       "en": "There is a lot of thrombus, so let us start the glycoprotein IIb/IIIa inhibitor.",
+       "vi": "Có nhiều huyết khối, vì vậy ta bắt đầu thuốc ức chế GP IIb/IIIa."
+      },
+      {
+       "k": "s",
+       "en": "He is on an anticoagulant, so his bleeding risk is high.",
+       "vi": "Ông ấy đang dùng thuốc chống đông nên nguy cơ chảy máu cao."
+      },
+      {
+       "k": "s",
+       "en": "Please do not stop your DAPT without asking me first.",
+       "vi": "Anh đừng tự ngưng DAPT khi chưa hỏi tôi nhé."
+      }
+     ]
+    },
+    {
+     "id": "cv6-r",
+     "type": "read",
+     "title": "Dịch: dặn thuốc và báo cáo ca",
+     "text": "Một bác sĩ nói về thuốc dùng trước, trong và sau PCI.",
+     "items": [
+      {
+       "vi": "Bệnh nhân phải uống aspirin và ticagrelor trong mười hai tháng.",
+       "en": [
+        "The patient must take aspirin and ticagrelor for twelve months.",
+        "The patient must take aspirin and ticagrelor for 12 months.",
+        "The patient has to take aspirin and ticagrelor for twelve months.",
+        "The patient needs to take aspirin and ticagrelor for twelve months.",
+        "The patient must take aspirin and ticagrelor for a year."
+       ],
+       "keys": [
+        [
+         "aspirin",
+         "aspirin"
+        ],
+        [
+         "for twelve months",
+         "trong mười hai tháng"
+        ]
+       ],
+       "frame": "The patient must take … for …"
+      },
+      {
+       "vi": "Chúng tôi cho liều nạp clopidogrel sáu trăm miligam.",
+       "en": [
+        "We gave a loading dose of clopidogrel, 600 mg.",
+        "We gave a 600 mg loading dose of clopidogrel.",
+        "We gave a loading dose of 600 mg of clopidogrel.",
+        "We gave a six hundred milligram loading dose of clopidogrel.",
+        "We gave a loading dose of clopidogrel, six hundred milligrams."
+       ],
+       "keys": [
+        [
+         "loading dose",
+         "liều nạp"
+        ],
+        [
+         "clopidogrel",
+         "clopidogrel"
+        ]
+       ],
+       "frame": "We gave a loading dose of …"
+      },
+      {
+       "vi": "Chúng tôi tiêm heparin không phân đoạn và ACT đạt mục tiêu.",
+       "en": [
+        "We gave unfractionated heparin and the ACT reached the target.",
+        "We gave unfractionated heparin, and the ACT reached the target.",
+        "We gave unfractionated heparin and the ACT is on target.",
+        "We gave unfractionated heparin and the ACT was on target.",
+        "We gave UFH and the ACT reached the target.",
+        "We gave UFH and the ACT was on target."
+       ],
+       "keys": [
+        [
+         "unfractionated heparin",
+         "heparin không phân đoạn"
+        ],
+        [
+         "target",
+         "mục tiêu"
+        ]
+       ],
+       "frame": "We gave … and the ACT …"
+      },
+      {
+       "vi": "Có co thắt nên chúng tôi tiêm nitroglycerin vào động mạch vành.",
+       "en": [
+        "There is spasm, so we gave intracoronary nitroglycerin.",
+        "There was spasm, so we gave intracoronary nitroglycerin.",
+        "There is spasm, so we gave nitroglycerin into the coronary artery.",
+        "There was spasm, so we gave nitroglycerin into the coronary artery.",
+        "There was spasm, so we injected intracoronary nitroglycerin.",
+        "There is spasm, so we injected nitroglycerin into the coronary artery."
+       ],
+       "keys": [
+        [
+         "spasm",
+         "co thắt"
+        ],
+        [
+         "intracoronary",
+         "trong động mạch vành"
+        ]
+       ],
+       "frame": "There was spasm, so we gave …"
+      },
+      {
+       "vi": "Nguy cơ chảy máu của ông ấy cao nên chúng tôi chọn clopidogrel.",
+       "en": [
+        "His bleeding risk is high, so we chose clopidogrel.",
+        "His bleeding risk was high, so we chose clopidogrel.",
+        "His bleeding risk is high, so we selected clopidogrel.",
+        "His bleeding risk was high, so we selected clopidogrel.",
+        "He has a high bleeding risk, so we chose clopidogrel.",
+        "He has a high bleeding risk, so we selected clopidogrel."
+       ],
+       "keys": [
+        [
+         "bleeding risk",
+         "nguy cơ chảy máu"
+        ],
+        [
+         "choose",
+         "chọn"
+        ]
+       ],
+       "frame": "His bleeding risk is high, so we chose …"
+      },
+      {
+       "vi": "Anh đừng tự ngưng thuốc khi chưa hỏi bác sĩ.",
+       "en": [
+        "Do not stop your medicine without asking your doctor.",
+        "Don't stop your medicine without asking your doctor.",
+        "Do not stop your medication without asking your doctor.",
+        "Don't stop your medication without asking your doctor.",
+        "Do not stop taking your medicine without asking your doctor.",
+        "Don't stop taking your medicine without asking your doctor."
+       ],
+       "keys": [
+        [
+         "stop",
+         "ngưng"
+        ],
+        [
+         "without asking",
+         "khi chưa hỏi"
+        ]
+       ],
+       "frame": "Do not stop … without asking …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cv7",
+   "title": "Biến chứng can thiệp",
+   "note": "bóc tách, thủng, no-reflow, chèn ép tim, chảy máu đường vào, bệnh thận do cản quang, huyết khối và tái hẹp stent, phản ứng phế vị, stent phủ",
+   "lessons": [
+    {
+     "id": "cv7-w",
+     "type": "words",
+     "title": "Từ: biến chứng trong và sau can thiệp",
+     "words": [
+      "coronary dissection",
+      "coronary perforation",
+      "no-reflow",
+      "cardiac tamponade",
+      "pericardiocentesis",
+      "access-site haematoma",
+      "retroperitoneal bleeding",
+      "contrast-induced nephropathy (CIN)",
+      "stent thrombosis",
+      "in-stent restenosis (ISR)",
+      "vasovagal reaction",
+      "covered stent"
+     ]
+    },
+    {
+     "id": "cv7-t1",
+     "type": "type",
+     "title": "Thuật ngữ biến chứng",
+     "items": [
+      {
+       "k": "w",
+       "en": "dissection",
+       "vi": "bóc tách",
+       "i": "daɪˈsekʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a flow-limiting dissection",
+       "vi": "một bóc tách làm hạn chế dòng chảy"
+      },
+      {
+       "k": "s",
+       "en": "There is a type B dissection in the mid LAD.",
+       "vi": "Có một bóc tách type B ở LAD đoạn giữa."
+      },
+      {
+       "k": "w",
+       "en": "perforation",
+       "vi": "thủng (mạch)",
+       "i": "ˌpɜːfəˈreɪʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "an Ellis class III perforation",
+       "vi": "một thủng độ III theo Ellis"
+      },
+      {
+       "k": "s",
+       "en": "The wire has caused a distal perforation.",
+       "vi": "Guidewire đã gây thủng ở đoạn xa."
+      },
+      {
+       "k": "w",
+       "en": "tamponade",
+       "vi": "chèn ép tim",
+       "i": "ˌtæmpəˈneɪd",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "signs of tamponade",
+       "vi": "dấu hiệu chèn ép tim"
+      },
+      {
+       "k": "s",
+       "en": "The patient has developed tamponade.",
+       "vi": "Bệnh nhân đã bị chèn ép tim."
+      },
+      {
+       "k": "w",
+       "en": "haematoma",
+       "vi": "khối máu tụ",
+       "i": "ˌhiːməˈtəʊmə",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a groin haematoma",
+       "vi": "một khối máu tụ vùng bẹn"
+      },
+      {
+       "k": "w",
+       "en": "thrombosis",
+       "vi": "huyết khối (sự tạo huyết khối)",
+       "i": "θrɒmˈbəʊsɪs",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "acute stent thrombosis",
+       "vi": "huyết khối stent cấp"
+      },
+      {
+       "k": "w",
+       "en": "restenosis",
+       "vi": "tái hẹp",
+       "i": "ˌriːstəˈnəʊsɪs",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "nephropathy",
+       "vi": "bệnh thận",
+       "i": "nɪˈfrɒpəθi",
+       "p": "danh từ"
+      }
+     ]
+    },
+    {
+     "id": "cv7-t2",
+     "type": "type",
+     "title": "Nói trong phòng can thiệp khi có biến chứng",
+     "items": [
+      {
+       "k": "w",
+       "en": "protamine",
+       "vi": "protamine (thuốc trung hòa heparin)",
+       "i": "ˈprəʊtəmiːn",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "give protamine",
+       "vi": "tiêm protamine"
+      },
+      {
+       "k": "s",
+       "en": "Let's give protamine and reverse the heparin.",
+       "vi": "Mình tiêm protamine để trung hòa heparin."
+      },
+      {
+       "k": "s",
+       "en": "Prepare the pericardiocentesis tray, please.",
+       "vi": "Chuẩn bị khay chọc hút màng ngoài tim giúp tôi."
+      },
+      {
+       "k": "w",
+       "en": "pericardium",
+       "vi": "màng ngoài tim",
+       "i": "ˌperɪˈkɑːdiəm",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "fluid in the pericardium",
+       "vi": "dịch trong khoang màng ngoài tim"
+      },
+      {
+       "k": "s",
+       "en": "There is a new effusion around the heart.",
+       "vi": "Có tràn dịch mới quanh tim."
+      },
+      {
+       "k": "s",
+       "en": "The pressure is falling. Call the surgeon now.",
+       "vi": "Huyết áp đang tụt. Gọi bác sĩ phẫu thuật ngay."
+      },
+      {
+       "k": "w",
+       "en": "bradycardia",
+       "vi": "nhịp chậm",
+       "i": "ˌbrædiˈkɑːdiə",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a sudden drop in blood pressure",
+       "vi": "huyết áp tụt đột ngột"
+      },
+      {
+       "k": "s",
+       "en": "He is bradycardic and sweating. It looks vasovagal.",
+       "vi": "Bệnh nhân nhịp chậm và vã mồ hôi. Có vẻ là phản ứng phế vị."
+      },
+      {
+       "k": "s",
+       "en": "Give atropine and lift his legs.",
+       "vi": "Tiêm atropine và nâng chân bệnh nhân lên."
+      },
+      {
+       "k": "p",
+       "en": "a prolonged balloon inflation",
+       "vi": "bơm bóng kéo dài"
+      },
+      {
+       "k": "s",
+       "en": "Let's do a prolonged balloon inflation to seal it.",
+       "vi": "Mình bơm bóng kéo dài để bịt chỗ thủng."
+      },
+      {
+       "k": "s",
+       "en": "Flow is TIMI 0 after the stent. I think it is no-reflow.",
+       "vi": "Dòng chảy TIMI 0 sau khi đặt stent. Tôi nghĩ đây là no-reflow."
+      }
+     ]
+    },
+    {
+     "id": "cv7-r",
+     "type": "read",
+     "title": "Dịch: Báo cáo biến chứng",
+     "text": "Một bác sĩ can thiệp báo cáo một ca có biến chứng cho đồng nghiệp nước ngoài.",
+     "items": [
+      {
+       "vi": "Sau khi nong bóng, có một bóc tách làm hạn chế dòng chảy ở LAD đoạn giữa.",
+       "en": [
+        "After balloon dilatation, there is a flow-limiting dissection in the mid LAD.",
+        "After balloon angioplasty, there is a flow-limiting dissection in the mid LAD.",
+        "After balloon dilatation, there is a flow-limiting dissection in the mid-LAD.",
+        "After balloon inflation, there is a flow-limiting dissection in the mid LAD.",
+        "There is a flow-limiting dissection in the mid LAD after balloon dilatation."
+       ],
+       "keys": [
+        [
+         "flow-limiting dissection",
+         "bóc tách hạn chế dòng chảy"
+        ],
+        [
+         "mid LAD",
+         "LAD đoạn giữa"
+        ]
+       ],
+       "frame": "After …, there is a … in the …"
+      },
+      {
+       "vi": "Huyết áp bệnh nhân tụt đột ngột và chúng tôi nghi ngờ chèn ép tim.",
+       "en": [
+        "The patient's blood pressure dropped suddenly and we suspect cardiac tamponade.",
+        "The patient's blood pressure suddenly dropped and we suspect cardiac tamponade.",
+        "The patient's blood pressure dropped suddenly and we suspect tamponade.",
+        "The patient's blood pressure fell suddenly and we suspect cardiac tamponade.",
+        "The patient's blood pressure suddenly fell and we suspect tamponade."
+       ],
+       "keys": [
+        [
+         "blood pressure dropped",
+         "huyết áp tụt"
+        ],
+        [
+         "suspect",
+         "nghi ngờ"
+        ]
+       ],
+       "frame": "The patient's blood pressure … and we suspect …"
+      },
+      {
+       "vi": "Chúng tôi đã chọc hút dịch màng ngoài tim và để lại một ống dẫn lưu.",
+       "en": [
+        "We performed pericardiocentesis and left a drain in place.",
+        "We did pericardiocentesis and left a drain in place.",
+        "We performed pericardiocentesis and placed a drain.",
+        "We did a pericardiocentesis and placed a drain.",
+        "We performed a pericardiocentesis and left a drain in place."
+       ],
+       "keys": [
+        [
+         "pericardiocentesis",
+         "chọc hút màng ngoài tim"
+        ],
+        [
+         "drain",
+         "ống dẫn lưu"
+        ]
+       ],
+       "frame": "We performed … and left a … in place."
+      },
+      {
+       "vi": "Bệnh nhân có khối máu tụ vùng bẹn và đau lưng, nên chúng tôi nghi ngờ chảy máu sau phúc mạc.",
+       "en": [
+        "The patient has a groin haematoma and back pain, so we suspect retroperitoneal bleeding.",
+        "The patient has a groin hematoma and back pain, so we suspect retroperitoneal bleeding.",
+        "The patient has a groin haematoma and back pain, and we suspect retroperitoneal bleeding.",
+        "The patient has a groin haematoma and back pain, so we suspect a retroperitoneal bleed.",
+        "The patient has a groin haematoma and back pain, so we suspect retroperitoneal haemorrhage."
+       ],
+       "keys": [
+        [
+         "groin haematoma",
+         "khối máu tụ vùng bẹn"
+        ],
+        [
+         "retroperitoneal bleeding",
+         "chảy máu sau phúc mạc"
+        ]
+       ],
+       "frame": "The patient has a … and …, so we suspect …"
+      },
+      {
+       "vi": "Chúng tôi đã đặt một stent phủ để bịt chỗ thủng.",
+       "en": [
+        "We implanted a covered stent to seal the perforation.",
+        "We placed a covered stent to seal the perforation.",
+        "We deployed a covered stent to seal the perforation.",
+        "We implanted a covered stent to close the perforation.",
+        "We placed a covered stent to close the perforation."
+       ],
+       "keys": [
+        [
+         "covered stent",
+         "stent phủ"
+        ],
+        [
+         "seal",
+         "bịt kín"
+        ]
+       ],
+       "frame": "We implanted a … to seal the …"
+      },
+      {
+       "vi": "Anh nên uống nhiều nước để bảo vệ thận sau khi dùng thuốc cản quang.",
+       "en": [
+        "You should drink plenty of water to protect your kidneys after the contrast dye.",
+        "You should drink plenty of water to protect your kidneys after the contrast.",
+        "You should drink a lot of water to protect your kidneys after the contrast dye.",
+        "You should drink a lot of water to protect your kidneys after the contrast.",
+        "Please drink plenty of water to protect your kidneys after the contrast dye."
+       ],
+       "keys": [
+        [
+         "drink plenty of water",
+         "uống nhiều nước"
+        ],
+        [
+         "contrast dye",
+         "thuốc cản quang"
+        ]
+       ],
+       "frame": "You should drink … to protect your kidneys after the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cv8",
+   "title": "Hội chứng vành cấp và STEMI",
+   "note": "ACS, STEMI/NSTEMI, PCI thì đầu, thời gian cửa-bóng, tổn thương thủ phạm, troponin, sốc tim và hỗ trợ cơ học, hút huyết khối, tái thông hoàn toàn",
+   "lessons": [
+    {
+     "id": "cv8-w",
+     "type": "words",
+     "title": "Từ: hội chứng vành cấp và STEMI",
+     "words": [
+      "acute coronary syndrome (ACS)",
+      "STEMI",
+      "primary PCI",
+      "door-to-balloon time",
+      "culprit lesion",
+      "troponin",
+      "ST-segment elevation",
+      "cardiogenic shock",
+      "intra-aortic balloon pump (IABP)",
+      "mechanical circulatory support (MCS)",
+      "thrombus aspiration",
+      "complete revascularisation"
+     ]
+    },
+    {
+     "id": "cv8-t1",
+     "type": "type",
+     "title": "Thuật ngữ hội chứng vành cấp",
+     "items": [
+      {
+       "k": "w",
+       "en": "ischaemia",
+       "vi": "thiếu máu cục bộ",
+       "i": "ɪˈskiːmiə",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "unstable angina",
+       "vi": "đau thắt ngực không ổn định"
+      },
+      {
+       "k": "s",
+       "en": "The ECG shows ST-segment elevation in the inferior leads.",
+       "vi": "Điện tâm đồ cho thấy ST chênh lên ở các chuyển đạo thành dưới."
+      },
+      {
+       "k": "w",
+       "en": "infarction",
+       "vi": "nhồi máu",
+       "i": "ɪnˈfɑːkʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "an inferior wall myocardial infarction",
+       "vi": "nhồi máu cơ tim thành dưới"
+      },
+      {
+       "k": "s",
+       "en": "The culprit lesion is a total occlusion of the right coronary artery.",
+       "vi": "Tổn thương thủ phạm là tắc hoàn toàn động mạch vành phải."
+      },
+      {
+       "k": "w",
+       "en": "occlusion",
+       "vi": "tắc (hoàn toàn)",
+       "i": "əˈkluːʒn",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a total occlusion",
+       "vi": "một tắc hoàn toàn"
+      },
+      {
+       "k": "s",
+       "en": "Troponin is raised, but there is no ST-segment elevation, so this is NSTEMI.",
+       "vi": "Troponin tăng nhưng không có ST chênh lên, nên đây là NSTEMI."
+      },
+      {
+       "k": "w",
+       "en": "reperfusion",
+       "vi": "tái tưới máu",
+       "i": "ˌriːpəˈfjuːʒn",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "high-sensitivity troponin",
+       "vi": "troponin siêu nhạy"
+      },
+      {
+       "k": "w",
+       "en": "biomarker",
+       "vi": "chỉ dấu sinh học",
+       "i": "ˈbaɪəʊmɑːkə",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "symptom onset",
+       "vi": "thời điểm khởi phát triệu chứng"
+      },
+      {
+       "k": "w",
+       "en": "thrombolysis",
+       "vi": "tiêu sợi huyết",
+       "i": "θrɒmˈbɒləsɪs",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "inotrope",
+       "vi": "thuốc tăng co bóp cơ tim",
+       "i": "ˈɪnəʊtrəʊp",
+       "p": "danh từ"
+      }
+     ]
+    },
+    {
+     "id": "cv8-t2",
+     "type": "type",
+     "title": "Nói trong ca STEMI và sốc tim",
+     "items": [
+      {
+       "k": "w",
+       "en": "heparin",
+       "vi": "heparin",
+       "i": "ˈhepərɪn",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a loading dose of aspirin",
+       "vi": "liều nạp aspirin"
+      },
+      {
+       "k": "s",
+       "en": "Give aspirin and heparin, and activate the cath lab.",
+       "vi": "Cho aspirin và heparin, rồi kích hoạt phòng can thiệp."
+      },
+      {
+       "k": "s",
+       "en": "Door-to-balloon time was 48 minutes.",
+       "vi": "Thời gian từ cửa đến bóng là 48 phút."
+      },
+      {
+       "k": "w",
+       "en": "lactate",
+       "vi": "lactate",
+       "i": "ˈlækteɪt",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "cold and clammy",
+       "vi": "lạnh và vã mồ hôi"
+      },
+      {
+       "k": "s",
+       "en": "He is in cardiogenic shock. The lactate is 6 and the systolic pressure is 70.",
+       "vi": "Bệnh nhân bị sốc tim. Lactate là 6 và huyết áp tâm thu là 70."
+      },
+      {
+       "k": "s",
+       "en": "Let's consider mechanical circulatory support. Please call the heart team.",
+       "vi": "Mình cân nhắc hỗ trợ tuần hoàn cơ học. Gọi heart team giúp tôi."
+      },
+      {
+       "k": "w",
+       "en": "transfer",
+       "vi": "chuyển viện",
+       "i": "ˈtrænsfɜː",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "transfer to a PCI centre",
+       "vi": "chuyển đến trung tâm có can thiệp"
+      },
+      {
+       "k": "s",
+       "en": "We should transfer him to the PCI centre for primary PCI.",
+       "vi": "Chúng ta nên chuyển bệnh nhân đến trung tâm có can thiệp để làm PCI thì đầu."
+      },
+      {
+       "k": "s",
+       "en": "The infarct-related artery is open, but there are other severe lesions.",
+       "vi": "Động mạch liên quan nhồi máu đã thông, nhưng còn các tổn thương nặng khác."
+      },
+      {
+       "k": "p",
+       "en": "a staged procedure",
+       "vi": "một thủ thuật chia giai đoạn"
+      },
+      {
+       "k": "s",
+       "en": "We will plan complete revascularisation before discharge.",
+       "vi": "Chúng tôi sẽ lên kế hoạch tái thông hoàn toàn trước khi xuất viện."
+      },
+      {
+       "k": "s",
+       "en": "Thrombus aspiration is not routine, so we will not use it here.",
+       "vi": "Hút huyết khối không phải thường quy, nên chúng tôi sẽ không dùng ở đây."
+      }
+     ]
+    },
+    {
+     "id": "cv8-r",
+     "type": "read",
+     "title": "Dịch: Báo cáo ca STEMI",
+     "text": "Một bác sĩ can thiệp trình bày ca nhồi máu cơ tim cấp tại hội thảo quốc tế.",
+     "items": [
+      {
+       "vi": "Điện tâm đồ cho thấy ST chênh lên ở các chuyển đạo V1 đến V4.",
+       "en": [
+        "The ECG shows ST-segment elevation in leads V1 to V4.",
+        "The ECG shows ST elevation in leads V1 to V4.",
+        "The ECG shows ST-segment elevation in leads V1-V4.",
+        "The electrocardiogram shows ST-segment elevation in leads V1 to V4.",
+        "The ECG shows ST-segment elevation in V1 to V4."
+       ],
+       "keys": [
+        [
+         "ST-segment elevation",
+         "ST chênh lên"
+        ],
+        [
+         "leads",
+         "chuyển đạo"
+        ]
+       ],
+       "frame": "The ECG shows … in leads …"
+      },
+      {
+       "vi": "Tổn thương thủ phạm là tắc hoàn toàn động mạch liên thất trước đoạn gần.",
+       "en": [
+        "The culprit lesion is a total occlusion of the proximal LAD.",
+        "The culprit lesion is a complete occlusion of the proximal LAD.",
+        "The culprit lesion is a total occlusion of the proximal left anterior descending artery.",
+        "The culprit lesion is a complete occlusion of the proximal left anterior descending artery."
+       ],
+       "keys": [
+        [
+         "culprit lesion",
+         "tổn thương thủ phạm"
+        ],
+        [
+         "total occlusion",
+         "tắc hoàn toàn"
+        ]
+       ],
+       "frame": "The culprit lesion is a … of the …"
+      },
+      {
+       "vi": "Thời gian từ cửa đến bóng là 50 phút.",
+       "en": [
+        "Door-to-balloon time was 50 minutes.",
+        "The door-to-balloon time was 50 minutes.",
+        "Door-to-balloon time was fifty minutes.",
+        "The door-to-balloon time was fifty minutes."
+       ],
+       "keys": [
+        [
+         "door-to-balloon time",
+         "thời gian từ cửa đến bóng"
+        ]
+       ],
+       "frame": "Door-to-balloon time was … minutes."
+      },
+      {
+       "vi": "Troponin của bệnh nhân tăng cao nhưng không có ST chênh lên.",
+       "en": [
+        "The patient's troponin is high, but there is no ST-segment elevation.",
+        "The patient's troponin is raised, but there is no ST-segment elevation.",
+        "The patient's troponin is elevated, but there is no ST-segment elevation.",
+        "The patient's troponin is high, but there is no ST elevation.",
+        "The patient's troponin is raised, but there is no ST elevation."
+       ],
+       "keys": [
+        [
+         "troponin is raised",
+         "troponin tăng"
+        ],
+        [
+         "no ST-segment elevation",
+         "không có ST chênh lên"
+        ]
+       ],
+       "frame": "The patient's troponin is …, but there is no …"
+      },
+      {
+       "vi": "Bệnh nhân bị sốc tim và cần hỗ trợ tuần hoàn cơ học.",
+       "en": [
+        "The patient is in cardiogenic shock and needs mechanical circulatory support.",
+        "The patient has cardiogenic shock and needs mechanical circulatory support.",
+        "The patient is in cardiogenic shock and requires mechanical circulatory support.",
+        "The patient has cardiogenic shock and requires mechanical circulatory support."
+       ],
+       "keys": [
+        [
+         "cardiogenic shock",
+         "sốc tim"
+        ],
+        [
+         "mechanical circulatory support",
+         "hỗ trợ tuần hoàn cơ học"
+        ]
+       ],
+       "frame": "The patient is in … and needs …"
+      },
+      {
+       "vi": "Chúng tôi sẽ tái thông hoàn toàn các tổn thương còn lại trước khi bệnh nhân xuất viện.",
+       "en": [
+        "We will do complete revascularisation of the remaining lesions before the patient is discharged.",
+        "We will do complete revascularization of the remaining lesions before the patient is discharged.",
+        "We will perform complete revascularisation of the remaining lesions before the patient is discharged.",
+        "We will perform complete revascularization of the remaining lesions before the patient is discharged.",
+        "We will do complete revascularisation of the remaining lesions before the patient goes home."
+       ],
+       "keys": [
+        [
+         "complete revascularisation",
+         "tái thông hoàn toàn"
+        ],
+        [
+         "remaining lesions",
+         "các tổn thương còn lại"
+        ]
+       ],
+       "frame": "We will do … of the remaining lesions before …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cv9",
+   "title": "Can thiệp cấu trúc và nhịp tim",
+   "note": "TAVI, hẹp động mạch chủ, TEER, đóng tiểu nhĩ trái, đóng thông liên nhĩ, máy tạo nhịp, ICD, heart team, vòng van, rò cạnh van",
+   "lessons": [
+    {
+     "id": "cv9-w",
+     "type": "words",
+     "title": "Từ: van tim, cấu trúc và thiết bị nhịp",
+     "words": [
+      "transcatheter aortic valve implantation (TAVI)",
+      "aortic stenosis",
+      "transcatheter edge-to-edge repair (TEER)",
+      "left atrial appendage occlusion (LAAO)",
+      "atrial septal defect (ASD) closure",
+      "pacemaker",
+      "lead",
+      "implantable cardioverter-defibrillator (ICD)",
+      "heart team",
+      "annulus",
+      "paravalvular leak",
+      "leaflet"
+     ]
+    },
+    {
+     "id": "cv9-t1",
+     "type": "type",
+     "title": "Thuật ngữ can thiệp cấu trúc và nhịp tim",
+     "items": [
+      {
+       "k": "w",
+       "en": "regurgitation",
+       "vi": "hở van",
+       "i": "rɪˌɡɜːdʒɪˈteɪʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "severe aortic stenosis",
+       "vi": "hẹp van động mạch chủ nặng"
+      },
+      {
+       "k": "s",
+       "en": "The patient has severe symptomatic aortic stenosis and is high risk for surgery.",
+       "vi": "Bệnh nhân hẹp van động mạch chủ nặng có triệu chứng và nguy cơ phẫu thuật cao."
+      },
+      {
+       "k": "w",
+       "en": "calcification",
+       "vi": "vôi hóa",
+       "i": "ˌkælsɪfɪˈkeɪʃn",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "mitral regurgitation",
+       "vi": "hở van hai lá"
+      },
+      {
+       "k": "s",
+       "en": "The valve is deployed under rapid pacing.",
+       "vi": "Van được thả trong lúc tạo nhịp nhanh."
+      },
+      {
+       "k": "w",
+       "en": "prosthesis",
+       "vi": "van nhân tạo / dụng cụ nhân tạo",
+       "i": "prɒsˈθiːsɪs",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a balloon-expandable valve",
+       "vi": "van nở bằng bóng"
+      },
+      {
+       "k": "s",
+       "en": "The ICD delivered a shock for ventricular tachycardia.",
+       "vi": "ICD đã phóng một cú sốc điện vì nhịp nhanh thất."
+      },
+      {
+       "k": "w",
+       "en": "arrhythmia",
+       "vi": "rối loạn nhịp",
+       "i": "əˈrɪðmiə",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a dual-chamber pacemaker",
+       "vi": "máy tạo nhịp hai buồng"
+      },
+      {
+       "k": "w",
+       "en": "atrium",
+       "vi": "nhĩ",
+       "i": "ˈeɪtriəm",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "edge-to-edge repair of the mitral valve",
+       "vi": "sửa van hai lá kiểu mép-mép"
+      },
+      {
+       "k": "w",
+       "en": "septum",
+       "vi": "vách ngăn",
+       "i": "ˈseptəm",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "device",
+       "vi": "dụng cụ, thiết bị",
+       "i": "dɪˈvaɪs",
+       "p": "danh từ"
+      }
+     ]
+    },
+    {
+     "id": "cv9-t2",
+     "type": "type",
+     "title": "Nói trong ca TAVI và cấy thiết bị",
+     "items": [
+      {
+       "k": "w",
+       "en": "deploy",
+       "vi": "thả (van, stent)",
+       "i": "dɪˈplɔɪ",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "deploy the valve slowly",
+       "vi": "thả van từ từ"
+      },
+      {
+       "k": "s",
+       "en": "Let's deploy the valve slowly under rapid pacing.",
+       "vi": "Mình thả van từ từ trong lúc tạo nhịp nhanh."
+      },
+      {
+       "k": "s",
+       "en": "The annulus is large, so we will choose a bigger valve.",
+       "vi": "Vòng van lớn nên chúng tôi sẽ chọn van lớn hơn."
+      },
+      {
+       "k": "w",
+       "en": "gradient",
+       "vi": "chênh áp",
+       "i": "ˈɡreɪdiənt",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "a mean gradient of 8 mmHg",
+       "vi": "chênh áp trung bình 8 mmHg"
+      },
+      {
+       "k": "s",
+       "en": "The mean gradient is 8 millimetres of mercury. That is a good result.",
+       "vi": "Chênh áp trung bình là 8 mmHg. Đó là kết quả tốt."
+      },
+      {
+       "k": "s",
+       "en": "There is a mild paravalvular leak. We can leave it.",
+       "vi": "Có rò cạnh van nhẹ. Chúng ta có thể để yên."
+      },
+      {
+       "k": "w",
+       "en": "implant",
+       "vi": "cấy, đặt (dụng cụ)",
+       "i": "ɪmˈplɑːnt",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "implant the occluder",
+       "vi": "đặt dụng cụ bít"
+      },
+      {
+       "k": "s",
+       "en": "The patient cannot take long-term anticoagulants, so we will close the appendage.",
+       "vi": "Bệnh nhân không dùng được thuốc chống đông lâu dài nên chúng tôi sẽ đóng tiểu nhĩ."
+      },
+      {
+       "k": "s",
+       "en": "The defect is closed with an occluder. There is no residual shunt.",
+       "vi": "Lỗ thông đã được đóng bằng dụng cụ bít. Không còn shunt tồn lưu."
+      },
+      {
+       "k": "p",
+       "en": "discuss at the heart team meeting",
+       "vi": "thảo luận trong buổi họp heart team"
+      },
+      {
+       "k": "s",
+       "en": "Let's discuss this patient at the heart team meeting.",
+       "vi": "Mình thảo luận bệnh nhân này trong buổi họp heart team."
+      },
+      {
+       "k": "s",
+       "en": "The lead is stable and the pacing threshold is low.",
+       "vi": "Dây điện cực ổn định và ngưỡng tạo nhịp thấp."
+      }
+     ]
+    },
+    {
+     "id": "cv9-r",
+     "type": "read",
+     "title": "Dịch: Báo cáo ca can thiệp cấu trúc",
+     "text": "Một bác sĩ báo cáo ca TAVI, đóng tiểu nhĩ và cấy máy tạo nhịp cho đồng nghiệp nước ngoài.",
+     "items": [
+      {
+       "vi": "Bệnh nhân hẹp van động mạch chủ nặng có triệu chứng và nguy cơ phẫu thuật cao.",
+       "en": [
+        "The patient has severe symptomatic aortic stenosis and is at high risk for surgery.",
+        "The patient has severe symptomatic aortic stenosis and is high risk for surgery.",
+        "The patient has severe symptomatic aortic stenosis and a high surgical risk.",
+        "The patient has severe symptomatic aortic stenosis and is at high surgical risk."
+       ],
+       "keys": [
+        [
+         "symptomatic aortic stenosis",
+         "hẹp van động mạch chủ có triệu chứng"
+        ],
+        [
+         "high risk",
+         "nguy cơ cao"
+        ]
+       ],
+       "frame": "The patient has severe … and is at high risk for …"
+      },
+      {
+       "vi": "Heart team đã quyết định thay van động mạch chủ qua ống thông cho bệnh nhân này.",
+       "en": [
+        "The heart team decided to perform transcatheter aortic valve implantation for this patient.",
+        "The heart team decided on transcatheter aortic valve implantation for this patient.",
+        "The heart team decided to perform TAVI for this patient.",
+        "The heart team decided to do TAVI for this patient.",
+        "The heart team decided on TAVI for this patient.",
+        "The heart team has decided on TAVI for this patient."
+       ],
+       "keys": [
+        [
+         "heart team",
+         "heart team"
+        ],
+        [
+         "TAVI",
+         "thay van động mạch chủ qua ống thông"
+        ]
+       ],
+       "frame": "The heart team decided to … for this patient."
+      },
+      {
+       "vi": "Vòng van lớn nên chúng tôi đã chọn van lớn hơn.",
+       "en": [
+        "The annulus is large, so we chose a larger valve.",
+        "The annulus is large, so we chose a bigger valve.",
+        "The annulus is large, so we selected a larger valve.",
+        "The annulus is large, so we selected a bigger valve."
+       ],
+       "keys": [
+        [
+         "annulus",
+         "vòng van"
+        ],
+        [
+         "larger valve",
+         "van lớn hơn"
+        ]
+       ],
+       "frame": "The annulus is …, so we chose a …"
+      },
+      {
+       "vi": "Sau khi thả van có rò cạnh van nhẹ nhưng chênh áp trung bình thấp.",
+       "en": [
+        "After deployment, there is a mild paravalvular leak, but the mean gradient is low.",
+        "After the valve is deployed, there is a mild paravalvular leak, but the mean gradient is low.",
+        "After valve deployment, there is a mild paravalvular leak, but the mean gradient is low.",
+        "After deployment there is a mild paravalvular leak but the mean gradient is low.",
+        "After deployment, there is a mild paravalvular leak, but the mean gradient is low."
+       ],
+       "keys": [
+        [
+         "paravalvular leak",
+         "rò cạnh van"
+        ],
+        [
+         "mean gradient",
+         "chênh áp trung bình"
+        ]
+       ],
+       "frame": "After deployment, there is a …, but the … is low."
+      },
+      {
+       "vi": "Bệnh nhân rung nhĩ không dùng được thuốc chống đông lâu dài nên chúng tôi đã đóng tiểu nhĩ trái.",
+       "en": [
+        "The patient has atrial fibrillation and cannot take long-term anticoagulants, so we closed the left atrial appendage.",
+        "The patient has atrial fibrillation and cannot take long-term anticoagulation, so we closed the left atrial appendage.",
+        "The patient has atrial fibrillation and cannot take long-term anticoagulant therapy, so we closed the left atrial appendage.",
+        "The patient has atrial fibrillation and cannot take long-term anticoagulants, so we occluded the left atrial appendage.",
+        "The patient has atrial fibrillation and cannot take long-term anticoagulation, so we occluded the left atrial appendage."
+       ],
+       "keys": [
+        [
+         "long-term anticoagulants",
+         "thuốc chống đông lâu dài"
+        ],
+        [
+         "left atrial appendage",
+         "tiểu nhĩ trái"
+        ]
+       ],
+       "frame": "The patient cannot take …, so we closed the …"
+      },
+      {
+       "vi": "Chúng tôi đã cấy máy tạo nhịp hai buồng và các dây điện cực ổn định.",
+       "en": [
+        "We implanted a dual-chamber pacemaker and the leads are stable.",
+        "We implanted a dual-chamber pacemaker, and the leads are stable.",
+        "We placed a dual-chamber pacemaker and the leads are stable.",
+        "We placed a dual-chamber pacemaker, and the leads are stable.",
+        "We implanted a dual chamber pacemaker and the leads are stable."
+       ],
+       "keys": [
+        [
+         "dual-chamber pacemaker",
+         "máy tạo nhịp hai buồng"
+        ],
+        [
+         "leads",
+         "dây điện cực"
+        ]
+       ],
+       "frame": "We implanted a … and the … are stable."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cv10",
+   "title": "Nói với bệnh nhân trước và sau can thiệp",
+   "note": "đồng ý có hiểu biết, thủ thuật, gây tê và an thần, vị trí chọc mạch, nằm nghỉ, kiểm tra vết chọc, đau ngực sau can thiệp, thuốc làm loãng máu, phục hồi chức năng tim, tái khám",
+   "lessons": [
+    {
+     "id": "cv10-w",
+     "type": "words",
+     "title": "Từ: nói với bệnh nhân quanh thủ thuật",
+     "words": [
+      "informed consent",
+      "procedure",
+      "local anaesthetic",
+      "sedation",
+      "puncture site",
+      "risks and benefits",
+      "bed rest",
+      "wound check",
+      "blood thinner",
+      "cardiac rehabilitation",
+      "follow-up visit",
+      "dressing"
+     ]
+    },
+    {
+     "id": "cv10-t1",
+     "type": "type",
+     "title": "Từ và cụm khi nói với bệnh nhân",
+     "items": [
+      {
+       "k": "w",
+       "en": "consent",
+       "vi": "sự đồng ý",
+       "i": "kənˈsent",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "sign the consent form",
+       "vi": "ký giấy đồng ý"
+      },
+      {
+       "k": "s",
+       "en": "I will explain the procedure and the risks before you sign.",
+       "vi": "Tôi sẽ giải thích thủ thuật và các nguy cơ trước khi anh ký."
+      },
+      {
+       "k": "w",
+       "en": "numb",
+       "vi": "tê (mất cảm giác)",
+       "i": "nʌm",
+       "p": "tính từ"
+      },
+      {
+       "k": "p",
+       "en": "feel a small pinch",
+       "vi": "thấy hơi nhói"
+      },
+      {
+       "k": "s",
+       "en": "We will numb the skin, so you will only feel a small pinch.",
+       "vi": "Chúng tôi sẽ gây tê da nên anh chỉ thấy hơi nhói."
+      },
+      {
+       "k": "w",
+       "en": "sleepy",
+       "vi": "buồn ngủ",
+       "i": "ˈsliːpi",
+       "p": "tính từ"
+      },
+      {
+       "k": "p",
+       "en": "lie flat on your back",
+       "vi": "nằm thẳng trên lưng"
+      },
+      {
+       "k": "s",
+       "en": "You may feel sleepy, but you will still be awake.",
+       "vi": "Anh có thể thấy buồn ngủ nhưng vẫn tỉnh."
+      },
+      {
+       "k": "w",
+       "en": "wound",
+       "vi": "vết thương",
+       "i": "wuːnd",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "keep the dressing dry",
+       "vi": "giữ băng khô"
+      },
+      {
+       "k": "w",
+       "en": "bruise",
+       "vi": "vết bầm",
+       "i": "bruːz",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "take it easy",
+       "vi": "nghỉ ngơi, đừng gắng sức"
+      },
+      {
+       "k": "w",
+       "en": "dressing",
+       "vi": "băng vết thương",
+       "i": "ˈdresɪŋ",
+       "p": "danh từ"
+      },
+      {
+       "k": "w",
+       "en": "rest",
+       "vi": "nghỉ ngơi",
+       "i": "rest",
+       "p": "động từ"
+      }
+     ]
+    },
+    {
+     "id": "cv10-t2",
+     "type": "type",
+     "title": "Câu bác sĩ nói với bệnh nhân",
+     "items": [
+      {
+       "k": "w",
+       "en": "bleeding",
+       "vi": "chảy máu",
+       "i": "ˈbliːdɪŋ",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "press on the site",
+       "vi": "ấn lên chỗ chọc"
+      },
+      {
+       "k": "s",
+       "en": "If you see bleeding, press firmly on the site and call us.",
+       "vi": "Nếu anh thấy chảy máu, hãy ấn mạnh lên chỗ chọc và gọi cho chúng tôi."
+      },
+      {
+       "k": "s",
+       "en": "Please lie flat for four hours. Do not bend your leg.",
+       "vi": "Anh hãy nằm thẳng bốn tiếng. Đừng gập chân."
+      },
+      {
+       "k": "w",
+       "en": "tenderness",
+       "vi": "đau khi ấn",
+       "i": "ˈtendənəs",
+       "p": "danh từ"
+      },
+      {
+       "k": "p",
+       "en": "chest pain after the procedure",
+       "vi": "đau ngực sau thủ thuật"
+      },
+      {
+       "k": "s",
+       "en": "Tell the nurse at once if you have chest pain or feel breathless.",
+       "vi": "Hãy báo y tá ngay nếu anh đau ngực hoặc khó thở."
+      },
+      {
+       "k": "s",
+       "en": "A little tenderness is normal, but severe pain is not.",
+       "vi": "Hơi đau khi ấn là bình thường, nhưng đau nhiều thì không."
+      },
+      {
+       "k": "w",
+       "en": "walk",
+       "vi": "đi bộ",
+       "i": "wɔːk",
+       "p": "động từ"
+      },
+      {
+       "k": "p",
+       "en": "stop your blood thinner",
+       "vi": "ngừng thuốc làm loãng máu"
+      },
+      {
+       "k": "s",
+       "en": "Please stop your blood thinner two days before the procedure, but keep taking aspirin.",
+       "vi": "Anh hãy ngừng thuốc làm loãng máu hai ngày trước thủ thuật, nhưng vẫn uống aspirin."
+      },
+      {
+       "k": "s",
+       "en": "You can walk tomorrow, but do not lift anything heavy for a week.",
+       "vi": "Ngày mai anh có thể đi bộ, nhưng đừng mang vác nặng trong một tuần."
+      },
+      {
+       "k": "p",
+       "en": "join a cardiac rehabilitation programme",
+       "vi": "tham gia chương trình phục hồi chức năng tim"
+      },
+      {
+       "k": "s",
+       "en": "I would like you to join a cardiac rehabilitation programme.",
+       "vi": "Tôi muốn anh tham gia chương trình phục hồi chức năng tim."
+      },
+      {
+       "k": "s",
+       "en": "Please come back for a follow-up visit in four weeks.",
+       "vi": "Anh hãy quay lại tái khám sau bốn tuần."
+      }
+     ]
+    },
+    {
+     "id": "cv10-r",
+     "type": "read",
+     "title": "Dịch: Dặn bệnh nhân",
+     "text": "Bác sĩ nói với một bệnh nhân nước ngoài trước và sau khi chụp mạch vành.",
+     "items": [
+      {
+       "vi": "Tôi sẽ giải thích thủ thuật và các nguy cơ trước khi anh ký giấy đồng ý.",
+       "en": [
+        "I will explain the procedure and the risks before you sign the consent form.",
+        "I'll explain the procedure and the risks before you sign the consent form.",
+        "I will explain the procedure and the risks before you sign the form.",
+        "I will explain the procedure and its risks before you sign the consent form.",
+        "I'll explain the procedure and the risks before you sign the form."
+       ],
+       "keys": [
+        [
+         "explain",
+         "giải thích"
+        ],
+        [
+         "consent form",
+         "giấy đồng ý"
+        ]
+       ],
+       "frame": "I will explain … before you sign the …"
+      },
+      {
+       "vi": "Chúng tôi sẽ gây tê tại chỗ nên anh chỉ thấy hơi nhói.",
+       "en": [
+        "We will give you a local anaesthetic, so you will only feel a small pinch.",
+        "We will give you a local anaesthetic, so you will only feel a little pinch.",
+        "We'll give you a local anaesthetic, so you'll only feel a small pinch.",
+        "We will give you a local anesthetic, so you will only feel a small pinch.",
+        "We will give you a local anaesthetic, so you will only feel a slight pinch.",
+        "We will give you a local anaesthetic so you will only feel a small pinch."
+       ],
+       "keys": [
+        [
+         "local anaesthetic",
+         "thuốc tê tại chỗ"
+        ],
+        [
+         "small pinch",
+         "nhói nhẹ"
+        ]
+       ],
+       "frame": "We will give you a …, so you will only feel …"
+      },
+      {
+       "vi": "Anh cần nằm yên bốn tiếng và không gập chân.",
+       "en": [
+        "You need to lie flat for four hours and not bend your leg.",
+        "You need to lie still for four hours and not bend your leg.",
+        "You must lie flat for four hours and not bend your leg.",
+        "You must lie still for four hours and not bend your leg.",
+        "You need to lie flat for 4 hours and not bend your leg.",
+        "You must lie flat for four hours and must not bend your leg."
+       ],
+       "keys": [
+        [
+         "lie flat",
+         "nằm thẳng"
+        ],
+        [
+         "bend",
+         "gập"
+        ]
+       ],
+       "frame": "You need to lie flat for … and not …"
+      },
+      {
+       "vi": "Nếu chỗ chọc kim chảy máu hoặc sưng, hãy ấn mạnh và gọi cho chúng tôi.",
+       "en": [
+        "If the puncture site bleeds or swells, press firmly and call us.",
+        "If the puncture site bleeds or swells, press hard and call us.",
+        "If the puncture site is bleeding or swollen, press firmly and call us.",
+        "If the puncture site is bleeding or swollen, press hard and call us.",
+        "If the puncture site bleeds or becomes swollen, press firmly and call us."
+       ],
+       "keys": [
+        [
+         "puncture site",
+         "vị trí chọc"
+        ],
+        [
+         "press firmly",
+         "ấn mạnh"
+        ]
+       ],
+       "frame": "If the puncture site …, press … and call us."
+      },
+      {
+       "vi": "Anh đừng ngừng thuốc làm loãng máu khi chưa hỏi tôi.",
+       "en": [
+        "Do not stop your blood thinner until you ask me.",
+        "Do not stop your blood thinners until you ask me.",
+        "Do not stop taking your blood thinner until you ask me.",
+        "Do not stop taking your blood thinners until you ask me.",
+        "Don't stop your blood thinner until you ask me.",
+        "Don't stop taking your blood thinners until you ask me."
+       ],
+       "keys": [
+        [
+         "blood thinner",
+         "thuốc làm loãng máu"
+        ],
+        [
+         "stop",
+         "ngừng"
+        ]
+       ],
+       "frame": "Do not stop your … until you ask me."
+      },
+      {
+       "vi": "Nếu anh bị đau ngực sau thủ thuật, hãy báo ngay cho y tá.",
+       "en": [
+        "If you have chest pain after the procedure, tell the nurse at once.",
+        "If you have chest pain after the procedure, tell the nurse immediately.",
+        "If you have chest pain after the procedure, tell the nurse straight away.",
+        "If you have chest pain after the procedure, tell the nurse right away.",
+        "If you get chest pain after the procedure, tell the nurse at once.",
+        "If you get chest pain after the procedure, tell the nurse immediately."
+       ],
+       "keys": [
+        [
+         "chest pain",
+         "đau ngực"
+        ],
+        [
+         "at once",
+         "ngay lập tức"
+        ]
+       ],
+       "frame": "If you have … after the procedure, tell the nurse …"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "words": {
+  "left main coronary artery": {
+   "w": "left main coronary artery",
+   "p": "phr",
+   "i": "ˌleft ˈmeɪn ˈkɒrənri ˈɑːtəri",
+   "vn": "thân chung động mạch vành trái",
+   "en": "the short artery that arises from the aorta and divides into the LAD and the circumflex",
+   "ex": "The left main is short and has no disease.",
+   "exvn": "Thân chung ngắn và không có tổn thương."
+  },
+  "left anterior descending artery": {
+   "w": "left anterior descending artery",
+   "p": "phr",
+   "i": "left ænˈtɪəriə dɪˈsendɪŋ ˈɑːtəri",
+   "vn": "động mạch liên thất trước (LAD)",
+   "en": "the artery that runs down the front of the heart and supplies the anterior wall and the septum",
+   "ex": "The LAD has a tight stenosis in the proximal segment.",
+   "exvn": "Động mạch liên thất trước có hẹp khít ở đoạn gần."
+  },
+  "diagonal branch": {
+   "w": "diagonal branch",
+   "p": "n",
+   "i": "daɪˈæɡənl ˈbrɑːntʃ",
+   "vn": "nhánh chéo",
+   "en": "a branch of the LAD that supplies the lateral wall of the left ventricle",
+   "ex": "The first diagonal is a large branch.",
+   "exvn": "Nhánh chéo thứ nhất là một nhánh lớn."
+  },
+  "left circumflex artery": {
+   "w": "left circumflex artery",
+   "p": "phr",
+   "i": "left ˈsɜːkəmfleks ˈɑːtəri",
+   "vn": "động mạch mũ (LCx)",
+   "en": "the artery that runs in the left atrioventricular groove and supplies the lateral wall",
+   "ex": "The circumflex gives off two obtuse marginal branches.",
+   "exvn": "Động mạch mũ cho hai nhánh bờ tù."
+  },
+  "obtuse marginal branch": {
+   "w": "obtuse marginal branch",
+   "p": "phr",
+   "i": "əbˈtjuːs ˈmɑːdʒɪnl ˈbrɑːntʃ",
+   "vn": "nhánh bờ tù (OM)",
+   "en": "a branch of the circumflex that supplies the lateral wall of the left ventricle",
+   "ex": "The obtuse marginal is small but important.",
+   "exvn": "Nhánh bờ tù nhỏ nhưng quan trọng."
+  },
+  "right coronary artery": {
+   "w": "right coronary artery",
+   "p": "phr",
+   "i": "raɪt ˈkɒrənri ˈɑːtəri",
+   "vn": "động mạch vành phải (RCA)",
+   "en": "the artery that arises from the right coronary cusp and supplies the right ventricle and, usually, the inferior wall",
+   "ex": "The RCA is dominant in this patient.",
+   "exvn": "Động mạch vành phải chiếm ưu thế ở bệnh nhân này."
+  },
+  "posterior descending artery": {
+   "w": "posterior descending artery",
+   "p": "phr",
+   "i": "pɒˈstɪəriə dɪˈsendɪŋ ˈɑːtəri",
+   "vn": "động mạch liên thất sau (PDA)",
+   "en": "the artery that runs in the posterior interventricular groove and supplies the inferior septum",
+   "ex": "The PDA arises from the distal RCA.",
+   "exvn": "Động mạch liên thất sau xuất phát từ đoạn xa động mạch vành phải."
+  },
+  "coronary dominance": {
+   "w": "coronary dominance",
+   "p": "phr",
+   "i": "ˈkɒrənri ˈdɒmɪnəns",
+   "vn": "ưu thế (hệ động mạch vành)",
+   "en": "the artery, right or left, that gives off the posterior descending artery",
+   "ex": "Most patients have right coronary dominance.",
+   "exvn": "Đa số bệnh nhân có ưu thế động mạch vành phải."
+  },
+  "ostium": {
+   "w": "ostium",
+   "p": "n",
+   "i": "ˈɒstiəm",
+   "vn": "lỗ xuất phát (của động mạch)",
+   "en": "the opening where a coronary artery arises from the aorta; the adjective is ostial",
+   "ex": "The guide catheter is deep in the ostium.",
+   "exvn": "Ống thông can thiệp đang vào sâu trong lỗ động mạch."
+  },
+  "collateral circulation": {
+   "w": "collateral circulation",
+   "p": "phr",
+   "i": "kəˈlætərəl ˌsɜːkjʊˈleɪʃn",
+   "vn": "tuần hoàn bàng hệ",
+   "en": "small vessels that bring blood to an area when the main artery is blocked",
+   "ex": "There is good collateral circulation to the distal LAD.",
+   "exvn": "Có tuần hoàn bàng hệ tốt đến đoạn xa LAD."
+  },
+  "septal branch": {
+   "w": "septal branch",
+   "p": "phr",
+   "i": "ˈseptl ˈbrɑːntʃ",
+   "vn": "nhánh vách",
+   "en": "a small branch of the LAD that supplies the interventricular septum",
+   "ex": "The first septal branch is jailed by the stent.",
+   "exvn": "Nhánh vách thứ nhất bị stent đè lên (jailed)."
+  },
+  "cath lab": {
+   "w": "cath lab",
+   "p": "n",
+   "i": "ˈkæθ læb",
+   "vn": "phòng can thiệp tim mạch (phòng thông tim)",
+   "en": "short for catheterisation laboratory, the room where angiography and PCI are done",
+   "ex": "The patient is in the cath lab now.",
+   "exvn": "Bệnh nhân đang ở phòng can thiệp."
+  },
+  "radial access": {
+   "w": "radial access",
+   "p": "phr",
+   "i": "ˈreɪdiəl ˈækses",
+   "vn": "đường vào động mạch quay",
+   "en": "entering the arteries through the radial artery at the wrist",
+   "ex": "We prefer radial access for most patients.",
+   "exvn": "Chúng tôi ưu tiên đường động mạch quay cho đa số bệnh nhân."
+  },
+  "femoral access": {
+   "w": "femoral access",
+   "p": "phr",
+   "i": "ˈfemərəl ˈækses",
+   "vn": "đường vào động mạch đùi",
+   "en": "entering the arteries through the femoral artery in the groin",
+   "ex": "Femoral access is used when the radial pulse is weak.",
+   "exvn": "Đường động mạch đùi được dùng khi mạch quay yếu."
+  },
+  "sheath": {
+   "w": "sheath",
+   "p": "n",
+   "i": "ʃiːθ",
+   "vn": "ống mở đường vào (sheath)",
+   "en": "a short tube placed in the artery to let catheters and wires pass in and out",
+   "ex": "We removed the sheath at the end.",
+   "exvn": "Chúng tôi rút sheath khi kết thúc."
+  },
+  "guiding catheter": {
+   "w": "guiding catheter",
+   "p": "phr",
+   "i": "ˈɡaɪdɪŋ ˈkæθɪtə",
+   "vn": "ống thông can thiệp (guiding)",
+   "en": "a catheter that sits at the coronary ostium and carries wires, balloons and stents to the lesion",
+   "ex": "The guiding catheter has good support.",
+   "exvn": "Ống thông can thiệp có lực nâng đỡ tốt."
+  },
+  "guidewire": {
+   "w": "guidewire",
+   "p": "n",
+   "i": "ˈɡaɪdwaɪə",
+   "vn": "dây dẫn (guidewire)",
+   "en": "a thin wire that crosses the lesion and guides the balloon and the stent",
+   "ex": "The guidewire is in the distal vessel.",
+   "exvn": "Dây dẫn đã nằm ở đoạn xa của mạch."
+  },
+  "balloon": {
+   "w": "balloon",
+   "p": "n",
+   "i": "bəˈluːn",
+   "vn": "bóng nong",
+   "en": "a small balloon on a catheter that is inflated to open a narrowed artery",
+   "ex": "We predilated with a 2.5 mm balloon.",
+   "exvn": "Chúng tôi nong trước bằng bóng 2,5 mm."
+  },
+  "drug-eluting stent": {
+   "w": "drug-eluting stent",
+   "p": "phr",
+   "i": "ˌdrʌɡ ɪˈluːtɪŋ ˈstent",
+   "vn": "stent phủ thuốc (DES)",
+   "en": "a metal tube that holds the artery open and slowly releases a drug",
+   "ex": "We implanted a drug-eluting stent in the mid LAD.",
+   "exvn": "Chúng tôi đặt một stent phủ thuốc ở đoạn giữa LAD."
+  },
+  "inflation device": {
+   "w": "inflation device",
+   "p": "phr",
+   "i": "ɪnˈfleɪʃn dɪˈvaɪs",
+   "vn": "bơm áp lực (bơm bóng)",
+   "en": "a syringe with a gauge that fills the balloon and shows the pressure",
+   "ex": "Please prepare the inflation device.",
+   "exvn": "Xin chuẩn bị bơm áp lực."
+  },
+  "contrast medium": {
+   "w": "contrast medium",
+   "p": "phr",
+   "i": "ˈkɒntrɑːst ˈmiːdiəm",
+   "vn": "thuốc cản quang",
+   "en": "a liquid injected into the arteries to make them visible on X-ray",
+   "ex": "We used 80 ml of contrast medium.",
+   "exvn": "Chúng tôi dùng 80 ml thuốc cản quang."
+  },
+  "fluoroscopy": {
+   "w": "fluoroscopy",
+   "p": "n",
+   "i": "flɔːˈrɒskəpi",
+   "vn": "chiếu tia X (soi huỳnh quang)",
+   "en": "a type of X-ray that shows moving images during the procedure",
+   "ex": "Fluoroscopy time was eight minutes.",
+   "exvn": "Thời gian chiếu tia X là tám phút."
+  },
+  "closure device": {
+   "w": "closure device",
+   "p": "phr",
+   "i": "ˈkləʊʒə dɪˈvaɪs",
+   "vn": "dụng cụ đóng mạch",
+   "en": "a device that closes the hole in the artery after femoral access",
+   "ex": "We used a closure device in the right groin.",
+   "exvn": "Chúng tôi dùng dụng cụ đóng mạch ở bẹn phải."
+  },
+  "coronary angiography": {
+   "w": "coronary angiography",
+   "p": "phr",
+   "i": "ˈkɒrənri ˌændiˈɒɡrəfi",
+   "vn": "chụp động mạch vành",
+   "en": "an X-ray test in which contrast is injected into the coronary arteries to see them",
+   "ex": "Coronary angiography shows three-vessel disease.",
+   "exvn": "Chụp mạch vành cho thấy bệnh ba nhánh."
+  },
+  "stenosis": {
+   "w": "stenosis",
+   "p": "n",
+   "i": "stəˈnəʊsɪs",
+   "vn": "hẹp (lòng mạch)",
+   "en": "a narrowing of an artery",
+   "ex": "There is a tight stenosis in the proximal LAD.",
+   "exvn": "Có hẹp khít ở đoạn gần LAD."
+  },
+  "occlusion": {
+   "w": "occlusion",
+   "p": "n",
+   "i": "əˈkluːʒn",
+   "vn": "tắc (hoàn toàn)",
+   "en": "a complete blockage of an artery",
+   "ex": "The RCA has a total occlusion in the mid segment.",
+   "exvn": "Động mạch vành phải bị tắc hoàn toàn ở đoạn giữa."
+  },
+  "lesion": {
+   "w": "lesion",
+   "p": "n",
+   "i": "ˈliːʒn",
+   "vn": "tổn thương",
+   "en": "an abnormal area in an artery, for example a plaque that narrows it",
+   "ex": "The lesion is long and calcified.",
+   "exvn": "Tổn thương dài và vôi hóa."
+  },
+  "calcification": {
+   "w": "calcification",
+   "p": "n",
+   "i": "ˌkælsɪfɪˈkeɪʃn",
+   "vn": "vôi hóa",
+   "en": "a build-up of calcium in the vessel wall, which makes the lesion hard to dilate",
+   "ex": "There is heavy calcification in the mid LAD.",
+   "exvn": "Có vôi hóa nặng ở đoạn giữa LAD."
+  },
+  "thrombus": {
+   "w": "thrombus",
+   "p": "n",
+   "i": "ˈθrɒmbəs",
+   "vn": "huyết khối",
+   "en": "a blood clot inside a vessel",
+   "ex": "There is a large thrombus in the culprit artery.",
+   "exvn": "Có huyết khối lớn trong động mạch thủ phạm."
+  },
+  "TIMI flow": {
+   "w": "TIMI flow",
+   "p": "phr",
+   "i": "ˈtɪmi fləʊ",
+   "vn": "dòng chảy TIMI",
+   "en": "a score from 0 to 3 that describes how fast contrast fills the artery; TIMI 3 is normal flow",
+   "ex": "The final result is TIMI 3 flow.",
+   "exvn": "Kết quả cuối cùng là dòng chảy TIMI 3."
+  },
+  "tortuosity": {
+   "w": "tortuosity",
+   "p": "n",
+   "i": "ˌtɔːtʃuˈɒsəti",
+   "vn": "sự ngoằn ngoèo (của mạch)",
+   "en": "the state of having many bends and twists",
+   "ex": "The tortuosity of the vessel makes wiring difficult.",
+   "exvn": "Mạch ngoằn ngoèo làm việc đưa dây dẫn khó khăn."
+  },
+  "percent diameter stenosis": {
+   "w": "percent diameter stenosis",
+   "p": "phr",
+   "i": "pəˈsent daɪˈæmɪtə stəˈnəʊsɪs",
+   "vn": "mức hẹp theo đường kính (%)",
+   "en": "how much the vessel diameter is reduced, compared with a normal reference segment",
+   "ex": "The percent diameter stenosis is 90 percent.",
+   "exvn": "Mức hẹp theo đường kính là 90%."
+  },
+  "chronic total occlusion": {
+   "w": "chronic total occlusion",
+   "p": "phr",
+   "i": "ˈkrɒnɪk ˈtəʊtl əˈkluːʒn",
+   "vn": "tắc hoàn toàn mạn tính (CTO)",
+   "en": "a complete blockage of a coronary artery that has lasted more than three months",
+   "ex": "The patient has a CTO of the RCA.",
+   "exvn": "Bệnh nhân có tắc hoàn toàn mạn tính động mạch vành phải."
+  },
+  "projection": {
+   "w": "projection",
+   "p": "n",
+   "i": "prəˈdʒekʃn",
+   "vn": "góc chụp (tư thế chiếu)",
+   "en": "the angle of the X-ray camera used to view the vessels; also called a view",
+   "ex": "We need a different projection for this bifurcation.",
+   "exvn": "Chúng tôi cần một góc chụp khác cho chỗ chia đôi này."
+  },
+  "percutaneous coronary intervention (PCI)": {
+   "w": "percutaneous coronary intervention (PCI)",
+   "p": "phr",
+   "i": "pɜːkjuˈteɪniəs ˈkɒrənri ˌɪntəˈvenʃn",
+   "vn": "can thiệp mạch vành qua da",
+   "en": "a procedure that opens a narrowed coronary artery through a catheter, usually with a balloon and a stent",
+   "ex": "She had primary PCI within ninety minutes of arrival.",
+   "exvn": "Chị ấy được can thiệp mạch vành qua da thì đầu trong vòng chín mươi phút sau khi đến."
+  },
+  "predilatation": {
+   "w": "predilatation",
+   "p": "n",
+   "i": "ˌpriːdaɪləˈteɪʃn",
+   "vn": "nong trước (bằng bóng)",
+   "en": "balloon inflation in a lesion before the stent is placed",
+   "ex": "We did predilatation with a 2.5 mm balloon.",
+   "exvn": "Chúng tôi nong trước bằng bóng 2,5 mm."
+  },
+  "stent deployment": {
+   "w": "stent deployment",
+   "p": "phr",
+   "i": "ˈstent dɪˈplɔɪmənt",
+   "vn": "thả (bung) stent",
+   "en": "the step when the stent is expanded in the artery by balloon inflation",
+   "ex": "Stent deployment was done at 14 atmospheres.",
+   "exvn": "Stent được bung ở áp lực 14 atm."
+  },
+  "post-dilatation": {
+   "w": "post-dilatation",
+   "p": "n",
+   "i": "ˌpəʊst daɪləˈteɪʃn",
+   "vn": "nong sau (sau khi đặt stent)",
+   "en": "balloon inflation inside the stent after deployment to expand it fully",
+   "ex": "Post-dilatation improved the stent expansion.",
+   "exvn": "Nong sau giúp stent nở tốt hơn."
+  },
+  "drug-eluting stent (DES)": {
+   "w": "drug-eluting stent (DES)",
+   "p": "phr",
+   "i": "ˌdrʌɡ ɪˈluːtɪŋ ˈstent",
+   "vn": "stent phủ thuốc",
+   "en": "a metal stent coated with a drug that slows tissue growth and lowers the risk of restenosis",
+   "ex": "We implanted a drug-eluting stent in the proximal LAD.",
+   "exvn": "Chúng tôi đặt một stent phủ thuốc ở đoạn gần động mạch liên thất trước."
+  },
+  "non-compliant balloon": {
+   "w": "non-compliant balloon",
+   "p": "phr",
+   "i": "ˌnɒn kəmˈplaɪənt bəˈluːn",
+   "vn": "bóng không đàn hồi (bóng áp lực cao)",
+   "en": "a strong balloon that keeps its size at high pressure, used to expand a stent fully",
+   "ex": "I used a non-compliant balloon to post-dilate the stent.",
+   "exvn": "Tôi dùng bóng không đàn hồi để nong sau stent."
+  },
+  "bifurcation lesion": {
+   "w": "bifurcation lesion",
+   "p": "phr",
+   "i": "ˌbaɪfɜːˈkeɪʃn ˈliːʒn",
+   "vn": "tổn thương chỗ chia nhánh",
+   "en": "a narrowing at or near the point where an artery divides into two branches",
+   "ex": "This is a true bifurcation lesion in the left main.",
+   "exvn": "Đây là tổn thương chia nhánh thực sự ở thân chung."
+  },
+  "provisional stenting": {
+   "w": "provisional stenting",
+   "p": "phr",
+   "i": "prəˈvɪʒənl ˈstentɪŋ",
+   "vn": "đặt stent có chọn lọc (chỉ stent nhánh chính)",
+   "en": "a bifurcation technique: stent the main vessel first and treat the side branch only if needed",
+   "ex": "We chose provisional stenting for this bifurcation.",
+   "exvn": "Chúng tôi chọn kỹ thuật đặt stent có chọn lọc cho tổn thương chia nhánh này."
+  },
+  "kissing balloon": {
+   "w": "kissing balloon",
+   "p": "phr",
+   "i": "ˈkɪsɪŋ bəˈluːn",
+   "vn": "bóng chụm đôi (nong hai bóng cùng lúc)",
+   "en": "two balloons inflated together in the main vessel and the side branch",
+   "ex": "Final kissing balloon inflation was performed.",
+   "exvn": "Đã nong chụm đôi hai bóng ở bước cuối."
+  },
+  "side branch": {
+   "w": "side branch",
+   "p": "phr",
+   "i": "ˈsaɪd brɑːntʃ",
+   "vn": "nhánh bên",
+   "en": "a smaller artery that comes off the main vessel",
+   "ex": "The side branch is small, so we will not stent it.",
+   "exvn": "Nhánh bên nhỏ nên chúng tôi sẽ không đặt stent."
+  },
+  "residual stenosis": {
+   "w": "residual stenosis",
+   "p": "phr",
+   "i": "rɪˈzɪdjuəl stəˈnəʊsɪs",
+   "vn": "hẹp tồn lưu (hẹp còn lại sau can thiệp)",
+   "en": "the narrowing that is still present after the procedure",
+   "ex": "Residual stenosis is less than ten per cent.",
+   "exvn": "Hẹp tồn lưu dưới mười phần trăm."
+  },
+  "nominal pressure": {
+   "w": "nominal pressure",
+   "p": "phr",
+   "i": "ˈnɒmɪnl ˈpreʃə(r)",
+   "vn": "áp lực danh định",
+   "en": "the pressure at which a balloon or stent reaches its labelled diameter",
+   "ex": "The stent was expanded at nominal pressure first.",
+   "exvn": "Stent được bung trước ở áp lực danh định."
+  },
+  "fractional flow reserve (FFR)": {
+   "w": "fractional flow reserve (FFR)",
+   "p": "phr",
+   "i": "ˌfrækʃnəl ˈfləʊ rɪˈzɜːv",
+   "vn": "phân suất dự trữ lưu lượng vành (FFR)",
+   "en": "the ratio of pressure beyond a narrowing to pressure before it, measured at maximal blood flow",
+   "ex": "The FFR was 0.72, so the lesion is significant.",
+   "exvn": "FFR là 0,72 nên tổn thương có ý nghĩa."
+  },
+  "instantaneous wave-free ratio (iFR)": {
+   "w": "instantaneous wave-free ratio (iFR)",
+   "p": "phr",
+   "i": "ˌɪnstənˈteɪniəs ˈweɪv friː ˈreɪʃiəʊ",
+   "vn": "chỉ số iFR (tỷ số không sóng tức thì)",
+   "en": "a pressure ratio measured in a part of the heartbeat with low resistance, without adenosine",
+   "ex": "The iFR was 0.91, so we deferred PCI.",
+   "exvn": "iFR là 0,91 nên chúng tôi hoãn can thiệp."
+  },
+  "intravascular ultrasound (IVUS)": {
+   "w": "intravascular ultrasound (IVUS)",
+   "p": "phr",
+   "i": "ˌɪntrəˈvæskjələ(r) ˈʌltrəsaʊnd",
+   "vn": "siêu âm trong lòng mạch (IVUS)",
+   "en": "imaging from inside the artery that uses a small ultrasound probe on a catheter",
+   "ex": "IVUS showed a large plaque burden in the left main.",
+   "exvn": "IVUS cho thấy gánh nặng mảng xơ vữa lớn ở thân chung."
+  },
+  "optical coherence tomography (OCT)": {
+   "w": "optical coherence tomography (OCT)",
+   "p": "phr",
+   "i": "ˈɒptɪkl kəʊˈhɪərəns təˈmɒɡrəfi",
+   "vn": "chụp cắt lớp quang học (OCT)",
+   "en": "imaging from inside the artery that uses near-infrared light and gives very sharp pictures of the vessel wall",
+   "ex": "OCT showed a thin fibrous cap.",
+   "exvn": "OCT cho thấy lớp vỏ xơ mỏng."
+  },
+  "minimal lumen area (MLA)": {
+   "w": "minimal lumen area (MLA)",
+   "p": "phr",
+   "i": "ˈmɪnɪməl ˈluːmən ˈeəriə",
+   "vn": "diện tích lòng mạch tối thiểu (MLA)",
+   "en": "the smallest cross-sectional area inside the vessel at the narrowest point",
+   "ex": "The minimal lumen area is 4.1 square millimetres.",
+   "exvn": "Diện tích lòng mạch tối thiểu là 4,1 mm²."
+  },
+  "stent malapposition": {
+   "w": "stent malapposition",
+   "p": "phr",
+   "i": "ˈstent ˌmæləpəˈzɪʃn",
+   "vn": "stent áp sát kém (không áp thành mạch)",
+   "en": "a gap between the stent struts and the vessel wall",
+   "ex": "OCT showed malapposition at the proximal edge.",
+   "exvn": "OCT cho thấy stent áp sát kém ở bờ gần."
+  },
+  "stent underexpansion": {
+   "w": "stent underexpansion",
+   "p": "phr",
+   "i": "ˈstent ˌʌndərɪkˈspænʃn",
+   "vn": "stent nở không đủ",
+   "en": "a stent that is not opened as much as it should be, compared with the vessel",
+   "ex": "Underexpansion is the main cause of stent failure.",
+   "exvn": "Stent nở không đủ là nguyên nhân chính khiến stent thất bại."
+  },
+  "edge dissection": {
+   "w": "edge dissection",
+   "p": "phr",
+   "i": "ˈedʒ daɪˈsekʃn",
+   "vn": "bóc tách ở bờ stent",
+   "en": "a tear in the vessel wall at the proximal or distal end of the stent",
+   "ex": "There is a small edge dissection, but it is not flow-limiting.",
+   "exvn": "Có một bóc tách nhỏ ở bờ stent nhưng không cản trở dòng chảy."
+  },
+  "plaque burden": {
+   "w": "plaque burden",
+   "p": "phr",
+   "i": "ˈplɑːk ˈbɜːdn",
+   "vn": "gánh nặng mảng xơ vữa",
+   "en": "the share of the vessel area that is taken up by plaque, shown as a percentage",
+   "ex": "The plaque burden is seventy per cent at the MLA site.",
+   "exvn": "Gánh nặng mảng xơ vữa là 70% tại vị trí MLA."
+  },
+  "adenosine": {
+   "w": "adenosine",
+   "p": "n",
+   "i": "əˈdenəsiːn",
+   "vn": "adenosine",
+   "en": "a drug that widens the small coronary vessels and brings maximal blood flow for FFR",
+   "ex": "We gave intravenous adenosine for the FFR measurement.",
+   "exvn": "Chúng tôi truyền adenosine tĩnh mạch để đo FFR."
+  },
+  "pressure wire": {
+   "w": "pressure wire",
+   "p": "phr",
+   "i": "ˈpreʃə(r) ˈwaɪə(r)",
+   "vn": "dây đo áp lực",
+   "en": "a thin guidewire with a sensor at its tip that measures pressure inside the artery",
+   "ex": "Please calibrate the pressure wire before we cross the lesion.",
+   "exvn": "Hãy hiệu chuẩn dây đo áp lực trước khi đưa qua tổn thương."
+  },
+  "dual antiplatelet therapy (DAPT)": {
+   "w": "dual antiplatelet therapy (DAPT)",
+   "p": "phr",
+   "i": "ˌdjuːəl ˌæntiˈpleɪtlət ˈθerəpi",
+   "vn": "điều trị kháng kết tập tiểu cầu kép (DAPT)",
+   "en": "treatment with aspirin plus a P2Y12 inhibitor, usually after stent placement or acute coronary syndrome",
+   "ex": "The patient must stay on DAPT for twelve months.",
+   "exvn": "Bệnh nhân phải dùng DAPT trong mười hai tháng."
+  },
+  "aspirin": {
+   "w": "aspirin",
+   "p": "n",
+   "i": "ˈæspərɪn",
+   "vn": "aspirin",
+   "en": "an antiplatelet drug that reduces clotting, taken once a day in low dose",
+   "ex": "Give aspirin 300 mg chewed before the procedure.",
+   "exvn": "Cho nhai aspirin 300 mg trước thủ thuật."
+  },
+  "P2Y12 inhibitor": {
+   "w": "P2Y12 inhibitor",
+   "p": "phr",
+   "i": "ˌpiː tuː waɪ ˈtwelv ɪnˈhɪbɪtə(r)",
+   "vn": "thuốc ức chế P2Y12",
+   "en": "a drug class that blocks the P2Y12 receptor on platelets: clopidogrel, ticagrelor and prasugrel",
+   "ex": "Ticagrelor is a P2Y12 inhibitor.",
+   "exvn": "Ticagrelor là một thuốc ức chế P2Y12."
+  },
+  "clopidogrel": {
+   "w": "clopidogrel",
+   "p": "n",
+   "i": "kləˈpɪdəɡrel",
+   "vn": "clopidogrel",
+   "en": "an oral P2Y12 inhibitor that is a prodrug and works more slowly",
+   "ex": "He has been on clopidogrel since the stent.",
+   "exvn": "Ông ấy dùng clopidogrel từ khi đặt stent."
+  },
+  "ticagrelor": {
+   "w": "ticagrelor",
+   "p": "n",
+   "i": "tɪˈkæɡrəlɔː(r)",
+   "vn": "ticagrelor",
+   "en": "a strong oral P2Y12 inhibitor, taken twice a day",
+   "ex": "We started ticagrelor after the STEMI.",
+   "exvn": "Chúng tôi bắt đầu ticagrelor sau nhồi máu ST chênh lên."
+  },
+  "prasugrel": {
+   "w": "prasugrel",
+   "p": "n",
+   "i": "ˈpræsjuɡrel",
+   "vn": "prasugrel",
+   "en": "a strong oral P2Y12 inhibitor, used in PCI patients, with a higher bleeding risk in older people",
+   "ex": "Prasugrel is not for patients with a previous stroke.",
+   "exvn": "Prasugrel không dùng cho bệnh nhân từng bị đột quỵ."
+  },
+  "loading dose": {
+   "w": "loading dose",
+   "p": "phr",
+   "i": "ˈləʊdɪŋ dəʊs",
+   "vn": "liều nạp",
+   "en": "a larger first dose of a drug, given to reach a good effect quickly",
+   "ex": "She received a loading dose of ticagrelor in the ambulance.",
+   "exvn": "Chị ấy được cho liều nạp ticagrelor trên xe cứu thương."
+  },
+  "unfractionated heparin (UFH)": {
+   "w": "unfractionated heparin (UFH)",
+   "p": "phr",
+   "i": "ʌnˈfrækʃəneɪtɪd ˈhepərɪn",
+   "vn": "heparin không phân đoạn (UFH)",
+   "en": "an injectable anticoagulant that is used during PCI and is easy to reverse",
+   "ex": "We gave unfractionated heparin through the sheath.",
+   "exvn": "Chúng tôi tiêm heparin không phân đoạn qua sheath."
+  },
+  "activated clotting time (ACT)": {
+   "w": "activated clotting time (ACT)",
+   "p": "phr",
+   "i": "ˈæktɪveɪtɪd ˈklɒtɪŋ taɪm",
+   "vn": "thời gian đông máu hoạt hoá (ACT)",
+   "en": "a bedside test that shows how long the blood takes to clot, used to monitor heparin in the cath lab",
+   "ex": "The ACT is two hundred and sixty seconds.",
+   "exvn": "ACT là 260 giây."
+  },
+  "glycoprotein IIb/IIIa inhibitor": {
+   "w": "glycoprotein IIb/IIIa inhibitor",
+   "p": "phr",
+   "i": "ˌɡlaɪkəʊˈprəʊtiːn ˌtuː biː ˌθriː ˈeɪ ɪnˈhɪbɪtə(r)",
+   "vn": "thuốc ức chế glycoprotein IIb/IIIa",
+   "en": "a strong intravenous antiplatelet drug that is used in a high thrombus burden or in bailout",
+   "ex": "We used a glycoprotein IIb/IIIa inhibitor because of the large thrombus.",
+   "exvn": "Chúng tôi dùng thuốc ức chế GP IIb/IIIa vì huyết khối lớn."
+  },
+  "intracoronary nitroglycerin": {
+   "w": "intracoronary nitroglycerin",
+   "p": "phr",
+   "i": "ˌɪntrəˈkɒrənri ˌnaɪtrəˈɡlɪsərɪn",
+   "vn": "nitroglycerin trong động mạch vành",
+   "en": "a small dose of nitroglycerin given directly into the coronary artery to relieve spasm and widen the vessel",
+   "ex": "Give 200 micrograms of intracoronary nitroglycerin before we measure.",
+   "exvn": "Tiêm 200 microgam nitroglycerin vào mạch vành trước khi đo."
+  },
+  "bleeding risk": {
+   "w": "bleeding risk",
+   "p": "phr",
+   "i": "ˈbliːdɪŋ rɪsk",
+   "vn": "nguy cơ chảy máu",
+   "en": "the chance that a patient will have a bleed, for example when taking antithrombotic drugs",
+   "ex": "His bleeding risk is high because of his age and kidney disease.",
+   "exvn": "Nguy cơ chảy máu của ông ấy cao do tuổi và bệnh thận."
+  },
+  "coronary dissection": {
+   "w": "coronary dissection",
+   "p": "n",
+   "i": "ˈkɒrənri daɪˈsekʃn",
+   "vn": "bóc tách động mạch vành",
+   "en": "a tear in the wall of a coronary artery that lets blood enter the wall layers",
+   "ex": "A coronary dissection can reduce flow and cause acute vessel closure.",
+   "exvn": "Bóc tách động mạch vành có thể làm giảm dòng chảy và gây đóng mạch cấp."
+  },
+  "coronary perforation": {
+   "w": "coronary perforation",
+   "p": "n",
+   "i": "ˈkɒrənri ˌpɜːfəˈreɪʃn",
+   "vn": "thủng động mạch vành",
+   "en": "a hole in the wall of a coronary artery, so that blood leaks out",
+   "ex": "Coronary perforation is rare, but it needs immediate action.",
+   "exvn": "Thủng động mạch vành hiếm gặp nhưng cần xử trí ngay."
+  },
+  "no-reflow": {
+   "w": "no-reflow",
+   "p": "n",
+   "i": "ˌnəʊ ˈriːfləʊ",
+   "vn": "hiện tượng không có dòng chảy trở lại (no-reflow)",
+   "en": "poor flow in the artery after the blockage is opened, although there is no blockage in the large vessel",
+   "ex": "We saw no-reflow after stenting the vein graft, so we gave intracoronary adenosine.",
+   "exvn": "Chúng tôi thấy no-reflow sau khi đặt stent cầu nối tĩnh mạch nên đã tiêm adenosine vào động mạch vành."
+  },
+  "cardiac tamponade": {
+   "w": "cardiac tamponade",
+   "p": "n",
+   "i": "ˈkɑːdiæk ˌtæmpəˈneɪd",
+   "vn": "chèn ép tim cấp",
+   "en": "a life-threatening condition in which fluid around the heart stops it from filling",
+   "ex": "Cardiac tamponade needs pericardiocentesis without delay.",
+   "exvn": "Chèn ép tim cấp cần chọc hút dịch màng ngoài tim ngay."
+  },
+  "pericardiocentesis": {
+   "w": "pericardiocentesis",
+   "p": "n",
+   "i": "ˌperikɑːdiəʊsenˈtiːsɪs",
+   "vn": "chọc hút dịch màng ngoài tim",
+   "en": "a procedure to remove fluid from around the heart with a needle",
+   "ex": "We did an emergency pericardiocentesis and drained 300 millilitres of blood.",
+   "exvn": "Chúng tôi chọc hút màng ngoài tim cấp cứu và hút ra 300 ml máu."
+  },
+  "access-site haematoma": {
+   "w": "access-site haematoma",
+   "p": "n",
+   "i": "ˈækses saɪt ˌhiːməˈtəʊmə",
+   "vn": "tụ máu vị trí đường vào",
+   "en": "a collection of blood under the skin at the puncture site",
+   "ex": "The patient has a large access-site haematoma in the right groin.",
+   "exvn": "Bệnh nhân có khối máu tụ lớn ở vị trí chọc mạch vùng bẹn phải."
+  },
+  "retroperitoneal bleeding": {
+   "w": "retroperitoneal bleeding",
+   "p": "n",
+   "i": "ˌretrəʊˌperɪtəˈniːəl ˈbliːdɪŋ",
+   "vn": "chảy máu sau phúc mạc",
+   "en": "bleeding into the space behind the abdominal cavity, often after a femoral puncture that is too high",
+   "ex": "A high femoral puncture can lead to retroperitoneal bleeding.",
+   "exvn": "Chọc động mạch đùi quá cao có thể gây chảy máu sau phúc mạc."
+  },
+  "contrast-induced nephropathy (CIN)": {
+   "w": "contrast-induced nephropathy (CIN)",
+   "p": "n",
+   "i": "ˈkɒntrɑːst ɪnˌdjuːst nɪˈfrɒpəθi",
+   "vn": "bệnh thận do thuốc cản quang",
+   "en": "a sudden fall in kidney function after contrast medium",
+   "ex": "He has diabetes and kidney disease, so he is at risk of contrast-induced nephropathy.",
+   "exvn": "Bệnh nhân có đái tháo đường và bệnh thận nên có nguy cơ bị bệnh thận do thuốc cản quang."
+  },
+  "stent thrombosis": {
+   "w": "stent thrombosis",
+   "p": "n",
+   "i": "stent θrɒmˈbəʊsɪs",
+   "vn": "huyết khối trong stent",
+   "en": "a blood clot inside a stent that blocks the artery",
+   "ex": "Stopping dual antiplatelet therapy too early can cause stent thrombosis.",
+   "exvn": "Ngừng kháng kết tập tiểu cầu kép quá sớm có thể gây huyết khối trong stent."
+  },
+  "in-stent restenosis (ISR)": {
+   "w": "in-stent restenosis (ISR)",
+   "p": "n",
+   "i": "ɪn stent ˌriːstəˈnəʊsɪs",
+   "vn": "tái hẹp trong stent",
+   "en": "narrowing of the artery again inside a stent, usually from tissue growth",
+   "ex": "The angiogram shows focal in-stent restenosis in the proximal RCA.",
+   "exvn": "Chụp mạch cho thấy tái hẹp trong stent khu trú ở RCA đoạn gần."
+  },
+  "vasovagal reaction": {
+   "w": "vasovagal reaction",
+   "p": "n",
+   "i": "ˌveɪzəʊˈveɪɡl riˈækʃn",
+   "vn": "phản ứng phế vị",
+   "en": "a sudden fall in heart rate and blood pressure caused by the vagus nerve, often with sweating and nausea",
+   "ex": "He had a vasovagal reaction when we removed the sheath.",
+   "exvn": "Bệnh nhân bị phản ứng phế vị khi chúng tôi rút sheath."
+  },
+  "covered stent": {
+   "w": "covered stent",
+   "p": "n",
+   "i": "ˈkʌvəd stent",
+   "vn": "stent phủ",
+   "en": "a stent covered with a thin membrane, used to seal a perforation",
+   "ex": "A covered stent sealed the perforation in the mid RCA.",
+   "exvn": "Một stent phủ đã bịt kín chỗ thủng ở RCA đoạn giữa."
+  },
+  "acute coronary syndrome (ACS)": {
+   "w": "acute coronary syndrome (ACS)",
+   "p": "phr",
+   "i": "əˈkjuːt ˈkɒrənri ˈsɪndrəʊm",
+   "vn": "hội chứng vành cấp",
+   "en": "a group of conditions caused by a sudden reduction of blood flow to the heart: unstable angina, NSTEMI and STEMI",
+   "ex": "Acute coronary syndrome is divided into STEMI and NSTEMI.",
+   "exvn": "Hội chứng vành cấp được chia thành STEMI và NSTEMI."
+  },
+  "STEMI": {
+   "w": "STEMI",
+   "p": "abbr",
+   "i": "ˈstemi",
+   "vn": "nhồi máu cơ tim cấp có ST chênh lên",
+   "en": "ST-elevation myocardial infarction: a heart attack with persistent ST-segment elevation, usually from a blocked coronary artery",
+   "ex": "The patient has an anterior STEMI and needs primary PCI.",
+   "exvn": "Bệnh nhân bị STEMI thành trước và cần can thiệp mạch vành thì đầu."
+  },
+  "primary PCI": {
+   "w": "primary PCI",
+   "p": "phr",
+   "i": "ˈpraɪməri ˌpiː siː ˈaɪ",
+   "vn": "can thiệp mạch vành thì đầu (PCI tiên phát)",
+   "en": "emergency angioplasty of the culprit artery in STEMI, without giving thrombolysis first",
+   "ex": "Primary PCI is the preferred treatment for STEMI.",
+   "exvn": "Can thiệp mạch vành thì đầu là điều trị được ưu tiên cho STEMI."
+  },
+  "door-to-balloon time": {
+   "w": "door-to-balloon time",
+   "p": "n",
+   "i": "ˌdɔː tə bəˈluːn taɪm",
+   "vn": "thời gian từ cửa đến bóng",
+   "en": "the time from arrival at hospital to the first balloon or device in the culprit artery",
+   "ex": "Our door-to-balloon time was 48 minutes.",
+   "exvn": "Thời gian từ cửa đến bóng của chúng tôi là 48 phút."
+  },
+  "culprit lesion": {
+   "w": "culprit lesion",
+   "p": "n",
+   "i": "ˈkʌlprɪt ˈliːʒn",
+   "vn": "tổn thương thủ phạm",
+   "en": "the lesion that is responsible for the acute event",
+   "ex": "The culprit lesion is a thrombotic occlusion of the proximal LAD.",
+   "exvn": "Tổn thương thủ phạm là tắc do huyết khối ở LAD đoạn gần."
+  },
+  "troponin": {
+   "w": "troponin",
+   "p": "n",
+   "i": "ˈtrəʊpənɪn",
+   "vn": "troponin",
+   "en": "a protein released from damaged heart muscle; a blood test for myocardial injury",
+   "ex": "The high-sensitivity troponin is rising.",
+   "exvn": "Troponin siêu nhạy đang tăng."
+  },
+  "ST-segment elevation": {
+   "w": "ST-segment elevation",
+   "p": "n",
+   "i": "ˌes ˈtiː ˈseɡmənt ˌelɪˈveɪʃn",
+   "vn": "ST chênh lên",
+   "en": "a rise of the ST segment on the ECG, often a sign of acute artery occlusion",
+   "ex": "There is ST-segment elevation in leads II, III and aVF.",
+   "exvn": "Có ST chênh lên ở các chuyển đạo II, III và aVF."
+  },
+  "cardiogenic shock": {
+   "w": "cardiogenic shock",
+   "p": "n",
+   "i": "ˌkɑːdiəʊˈdʒenɪk ʃɒk",
+   "vn": "sốc tim",
+   "en": "low blood pressure and poor organ perfusion because the heart cannot pump enough blood",
+   "ex": "Cardiogenic shock after STEMI has a high mortality.",
+   "exvn": "Sốc tim sau STEMI có tỷ lệ tử vong cao."
+  },
+  "intra-aortic balloon pump (IABP)": {
+   "w": "intra-aortic balloon pump (IABP)",
+   "p": "n",
+   "i": "ˌɪntrə eɪˈɔːtɪk bəˈluːn pʌmp",
+   "vn": "bóng đối xung trong động mạch chủ",
+   "en": "a balloon in the aorta that inflates and deflates with the heartbeat to support the circulation",
+   "ex": "We inserted an IABP through the left femoral artery.",
+   "exvn": "Chúng tôi đặt bóng đối xung qua động mạch đùi trái."
+  },
+  "mechanical circulatory support (MCS)": {
+   "w": "mechanical circulatory support (MCS)",
+   "p": "n",
+   "i": "məˈkænɪkl ˌsɜːkjəˈleɪtəri səˈpɔːt",
+   "vn": "hỗ trợ tuần hoàn cơ học",
+   "en": "devices such as Impella or ECMO that take over part of the work of the heart",
+   "ex": "He needs mechanical circulatory support because of refractory shock.",
+   "exvn": "Bệnh nhân cần hỗ trợ tuần hoàn cơ học vì sốc kháng trị."
+  },
+  "thrombus aspiration": {
+   "w": "thrombus aspiration",
+   "p": "n",
+   "i": "ˈθrɒmbəs ˌæspəˈreɪʃn",
+   "vn": "hút huyết khối",
+   "en": "removing clot from the artery with a catheter during PCI",
+   "ex": "Routine thrombus aspiration is not recommended in STEMI.",
+   "exvn": "Hút huyết khối thường quy không được khuyến cáo trong STEMI."
+  },
+  "complete revascularisation": {
+   "w": "complete revascularisation",
+   "p": "n",
+   "i": "kəmˈpliːt riːˌvæskjələraɪˈzeɪʃn",
+   "vn": "tái thông hoàn toàn",
+   "en": "treating all significant lesions, not only the culprit lesion",
+   "ex": "We plan complete revascularisation within 45 days.",
+   "exvn": "Chúng tôi dự kiến tái thông hoàn toàn trong vòng 45 ngày."
+  },
+  "transcatheter aortic valve implantation (TAVI)": {
+   "w": "transcatheter aortic valve implantation (TAVI)",
+   "p": "n",
+   "i": "ˌtrænzˈkæθɪtə ɔːˈeɪtɪk vælv ˌɪmplænˈteɪʃn",
+   "vn": "thay van động mạch chủ qua ống thông (TAVI)",
+   "en": "replacing the aortic valve with a new valve delivered through a catheter, without open-heart surgery",
+   "ex": "The heart team recommended TAVI for this elderly patient.",
+   "exvn": "Heart team đề nghị TAVI cho bệnh nhân lớn tuổi này."
+  },
+  "aortic stenosis": {
+   "w": "aortic stenosis",
+   "p": "n",
+   "i": "eɪˈɔːtɪk stəˈnəʊsɪs",
+   "vn": "hẹp van động mạch chủ",
+   "en": "narrowing of the aortic valve that blocks blood flow from the left ventricle",
+   "ex": "Severe aortic stenosis causes breathlessness and syncope.",
+   "exvn": "Hẹp van động mạch chủ nặng gây khó thở và ngất."
+  },
+  "transcatheter edge-to-edge repair (TEER)": {
+   "w": "transcatheter edge-to-edge repair (TEER)",
+   "p": "n",
+   "i": "ˌtrænzˈkæθɪtə edʒ tu edʒ rɪˈpeə",
+   "vn": "sửa van hai lá qua ống thông kiểu mép-mép (TEER)",
+   "en": "a catheter technique that clips the edges of the mitral leaflets together to reduce regurgitation",
+   "ex": "TEER reduced her mitral regurgitation from severe to mild.",
+   "exvn": "TEER đã giảm hở van hai lá của bệnh nhân từ nặng xuống nhẹ."
+  },
+  "left atrial appendage occlusion (LAAO)": {
+   "w": "left atrial appendage occlusion (LAAO)",
+   "p": "n",
+   "i": "left ˈeɪtriəl əˈpendɪdʒ əˈkluːʒn",
+   "vn": "đóng tiểu nhĩ trái (LAAO)",
+   "en": "closing the left atrial appendage with a device to prevent stroke in atrial fibrillation",
+   "ex": "LAAO is an option when long-term anticoagulation is not possible.",
+   "exvn": "Đóng tiểu nhĩ trái là một lựa chọn khi không thể dùng thuốc chống đông lâu dài."
+  },
+  "atrial septal defect (ASD) closure": {
+   "w": "atrial septal defect (ASD) closure",
+   "p": "n",
+   "i": "ˈeɪtriəl ˈseptl ˈdiːfekt ˈkləʊʒə",
+   "vn": "đóng thông liên nhĩ (ASD)",
+   "en": "closing a hole between the two atria, usually with a device through a vein",
+   "ex": "We performed percutaneous ASD closure with a 26 millimetre occluder.",
+   "exvn": "Chúng tôi đóng thông liên nhĩ qua da bằng dụng cụ bít 26 mm."
+  },
+  "pacemaker": {
+   "w": "pacemaker",
+   "p": "n",
+   "i": "ˈpeɪsmeɪkə",
+   "vn": "máy tạo nhịp",
+   "en": "a small device implanted under the skin that sends electrical impulses to keep the heart rate normal",
+   "ex": "She received a dual-chamber pacemaker for complete heart block.",
+   "exvn": "Bệnh nhân được cấy máy tạo nhịp hai buồng vì block nhĩ thất hoàn toàn."
+  },
+  "lead": {
+   "w": "lead",
+   "p": "n",
+   "i": "liːd",
+   "vn": "dây điện cực (của máy tạo nhịp)",
+   "en": "a thin insulated wire that connects the device to the heart",
+   "ex": "The lead is stable and the pacing threshold is low.",
+   "exvn": "Dây điện cực ổn định và ngưỡng tạo nhịp thấp."
+  },
+  "implantable cardioverter-defibrillator (ICD)": {
+   "w": "implantable cardioverter-defibrillator (ICD)",
+   "p": "n",
+   "i": "ɪmˈplɑːntəbl ˌkɑːdiəʊˈvɜːtə diːˈfɪbrɪleɪtə",
+   "vn": "máy khử rung tim cấy được (ICD)",
+   "en": "a device that detects dangerous heart rhythms and treats them with pacing or an electric shock",
+   "ex": "He has an ICD for secondary prevention after ventricular fibrillation.",
+   "exvn": "Bệnh nhân có ICD để phòng ngừa thứ phát sau rung thất."
+  },
+  "heart team": {
+   "w": "heart team",
+   "p": "n",
+   "i": "hɑːt tiːm",
+   "vn": "heart team (nhóm đa chuyên khoa về tim)",
+   "en": "a group of cardiologists, cardiac surgeons and other specialists who decide treatment together",
+   "ex": "This case was discussed at the heart team meeting.",
+   "exvn": "Ca này đã được thảo luận trong buổi họp heart team."
+  },
+  "annulus": {
+   "w": "annulus",
+   "p": "n",
+   "i": "ˈænjələs",
+   "vn": "vòng van",
+   "en": "the ring of tissue that supports a heart valve",
+   "ex": "We measured the aortic annulus on CT before choosing the valve size.",
+   "exvn": "Chúng tôi đo vòng van động mạch chủ trên CT trước khi chọn cỡ van."
+  },
+  "paravalvular leak": {
+   "w": "paravalvular leak",
+   "p": "n",
+   "i": "ˌpærəˈvælvjələ liːk",
+   "vn": "rò cạnh van",
+   "en": "a leak of blood around the edge of a prosthetic valve",
+   "ex": "There is a mild paravalvular leak after deployment.",
+   "exvn": "Có rò cạnh van nhẹ sau khi thả van."
+  },
+  "leaflet": {
+   "w": "leaflet",
+   "p": "n",
+   "i": "ˈliːflət",
+   "vn": "lá van",
+   "en": "one of the thin flaps of a heart valve that open and close",
+   "ex": "The posterior mitral leaflet is flail.",
+   "exvn": "Lá sau van hai lá bị sa (flail)."
+  },
+  "informed consent": {
+   "w": "informed consent",
+   "p": "n",
+   "i": "ɪnˈfɔːmd kənˈsent",
+   "vn": "sự đồng ý có hiểu biết (giấy đồng ý thủ thuật)",
+   "en": "the patient's agreement to a procedure after the doctor has explained it, including the risks",
+   "ex": "I need your informed consent before we start.",
+   "exvn": "Tôi cần sự đồng ý của anh sau khi đã được giải thích, trước khi chúng ta bắt đầu."
+  },
+  "procedure": {
+   "w": "procedure",
+   "p": "n",
+   "i": "prəˈsiːdʒə",
+   "vn": "thủ thuật",
+   "en": "a medical treatment or test done on a patient",
+   "ex": "The procedure takes about forty minutes.",
+   "exvn": "Thủ thuật kéo dài khoảng bốn mươi phút."
+  },
+  "local anaesthetic": {
+   "w": "local anaesthetic",
+   "p": "n",
+   "i": "ˈləʊkl ˌænəsˈθetɪk",
+   "vn": "thuốc tê tại chỗ",
+   "en": "medicine that makes one small area of the body numb",
+   "ex": "We will give you a local anaesthetic in your wrist.",
+   "exvn": "Chúng tôi sẽ tiêm thuốc tê tại chỗ ở cổ tay của anh."
+  },
+  "sedation": {
+   "w": "sedation",
+   "p": "n",
+   "i": "sɪˈdeɪʃn",
+   "vn": "an thần",
+   "en": "medicine that helps you relax and feel sleepy, but you are not fully asleep",
+   "ex": "You will have light sedation, so you will feel relaxed.",
+   "exvn": "Anh sẽ được an thần nhẹ nên anh sẽ thấy thư giãn."
+  },
+  "puncture site": {
+   "w": "puncture site",
+   "p": "n",
+   "i": "ˈpʌŋktʃə saɪt",
+   "vn": "vị trí chọc mạch",
+   "en": "the small place on the skin where the needle goes in",
+   "ex": "Please press on the puncture site if it bleeds.",
+   "exvn": "Nếu chỗ chọc mạch chảy máu, anh hãy ấn lên đó."
+  },
+  "risks and benefits": {
+   "w": "risks and benefits",
+   "p": "n",
+   "i": "rɪsks ənd ˈbenɪfɪts",
+   "vn": "nguy cơ và lợi ích",
+   "en": "the possible bad effects and good effects of a treatment",
+   "ex": "Let me explain the risks and benefits of this procedure.",
+   "exvn": "Để tôi giải thích nguy cơ và lợi ích của thủ thuật này."
+  },
+  "bed rest": {
+   "w": "bed rest",
+   "p": "n",
+   "i": "bed rest",
+   "vn": "nằm nghỉ tại giường",
+   "en": "a period of lying in bed after a procedure to let the puncture site heal",
+   "ex": "You need four hours of bed rest after the procedure.",
+   "exvn": "Anh cần nằm nghỉ tại giường bốn tiếng sau thủ thuật."
+  },
+  "wound check": {
+   "w": "wound check",
+   "p": "n",
+   "i": "wuːnd tʃek",
+   "vn": "kiểm tra vết chọc/vết thương",
+   "en": "a visit or examination to see if the wound is healing well",
+   "ex": "The nurse will do a wound check before you go home.",
+   "exvn": "Y tá sẽ kiểm tra vết chọc trước khi anh về nhà."
+  },
+  "blood thinner": {
+   "w": "blood thinner",
+   "p": "n",
+   "i": "blʌd ˈθɪnə",
+   "vn": "thuốc làm loãng máu (chống đông/chống kết tập tiểu cầu)",
+   "en": "a medicine that stops blood clots from forming",
+   "ex": "Please do not stop your blood thinner without asking me.",
+   "exvn": "Anh đừng tự ý ngừng thuốc làm loãng máu khi chưa hỏi tôi."
+  },
+  "cardiac rehabilitation": {
+   "w": "cardiac rehabilitation",
+   "p": "n",
+   "i": "ˈkɑːdiæk ˌriːəˌbɪlɪˈteɪʃn",
+   "vn": "phục hồi chức năng tim",
+   "en": "a programme of exercise, education and support after a heart procedure or heart attack",
+   "ex": "I would like you to join a cardiac rehabilitation programme.",
+   "exvn": "Tôi muốn anh tham gia chương trình phục hồi chức năng tim."
+  },
+  "follow-up visit": {
+   "w": "follow-up visit",
+   "p": "n",
+   "i": "ˈfɒləʊ ʌp ˈvɪzɪt",
+   "vn": "lần tái khám",
+   "en": "a later appointment to check how the patient is doing",
+   "ex": "Please come for a follow-up visit in four weeks.",
+   "exvn": "Anh hãy đến tái khám sau bốn tuần."
+  },
+  "dressing": {
+   "w": "dressing",
+   "p": "n",
+   "i": "ˈdresɪŋ",
+   "vn": "băng vết thương",
+   "en": "a clean cover put over a wound",
+   "ex": "Keep the dressing clean and dry for two days.",
+   "exvn": "Giữ băng sạch và khô trong hai ngày."
+  }
+ }
+}

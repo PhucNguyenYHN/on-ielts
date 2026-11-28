@@ -223,3 +223,7 @@ body.aio[data-sec="dict"] { --sec: var(--s-dict); --sec-e: var(--e-dict); --sec-
 .aio .aio-lvpick button.on { background: var(--sec); border-color: var(--sec-i); }
 .aio [data-goals] .btn.on { background: var(--sec); border-color: var(--sec-i); }
 @media (min-width: 1100px) { .aio .aio-secs { grid-template-columns: repeat(8, 1fr); } .aio .aio-sec { min-height: 140px; } }
+.aio .aio-levels { justify-content: flex-start; }
+.aio .aio-levels button { padding: 5px 14px; border-radius: 99px; border: 1px solid var(--line); background: #fff; font-weight: 700; font-size: .85rem; cursor: pointer; box-shadow: 0 2px 0 var(--edge); }
+.aio .aio-levels button.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+.aio .aio-levels span.off { background: transparent; color: var(--muted); border: 1px dashed var(--line); }

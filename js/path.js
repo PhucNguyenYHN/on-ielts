@@ -16,22 +16,38 @@ export const KINDS = {
 };
 export const lessonHref = l => KINDS[l.type][2](l);
 
-export async function loadPath() {
-  const [path0, vocab, extra] = await Promise.all([loadContent('path'), loadContent('vocab'), loadContent('path2').catch(() => ({}))]);
+// Mỗi cấp một tệp nội dung. A2 có thêm path2.json (ngữ pháp, dịch); các cấp sau để sẵn mọi bài trong một tệp.
+export const LEVEL_FILES = { A2: 'path', B1: 'path-b1', TMCT: 'path-tmct' };
+export const curLevel = () => { const l = store.get().prefs?.pathLevel; return LEVEL_FILES[l] ? l : 'A2'; };
+export function setLevel(l) { if (LEVEL_FILES[l]) store.update(s => { s.prefs.pathLevel = l; }); }
+
+async function loadLevel(level) {
+  if (level !== 'A2') return loadContent(LEVEL_FILES[level]);
+  const [path0, extra] = await Promise.all([loadContent('path'), loadContent('path2').catch(() => ({}))]);
   // Thêm bài ngữ pháp (sau bài từ vựng) và bài đọc & dịch (cuối chương) từ path2.json
-  const path = { ...path0, chapters: path0.chapters.map(c => {
+  return { ...path0, chapters: path0.chapters.map(c => {
     const x = extra[c.id] || {}, ls = [...c.lessons];
     if (x.grammar) ls.splice(1, 0, x.grammar);
     if (x.read) ls.push(x.read);
     return { ...c, lessons: ls };
   }) };
+}
+const flat = p => p.chapters.flatMap((c, ci) => c.lessons.map((l, li) => ({ ...l, chapter: c, ci, li, level: p.level })));
+
+// level bỏ trống = cấp người học đang chọn. Kho từ và lessonOf dùng chung mọi cấp (thẻ ôn, link bài của cấp khác vẫn mở được).
+export async function loadPath(level = curLevel()) {
+  const levels = Object.keys(LEVEL_FILES);
+  const [vocab, ...all] = await Promise.all([loadContent('vocab'), ...levels.map(l => loadLevel(l).catch(() => null))]);
+  const byLevel = Object.fromEntries(levels.map((l, k) => [l, all[k]]).filter(([, p]) => p));
+  const path = byLevel[level] || byLevel.A2;
   // Kho từ chung: từ của lộ trình bổ sung phiên âm, nghĩa, ví dụ cho từ trùng trong vocab.json
   const byW = Object.fromEntries(vocab.map(v => [v.w, v]));
-  for (const [w, v] of Object.entries(path.words || {})) byW[w] = { ...(byW[w] || {}), ...v, t: byW[w]?.t || 'Lộ trình' };
+  for (const p of Object.values(byLevel)) for (const [w, v] of Object.entries(p.words || {})) byW[w] = { ...(byW[w] || {}), ...v, t: byW[w]?.t || 'Lộ trình' };
   // Từ người học tự lưu từ Từ điển
   for (const [w, v] of Object.entries(store.get().mywords || {})) byW[w] ||= v;
-  const lessons = path.chapters.flatMap((c, ci) => c.lessons.map((l, li) => ({ ...l, chapter: c, ci, li })));
-  return { path, lessons, byW, lessonOf: id => lessons.find(l => l.id === id) };
+  const lessons = flat(path);
+  const every = Object.values(byLevel).flatMap(flat);
+  return { path, lessons, byW, levels: Object.keys(byLevel), lessonOf: id => lessons.find(l => l.id === id) || every.find(l => l.id === id) };
 }
 
 // Phút ước tính cho một bài

@@ -1,7 +1,7 @@
 // Màn Lộ trình (hồ sơ CONFIG.aio): cấp → chương → bài, có "Tiếp theo", % chặng và dự báo số tuần.
 import * as store from '../store.js';
 import { esc } from '../util.js';
-import { loadPath, lessonMins, isDone, nextLessons, summary, DAILY_MINUTES, KINDS as KIND, lessonHref } from '../path.js';
+import { loadPath, lessonMins, isDone, nextLessons, summary, DAILY_MINUTES, KINDS as KIND, lessonHref, setLevel } from '../path.js';
 
 export { lessonHref };
 
@@ -23,7 +23,7 @@ export default async function pathScreen(view, [sub, id]) {
     </div>
 
     <div class="card">
-      <div class="aio-levels">${P.path.levels.map(lv => `<span class="${lv === P.path.level ? 'on' : 'off'}">${lv}${lv === P.path.level ? '' : ' <small>sắp có</small>'}</span>`).join('')}</div>
+      <div class="aio-levels">${P.path.levels.map(lv => P.levels.includes(lv) ? `<button class="${lv === P.path.level ? 'on' : ''}" data-lvl="${lv}">${lv}${s.lvtest?.[lv]?.pass ? ' ✓' : ''}</button>` : `<span class="off">${lv} <small>sắp có</small></span>`).join('')}${P.levels.includes('TMCT') ? `<button class="${P.path.level === 'TMCT' ? 'on' : ''}" data-lvl="TMCT">🫀 Chuyên ngành tim mạch can thiệp</button>` : ''}</div>
       <div class="row" style="align-items:flex-end;gap:10px;margin-top:10px"><b class="aio-big">${sm.pct}%</b><span class="meta">chặng đường hoàn thành ${esc(P.path.level)}</span></div>
       <div class="bar"><i style="width:${sm.pct}%"></i></div>
       <div class="kpis" style="margin:4px 0 0">
@@ -47,6 +47,7 @@ export default async function pathScreen(view, [sub, id]) {
             <span class="aio-tag">${done ? '✓ Đã học' : isNext ? 'Tiếp theo' : `${lessonMins(l)} phút`}</span></a>`;
         }).join('')}</div></details>`;
     }).join('')}`;
+  view.querySelectorAll('[data-lvl]').forEach(b => { b.onclick = () => { setLevel(b.dataset.lvl); pathScreen(view, []); }; });
 }
 
 // Bài nhóm từ: chọn Nạp sâu ghi nhớ hoặc Nạp nhanh với Flashcard
