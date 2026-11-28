@@ -73,7 +73,9 @@ async function getSubs(vid) {
   if (!store.apiOn()) return [];
   try {
     const r = await store.api({ action: 'subs', vid });
-    if (r.lines?.length) { localStorage.setItem(subKey(vid), JSON.stringify(r.lines)); return r.lines; }
+    // bỏ dòng chỉ có nhạc/tiếng động như [♪♪♪], [Applause]; bỏ ký hiệu ♪
+    const ls = (r.lines || []).map(l => ({ ...l, t: l.t.replace(/[♪♫]/g, '').trim(), vi: (l.vi || '').replace(/[♪♫]/g, '').trim() })).filter(l => l.t && !/^\[.*\]$/.test(l.t));
+    if (ls.length) { localStorage.setItem(subKey(vid), JSON.stringify(ls)); return ls; }
   } catch { /* máy chủ chưa có lệnh hoặc YouTube chặn */ }
   return [];
 }
