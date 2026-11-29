@@ -1,6 +1,6 @@
 // Hiệu ứng ăn mừng nhẹ: pháo giấy khi xong một buổi hoặc đạt kết quả tốt.
 // Tôn trọng cài đặt "giảm chuyển động" của máy.
-const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+const reduce = () => { const m = document.documentElement.dataset.motion; return m ? m === 'reduce' : matchMedia('(prefers-reduced-motion: reduce)').matches; }; // hồ sơ aio theo cài đặt trong app
 
 export function confetti(n = 90) {
   if (reduce()) return;
@@ -39,7 +39,7 @@ export function ring(value, { size = 64, stroke = 7, label = '' } = {}) {
   return `<svg class="ring" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" aria-hidden="true">
     <circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke-width="${stroke}" class="ring-bg"/>
     <circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke-width="${stroke}" class="ring-fg"
-      stroke-dasharray="${len}" stroke-dashoffset="${len * (1 - v)}" stroke-linecap="round" transform="rotate(-90 ${size / 2} ${size / 2})"/>
+      style="--len:${len}" stroke-dasharray="${len}" stroke-dashoffset="${len * (1 - v)}" stroke-linecap="round" transform="rotate(-90 ${size / 2} ${size / 2})"/>
     ${label ? `<text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" class="ring-t">${label}</text>` : ''}
   </svg>`;
 }

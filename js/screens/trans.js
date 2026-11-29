@@ -189,7 +189,7 @@ export default async function trans(view, [id]) {
     if (!isRand) saveLesson(store, l.id, acc);
     addXP(store, 5);
     const [nx] = isRand ? [] : nextLessons(store.get(), P.lessons);
-    view.innerHTML = `<div class="card result-big"><h2>Xong bài dịch</h2><p class="meta">${esc(l.title)}</p>
+    view.innerHTML = `<div class="card result-big ${acc >= 80 ? 'pass' : ''}"><h2>Xong bài dịch</h2><p class="meta">${esc(l.title)}</p>
       <div class="kpis"><div class="kpi"><b>${right}/${did}</b><span>Câu đúng</span></div><div class="kpi"><b>${bestRun}</b><span>Đúng liền dài nhất</span></div><div class="kpi"><b>${log.filter(x => x.ok === null).length}</b><span>Chờ AI chấm</span></div></div>
       <div class="row" style="justify-content:center;margin-top:12px">${nx ? `<a class="btn" href="${lessonHref(nx)}">Bài tiếp: ${esc(nx.title)} →</a>` : ''}<a class="btn ghost" href="#/trans/${l.id}" data-again>${isRand ? 'Vòng mới' : 'Làm lại'}</a><a class="btn ghost" href="#/hub/read">Đọc & dịch</a></div></div>`;
     view.querySelector('[data-again]').onclick = e => { e.preventDefault(); if (isRand) l.items = randomLesson(P).items; i = 0; did = right = run = 0; log.length = 0; show(); };

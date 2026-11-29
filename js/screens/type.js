@@ -234,7 +234,7 @@ export default async function typeScreen(view, [id]) {
       saveLesson(store, lesson.id, a);
       addXP(store, 10);
       const [nx] = nextLessons(store.get(), P.lessons);
-      view.innerHTML = `<div class="card result-big"><h2>Xong bài 🎉</h2><p class="meta">${esc(lesson.title)}</p>
+      view.innerHTML = `<div class="card result-big pass"><h2>Xong bài 🎉</h2><p class="meta">${esc(lesson.title)}</p>
         <div class="kpis"><div class="kpi"><b>${a}%</b><span>Đúng lần đầu</span></div><div class="kpi"><b>${best}</b><span>Combo dài nhất</span></div><div class="kpi"><b>${mmss(secs)}</b><span>Thời gian</span></div></div>
         <div class="row" style="justify-content:center;margin-top:12px">${nx ? `<a class="btn" href="${lessonHref(nx)}">Bài tiếp: ${esc(nx.title)} →</a>` : ''}
           <button class="btn ghost" data-again>Làm lại</button><a class="btn ghost" href="#/path">Về Lộ trình</a></div></div>`;

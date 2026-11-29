@@ -140,7 +140,7 @@ export default async function gram(view, [id]) {
           : 'Chưa đạt 80%. Xem lại phần Lỗi hay gặp rồi làm lại.';
       }
       const [nx] = nextLessons(store.get(), P.lessons);
-      frame(`<div class="card result-big"><h2>${isPractice ? 'Xong luyện tập' : `Kiểm tra cuối: ${pct}%`}</h2><p class="meta">${msg}</p>
+      frame(`<div class="card result-big ${pct >= 80 ? 'pass' : ''}"><h2>${isPractice ? 'Xong luyện tập' : `Kiểm tra cuối: ${pct}%`}</h2><p class="meta">${msg}</p>
         <div class="aio-levels">${LEVELS.slice(1).map((t, k) => `<span class="${g().lv > k ? 'on' : ''}">${t}</span>`).join('')}</div>
         <div class="row" style="justify-content:center;margin-top:10px">
           ${isPractice ? '<button class="btn" data-to="3">Xem lỗi hay gặp →</button>' : pct >= 80 && nx ? `<a class="btn" href="${lessonHref(nx)}">Bài tiếp: ${esc(nx.title)} →</a>` : '<button class="btn" data-to="4">Làm lại</button>'}

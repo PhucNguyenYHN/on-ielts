@@ -30,6 +30,7 @@ import { icon } from './icons.js';
 import { CONFIG } from './config.js';
 import { xung } from './util.js';
 import { unlock } from './lock.js';
+import { enter as motionEnter, applyMotion } from './motion.js';
 
 // Tên hồ sơ trên thanh đầu, để biết đang học bằng tài khoản nào
 import('./audio.js').then(m => m.mountAudio(document.querySelector('header.top')));
@@ -49,7 +50,7 @@ const NAV = [['home', '#/', 'home', 'Trang chủ', 'path'], ['type', '#/hub/type
   ['speak', '#/speak', 'mic', 'Luyện nói', 'speak'], null, ['xp', '#/xp', 'trophy', 'Tiến độ & XP', 'test'], ['path', '#/path', 'route', 'Lộ trình học tập', 'path'], ['settings', '#/settings', 'gear', 'Cài đặt', 'path']];
 if (CONFIG.aio) {
   document.body.classList.add('aio');
-  document.head.insertAdjacentHTML('beforeend', '<link rel="stylesheet" href="aio.css?v=20261128b"><link rel="stylesheet" href="css/dict.css?v=1"><link rel="stylesheet" href="css/reader.css?v=1"><link rel="stylesheet" href="css/phon.css?v=1">');
+  document.head.insertAdjacentHTML('beforeend', '<link rel="stylesheet" href="aio.css?v=20261128b"><link rel="stylesheet" href="motion.css?v=20261129a"><link rel="stylesheet" href="css/dict.css?v=1"><link rel="stylesheet" href="css/reader.css?v=1"><link rel="stylesheet" href="css/phon.css?v=1">');
   document.body.insertAdjacentHTML('afterbegin', `<aside class="aio-nav"><a class="brand2" href="#/"><img src="icons/icon-180.png?v=1" alt="">Hi-English</a>
     ${NAV.map(n => n ? `<a class="it" data-n="${n[0]}" data-skill="${n[4]}" href="${n[1]}"><span class="ico">${icon(n[2], 16)}</span>${n[3]}</a>` : '<hr>').join('')}
     <div class="me" data-me></div></aside>`);
@@ -92,6 +93,7 @@ async function render() {
   if (my !== token) return;
   root.replaceChildren(view);
   window.scrollTo(0, 0);
+  if (CONFIG.aio) motionEnter(view, current);
 }
 
 // Tài khoản không xưng "em" (Phúc): đổi mọi chữ "em" trên màn hình thành cách xưng của tài khoản.
@@ -121,6 +123,7 @@ store.onStatus(s => { syncEl.dataset.s = s; syncEl.textContent = LABEL[s]; });
 
 // Tài khoản có mã PIN: mở khóa xong mới vào app và đồng bộ
 unlock(root).then(() => {
+  if (CONFIG.aio) applyMotion();
   render();
   store.pullState().then(changed => { if (changed) render(); store.flush(); });
   // Tải điểm Writing mới; có bài mới chấm thì vẽ lại màn Hôm nay để hiện thẻ báo

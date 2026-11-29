@@ -9,6 +9,7 @@ import { ring } from '../fx.js';
 import { loadPath, lessonMins, nextLessons, summary, DAILY_MINUTES, KINDS } from '../path.js';
 import { lessonHref } from './path.js';
 import { levelOf, xpMonth, xpToday } from '../xp.js';
+import { mascot } from '../motion.js';
 
 export default async function home2(view) {
   const P = await loadPath();
@@ -58,7 +59,7 @@ export default async function home2(view) {
   const d0 = new Date();
 
   view.innerHTML = `
-    <div class="aio-hero"><h1>Chào ${esc(CONFIG.learner)}, học tiếp nhé.</h1>
+    <div class="aio-hero">${mascot(64, 'data-hello')}<h1>Chào ${esc(CONFIG.learner)}, học tiếp nhé.</h1>
       <div class="row" style="gap:14px;align-items:center;flex-wrap:wrap">
         <span class="kpi" style="padding:6px 10px"><b>${d0.getDate()}</b><span>Tháng ${d0.getMonth() + 1}</span></span>
         <span class="kpi" style="padding:6px 10px"><b>🔥 ${st}</b><span>Chuỗi ngày</span></span>
@@ -66,7 +67,7 @@ export default async function home2(view) {
         <span class="meta">Tuần này <b>${weekDays}/7</b> ngày</span></div></div>
 
     <a class="card aio-xp" href="#/xp"><span class="aio-lv">Cấp <b>${lv.level}</b></span>
-      <span class="body"><b>${xt} XP</b> <span class="muted small">· hôm nay +${xpToday(s)} · tháng này ${xpMonth(s)}</span>
+      <span class="body"><b><span data-count="${xt}">${xt}</span> XP</b> <span class="muted small">· hôm nay +${xpToday(s)} · tháng này ${xpMonth(s)}</span>
         <div class="bar"><i style="width:${(xt - lv.from) / (lv.to - lv.from) * 100}%"></i></div>
         <span class="muted small">Còn ${lv.left} XP lên cấp ${lv.level + 1}</span></span></a>
 
@@ -77,7 +78,7 @@ export default async function home2(view) {
     <div class="card">
       <div class="plan-head"><div><h2 style="margin:0">Kế hoạch hôm nay.</h2></div>
         <span class="donering">${ring(plan.length ? doneN / plan.length : 0, { size: 58, stroke: 6, label: `${doneN}/${plan.length}` })}</span></div>
-      ${plan.map(x => `<a class="card task ${x.done ? 'done' : ''}" data-skill="${x.skill}" href="${x.href}">
+      ${plan.map(x => `<a class="card task ${x.done ? 'done' : ''} ${x.next ? 'attn' : ''}" data-skill="${x.skill}" href="${x.href}">
         <span class="chip">${x.done ? '✓' : icon(x.skill === 'vocab' ? 'cards' : x.skill === 'speak' ? 'mic' : x.skill === 'grammar' ? 'grammar' : x.skill === 'read' ? 'translate' : 'keyboard', 20)}</span>
         <span class="body"><span class="muted small">${x.k}</span><h3>${x.title}</h3><div class="meta">${x.meta}</div></span>
         ${x.next ? '<span class="badge warn">Tiếp theo</span>' : `<span class="muted small">🕒 ~${x.mins} phút</span>`}</a>`).join('')}
@@ -87,9 +88,9 @@ export default async function home2(view) {
 
     <a class="card" href="#/path" data-skill="path" style="display:block">
       <div class="row" style="justify-content:space-between"><h2 style="margin:0">Lộ trình.</h2><span class="muted small">Mở →</span></div>
-      <div class="row" style="align-items:flex-end;gap:10px"><b class="aio-big">${sm.pct}%</b><span class="meta">chặng đường hoàn thành ${esc(P.path.level)}</span></div>
+      <div class="row" style="align-items:flex-end;gap:10px"><b class="aio-big"><span data-count="${sm.pct}">${sm.pct}</span>%</b><span class="meta">chặng đường hoàn thành ${esc(P.path.level)}</span></div>
       <div class="bar"><i style="width:${sm.pct}%"></i></div>
-      <div class="kpis" style="margin:0"><div class="kpi"><b>${sm.done}/${sm.total}</b><span>Bài đã học</span></div><div class="kpi"><b>${learnedCount(s.srs)}</b><span>Từ đã thuộc</span></div></div>
+      <div class="kpis" style="margin:0"><div class="kpi"><b><span data-count="${sm.done}">${sm.done}</span>/${sm.total}</b><span>Bài đã học</span></div><div class="kpi"><b>${learnedCount(s.srs)}</b><span>Từ đã thuộc</span></div></div>
       ${P.path.chapters.map((c, ci) => { const d = c.lessons.filter(l => s.path?.[l.id]?.done).length; return `<div class="aio-chrow ${next && next.chapter.id === c.id ? 'on' : ''}"><span class="muted small">Chương ${ci + 1}</span><b>${esc(c.title)}</b><span class="muted small">${d}/${c.lessons.length}</span></div>`; }).join('')}
     </a>
     </div>`;

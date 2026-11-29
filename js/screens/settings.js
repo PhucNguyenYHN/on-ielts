@@ -4,6 +4,7 @@ import { forgetPin } from '../lock.js';
 import { esc, bi } from '../util.js';
 import { audioPrefs, setAudioPrefs, say } from '../tts.js';
 import { DAILY_MINUTES, setDailyMinutes } from '../path.js';
+import { motionPref, setMotion } from '../motion.js';
 
 // Cài đặt thêm cho hồ sơ học kiểu AIO: trình độ, mục tiêu, phút mỗi ngày, giọng, tốc độ đọc, IPA
 const LV = [['A1', 'Mới bắt đầu', 'Chào hỏi, giới thiệu tên, quê, nghề bằng câu rất ngắn.'],
@@ -22,6 +23,8 @@ function aioBlock(s) {
     <div class="card"><h3>Mục tiêu học</h3><div class="aio-chips" data-goals>${GOALS.map(g => `<button class="btn ghost ${goals.includes(g) ? 'on' : ''}" data-g="${esc(g)}">${goals.includes(g) ? '✓ ' : ''}${esc(g)}</button>`).join('')}</div></div>
     <div class="card"><h3>Thời gian mỗi ngày</h3><div class="row">${[10, 15, 20, 30, 45, 60].map(n => `<button class="btn ${n === DAILY_MINUTES ? '' : 'ghost'}" data-min="${n}">${n} phút</button>`).join('')}</div>
       <p class="muted small">Dùng để tính kế hoạch hôm nay và dự báo số tuần xong lộ trình.</p></div>
+    <div class="card"><h3>Chuyển động</h3><div class="row">${[['full', 'Đầy đủ'], ['reduce', 'Giảm']].map(([k, t]) => `<button class="btn ${motionPref() === k ? '' : 'ghost'}" data-mo="${k}">${t}</button>`).join('')}</div>
+      <p class="muted small">Giảm: tắt hiệu ứng động, linh vật đứng yên.</p></div>
     <div class="card"><h3>Giọng đọc mẫu</h3>
       <div class="row">${[['en-GB', '🇬🇧 Anh–Anh'], ['en-US', '🇺🇸 Anh–Mỹ']].map(([k, t]) => `<button class="btn ${(p.accent || 'en-GB') === k ? '' : 'ghost'}" data-acc="${k}">${t}</button>`).join('')}</div>
       <p class="eyebrow" style="margin-top:12px">Tốc độ đọc</p>
@@ -33,6 +36,7 @@ function bindAio(view) {
   view.querySelectorAll('[data-lv]').forEach(b => { b.onclick = () => { store.update(s => { s.prefs.level = b.dataset.lv; }); re(); }; });
   view.querySelectorAll('[data-g]').forEach(b => { b.onclick = () => { store.update(s => { const g = new Set(s.prefs.goals || ['Giao tiếp với bệnh nhân', 'Nghe hội thảo y khoa']); g.has(b.dataset.g) ? g.delete(b.dataset.g) : g.add(b.dataset.g); s.prefs.goals = [...g]; }); re(); }; });
   view.querySelectorAll('[data-min]').forEach(b => { b.onclick = () => { setDailyMinutes(+b.dataset.min); re(); }; });
+  view.querySelectorAll('[data-mo]').forEach(b => { b.onclick = () => { setMotion(b.dataset.mo); re(); }; });
   view.querySelectorAll('[data-acc]').forEach(b => { b.onclick = () => { store.update(s => { s.prefs.accent = b.dataset.acc; }); re(); }; });
   view.querySelectorAll('[data-sp]').forEach(b => { b.onclick = () => { setAudioPrefs({ speed: +b.dataset.sp }); re(); }; });
   view.querySelector('[data-try]').onclick = () => say('Good morning. How are you feeling today?', { lang: store.get().prefs.accent || 'en-GB' });

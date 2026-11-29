@@ -124,7 +124,7 @@ export default async function flash(view, [id]) {
     q.length = 0;
     const nice = doneCards.filter(c => c.worst >= 2).length;
     if (lesson && lesson.words.every(w => store.get().srs[w])) saveLesson(store, lesson.id, doneCards.length ? Math.round(nice / doneCards.length * 100) : 100);
-    view.innerHTML = `<div class="card result-big"><h2>Xong phiên flashcard</h2>
+    view.innerHTML = `<div class="card result-big ${doneCards.length ? 'pass' : ''}"><h2>Xong phiên flashcard</h2>
       <div class="kpis"><div class="kpi"><b>${doneCards.length}</b><span>Thẻ đã ghi vào lịch ôn</span></div><div class="kpi"><b>${nice}</b><span>Nhớ ngay</span></div><div class="kpi"><b>${repeats}</b><span>Lượt lặp</span></div></div>
       <div class="row" style="justify-content:center;margin-top:10px"><a class="btn" href="#/path">Về Lộ trình</a><a class="btn ghost" href="#/">Về Hôm nay</a></div></div>`;
     if (doneCards.length) confetti(50);

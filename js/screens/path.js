@@ -17,17 +17,17 @@ export default async function pathScreen(view, [sub, id]) {
     <div class="card aio-head" data-skill="test">
       <div class="row" style="justify-content:space-between;align-items:flex-start">
         <h1 style="margin:0">Lộ trình học tập.</h1>
-        ${next ? `<a class="btn" href="${lessonHref(next)}">Học tiếp →</a>` : ''}
+        ${next ? `<a class="btn attn" href="${lessonHref(next)}">Học tiếp →</a>` : ''}
       </div>
       ${next ? `<p class="meta" style="margin:6px 0 0">Tiếp theo: <b>${esc(next.title)}</b> · ${lessonMins(next)} phút</p>` : '<p class="meta">Đã xong cả chặng A2 🎉</p>'}
     </div>
 
     <div class="card">
       <div class="aio-levels">${P.path.levels.map(lv => P.levels.includes(lv) ? `<button class="${lv === P.path.level ? 'on' : ''}" data-lvl="${lv}">${lv}${s.lvtest?.[lv]?.pass ? ' ✓' : ''}</button>` : `<span class="off">${lv} <small>sắp có</small></span>`).join('')}${P.levels.includes('TMCT') ? `<button class="${P.path.level === 'TMCT' ? 'on' : ''}" data-lvl="TMCT">🫀 Chuyên ngành tim mạch can thiệp</button>` : ''}</div>
-      <div class="row" style="align-items:flex-end;gap:10px;margin-top:10px"><b class="aio-big">${sm.pct}%</b><span class="meta">chặng đường hoàn thành ${esc(P.path.level)}</span></div>
+      <div class="row" style="align-items:flex-end;gap:10px;margin-top:10px"><b class="aio-big"><span data-count="${sm.pct}">${sm.pct}</span>%</b><span class="meta">chặng đường hoàn thành ${esc(P.path.level)}</span></div>
       <div class="bar"><i style="width:${sm.pct}%"></i></div>
       <div class="kpis" style="margin:4px 0 0">
-        <div class="kpi"><b>${sm.done}/${sm.total}</b><span>Bài đã học</span></div>
+        <div class="kpi"><b><span data-count="${sm.done}">${sm.done}</span>/${sm.total}</b><span>Bài đã học</span></div>
         <div class="kpi"><b>${sm.known}/${sm.words}</b><span>Từ đã học, đã biết</span></div>
       </div>
       <p class="meta" style="margin:10px 0 0">⏱ ${DAILY_MINUTES} phút mỗi ngày: còn khoảng <b>${sm.weeks} tuần</b> để xong ${esc(P.path.level)}. Mục tiêu: ${esc(P.path.goal)}.</p>

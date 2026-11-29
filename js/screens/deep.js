@@ -184,7 +184,7 @@ export default async function deep(view, [id]) {
     const left = lesson.words.filter(w => W(w) && !s.srs[w]);
     if (!left.length) saveLesson(store, lesson.id, list.length ? Math.round(list.filter(w => err[w] === 0).length / list.length * 100) : 100);
     const [nx] = nextLessons(store.get(), P.lessons);
-    view.innerHTML = `<div class="card result-big"><h2>${list.length ? 'Xong vòng học 🎉' : 'Đã phân loại xong'}</h2>
+    view.innerHTML = `<div class="card result-big pass"><h2>${list.length ? 'Xong vòng học 🎉' : 'Đã phân loại xong'}</h2>
       ${list.length ? `<div class="aio-list">${list.map(w => `<div><b>${esc(w)}</b> <span class="muted small">${esc(W(w).vn)}</span> ${err[w] ? `<span class="badge warn">sai ${err[w]} dạng</span>` : '<span class="badge done">nhớ</span>'}</div>`).join('')}</div>` : ''}
       <p class="meta">${left.length ? `Còn ${left.length} từ của bài chưa học (đã bỏ qua).` : 'Cả bài đã vào lịch ôn. Từ sai nhiều sẽ quay lại sớm trong Ôn thẻ.'}</p>
       <div class="row" style="justify-content:center;margin-top:10px">${left.length ? `<a class="btn" href="#/deep/${lesson.id}" data-again>Học tiếp ${left.length} từ</a>` : nx ? `<a class="btn" href="${lessonHref(nx)}">Bài tiếp: ${esc(nx.title)} →</a>` : ''}

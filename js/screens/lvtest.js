@@ -80,7 +80,7 @@ export default async function lvtest(view) {
     store.update(s => { (s.lvtest ||= {})[lvl] = { pct: Math.max(pct, s.lvtest[lvl]?.pct || 0), ts: Date.now(), pass: pass || !!s.lvtest[lvl]?.pass }; });
     if (pass) addXP(store, 50);
     const next = P.path.levels.includes(lvl) ? P.path.levels[P.path.levels.indexOf(lvl) + 1] : null;
-    view.innerHTML = `<div class="card result-big"><h2>${pass ? `Đạt cấp ${esc(lvl)} 🎉` : 'Chưa đạt lần này'}</h2><p class="meta">${right}/${Q.length} câu đúng · ${pct}%</p>
+    view.innerHTML = `<div class="card result-big ${pass ? 'pass' : ''}"><h2>${pass ? `Đạt cấp ${esc(lvl)} 🎉` : 'Chưa đạt lần này'}</h2><p class="meta">${right}/${Q.length} câu đúng · ${pct}%</p>
       <div class="kpis">${Object.entries(by).map(([k, [a, b]]) => `<div class="kpi"><b>${a}/${b}</b><span>${esc(k)}</span></div>`).join('')}</div>
       <p class="meta">${pass ? (next ? `Anh có thể chuyển sang lộ trình ${esc(next)}.` : '') : 'Ôn lại phần có điểm thấp rồi làm lại. Cần từ 80%.'}</p>
       <div class="row" style="justify-content:center;margin-top:10px"><a class="btn" href="#/path">Về Lộ trình</a>${pass && next && P.levels.includes(next) ? `<a class="btn ghost" href="#/path" data-up="${next}">Học lộ trình ${next} →</a>` : pass ? '<a class="btn ghost" href="#/settings">Cài đặt trình độ</a>' : '<a class="btn ghost" href="#/lvtest" data-again>Làm lại</a>'}</div></div>`;

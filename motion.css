@@ -1,0 +1,102 @@
+/* Chuyển động cho hồ sơ aio (body.aio). Nạp sau aio.css, cùng chỗ trong app.js.
+   Chỉ animate transform/opacity. Tắt hết khi html[data-motion="reduce"] (người học chọn Giảm trong Cài đặt; không theo cài đặt hệ điều hành, giống AIO). */
+
+body.aio {
+  --dur-base: .24s; --dur-hero: .36s;
+  --ease-soft: cubic-bezier(.45, 0, .55, 1);
+  --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+  --ease-io: cubic-bezier(.65, 0, .35, 1);
+}
+
+@keyframes m-rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes m-pop-in { from { opacity: 0; transform: scale(.88); } to { opacity: 1; transform: scale(1); } }
+@keyframes m-pop { 0% { transform: scale(1); } 45% { transform: scale(1.12); } 100% { transform: scale(1); } }
+@keyframes m-shake { 0%, 100% { transform: translateX(0); } 15% { transform: translateX(-4px); } 30% { transform: translateX(4px); } 45% { transform: translateX(-4px); } 60% { transform: translateX(4px); } 75% { transform: translateX(-2px); } 90% { transform: translateX(2px); } }
+@keyframes m-lift { 0% { transform: translateY(0); } 40% { transform: translateY(-.28em); } 75% { transform: translateY(.05em); } 100% { transform: translateY(0); } }
+/* vệt sáng nằm ngoài nút ở 0% và sau 12%; chỉ quét trong 12% đầu */
+@keyframes m-sheen { 0% { transform: translateX(0) skewX(-20deg); } 12%, 100% { transform: translateX(480%) skewX(-20deg); } }
+@keyframes m-rays { to { transform: rotate(1turn); } }
+@keyframes m-burst { from { transform: scale(.5); opacity: .9; } to { transform: scale(1.45); opacity: 0; } }
+@keyframes m-cup { from { transform: scale(.6) rotate(-8deg); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes m-jiggle { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-6deg); } 75% { transform: rotate(6deg); } }
+@keyframes m-ring { from { stroke-dashoffset: var(--len); } }
+/* linh vật */
+@keyframes m-blink { 0%, 92%, 96%, 100% { transform: scaleY(1); } 94% { transform: scaleY(.1); } }
+@keyframes m-breathe { 0%, 100% { transform: scale(1); } 25% { transform: scale(1.025); } 50% { transform: scale(.985); } 75% { transform: scale(1.02); } }
+@keyframes m-hop { 0%, 100% { transform: translateY(0); } 45% { transform: translateY(-14px); } }
+@keyframes m-jump { 0%, 100% { transform: translateY(0) scale(1, 1); } 20% { transform: translateY(0) scale(1.08, .86); } 55% { transform: translateY(-34px) scale(.95, 1.06); } 80% { transform: translateY(0) scale(1.06, .92); } }
+@keyframes m-startle { 0% { transform: translateY(0); } 30% { transform: translateY(-20px); } 65% { transform: translateY(3px); } 100% { transform: translateY(0); } }
+@keyframes m-wave { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-28deg); } }
+@keyframes m-droop { to { transform: rotate(6deg) translateY(4px); } }
+
+/* vào trang: các khối xuất hiện lần lượt (js/motion.js gán .m-in và --k) */
+.aio .m-in { animation: m-rise var(--dur-hero) var(--ease-soft) backwards; animation-delay: calc(var(--k, 0) * 35ms); }
+
+/* thẻ mảng trang chủ */
+.aio .aio-sec { transition: transform var(--dur-base) var(--ease-spring), box-shadow var(--dur-base) var(--ease-soft); }
+.aio .aio-sec:hover { transform: translateY(-4px) rotate(-.6deg); box-shadow: 0 9px 0 var(--ce), 0 14px 22px rgb(60 45 20 / .14); }
+.aio .aio-sec:hover .art { animation: m-jiggle .5s var(--ease-soft); }
+.aio .aio-sec::before { content: ""; position: absolute; top: -2px; left: 50%; width: 48px; height: 15px; margin-left: -24px; transform: rotate(-4deg);
+  background: repeating-linear-gradient(90deg, rgb(255 255 255 / .0) 0 6px, rgb(255 255 255 / .35) 6px 9px), color-mix(in srgb, var(--c) 30%, rgb(255 255 255 / .85));
+  border-radius: 2px; box-shadow: 0 1px 2px rgb(0 0 0 / .08); opacity: .9; pointer-events: none; }
+.aio .aio-sec::after { content: ""; position: absolute; top: 9px; right: 10px; width: 14px; height: 14px; background: var(--c); opacity: .55; pointer-events: none;
+  clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); }
+.aio a.card { transition: transform var(--dur-base) var(--ease-soft), box-shadow var(--dur-base) var(--ease-soft), border-color var(--dur-base); }
+.aio a.card:hover { transform: translateY(-2px); }
+
+/* nút chính: vệt sáng */
+.aio .attn { position: relative; overflow: hidden; }
+.aio .attn::before { content: ""; position: absolute; top: 0; bottom: 0; left: -50%; width: 30%; pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / .35), transparent); animation: m-sheen 3.5s linear infinite; }
+
+/* phản hồi đúng / sai */
+.aio .aio-opts button.ok { animation: m-pop .4s var(--ease-spring); }
+.aio .aio-opts button.bad { animation: m-shake .45s var(--ease-soft); }
+.aio .aio-slot.ok, .aio .aio-mask.ok { animation: m-lift .4s var(--ease-soft); }
+.aio .aio-slot.bad, .aio .aio-mask.bad { animation: m-shake .45s var(--ease-soft); }
+.aio .good-t { display: inline-block; animation: m-pop-in var(--dur-base) var(--ease-spring); }
+.aio .bad-t { display: inline-block; animation: m-shake .45s var(--ease-soft); }
+
+/* thanh và vòng tiến độ */
+.aio .bar i { transition: width .6s var(--ease-io); }
+.aio .ring-fg { animation: m-ring .8s var(--ease-io); }
+
+/* kết quả */
+.aio .result-big { animation: m-pop-in var(--dur-hero) var(--ease-spring); }
+.aio .result-big.pass { position: relative; overflow: hidden; }
+.aio .result-big.pass > * { position: relative; z-index: 1; }
+.aio .result-big.pass::before { content: ""; position: absolute; z-index: 0; top: -40px; left: 50%; width: 220px; height: 220px; margin-left: -110px; border-radius: 50%; pointer-events: none;
+  background: repeating-conic-gradient(rgb(250 204 21 / .5) 0 12deg, transparent 12deg 30deg);
+  -webkit-mask-image: radial-gradient(circle, #000 25%, transparent 72%); mask-image: radial-gradient(circle, #000 25%, transparent 72%);
+  animation: m-rays 26s linear infinite; }
+.aio .result-big.pass::after { content: ""; position: absolute; z-index: 0; top: -20px; left: 50%; width: 120px; height: 120px; margin-left: -60px; border-radius: 50%; pointer-events: none;
+  border: 3px solid rgb(250 204 21 / .8); animation: m-burst .9s var(--ease-soft) both; }
+
+/* linh vật Tim */
+.tim { width: 64px; height: 64px; display: block; overflow: visible; }
+.tim .rig, .tim .body, .tim .eyes, .tim .arm-r { transform-box: view-box; }
+.tim .rig { transform-origin: 50px 92px; }
+.tim .body { transform-origin: 50px 88px; }
+.tim .eyes { transform-origin: 50px 38px; }
+.tim .arm-r { transform-origin: 89px 50px; }
+.tim .o-mouth, .tim .sad-mouth { display: none; }
+.tim-ngac .o-mouth { display: inline; } .tim-ngac .smile { display: none; }
+.tim-buon .sad-mouth { display: inline; } .tim-buon .smile { display: none; }
+.tim-mung .o-mouth { display: inline; } .tim-mung .smile { display: none; }
+.aio .tim .body { animation: m-breathe 3s var(--ease-soft) infinite; }
+.aio .tim .eyes { animation: m-blink 4s linear infinite; }
+.aio .tim-vui .rig { animation: m-hop .6s var(--ease-soft); }
+.aio .tim-mung .rig { animation: m-jump .8s var(--ease-soft) 2; }
+.aio .tim-ngac .rig { animation: m-startle .7s var(--ease-soft); }
+.aio .tim-buon .rig { animation: m-droop .4s var(--ease-soft) forwards; }
+.aio .tim-chao .arm-r { animation: m-wave .5s var(--ease-soft) 3; }
+.aio .aio-hero { position: relative; padding-right: 92px; }
+.aio .aio-hero > .tim { position: absolute; right: 14px; top: 10px; }
+.tim-float { position: fixed; right: 14px; bottom: calc(86px + env(safe-area-inset-bottom)); width: 44px; height: 44px; z-index: 30; pointer-events: none; }
+.tim-float .tim { width: 100%; height: 100%; }
+@media (min-width: 900px) { .tim-float { width: 56px; height: 56px; right: 22px; bottom: 22px; } }
+
+/* giảm chuyển động */
+html[data-motion="reduce"] .aio *, html[data-motion="reduce"] .aio *::before, html[data-motion="reduce"] .aio *::after,
+html[data-motion="reduce"] .tim-float *, html[data-motion="reduce"] .tim-float *::before {
+  animation: none !important; transition-duration: 0s !important; transition-delay: 0s !important; }
