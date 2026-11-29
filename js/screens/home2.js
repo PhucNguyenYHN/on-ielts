@@ -11,6 +11,15 @@ import { lessonHref } from './path.js';
 import { levelOf, xpMonth, xpToday } from '../xp.js';
 import { mascot } from '../motion.js';
 
+// Ngọn lửa chuỗi ngày: to dần theo chuỗi, từ 14 ngày có tia lửa, chuỗi 0 thì xám và đứng yên.
+function flame(n) {
+  const size = n >= 7 ? 'l' : n >= 3 ? 'm' : 's';
+  const sparks = n >= 14 ? [0, 1, 2].map(i => `<i class="spark" style="--s:${i}"></i>`).join('') : '';
+  return `<span class="flame ${size} ${n ? '' : 'off'}" aria-hidden="true"><svg viewBox="0 0 24 24">
+    <path class="f-out" d="M12 1C13 6 20 9 20 16A8 8 0 0 1 4 16C4 12 7 10 8 6C10 8 10.5 9 11 9C11.5 6 11 4 12 1z" fill="#f97316"/>
+    <path class="f-in" d="M12 10C12.5 13 16 14 16 17.5A4 4 0 0 1 8 17.5C8 15.5 9.5 15 10 12.5C11 13.5 11.3 13.5 11.5 13.5C11.7 12 11.5 11 12 10z" fill="#fde047"/></svg>${sparks}</span>`;
+}
+
 export default async function home2(view) {
   const P = await loadPath();
   const s = store.get();
@@ -40,7 +49,11 @@ export default async function home2(view) {
   const DAYS = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'];
   const dayOf = k => { const d = new Date(mon); d.setDate(mon.getDate() + k); return d; };
   const studied = d => (s.days[today(d)] || 0) >= 1;
-  const week = DAYS.map((lb, k) => { const d = dayOf(k), on = studied(d); return `<div class="d ${on ? 'on' : ''} ${today(d) === today() ? 'now' : ''}">${lb}<i>${on ? '✓' : d.getDate()}</i></div>`; }).join('');
+  // dấu ✓ hôm nay chỉ "đóng dấu" một lần mỗi ngày (nhớ trong localStorage)
+  const stampKey = `stamp:${CONFIG.learner}`;
+  const stampNow = studied(new Date()) && localStorage.getItem(stampKey) !== today();
+  if (stampNow) localStorage.setItem(stampKey, today());
+  const week = DAYS.map((lb, k) => { const d = dayOf(k), on = studied(d), now = today(d) === today(); return `<div class="d ${on ? 'on' : ''} ${now ? 'now' : ''} ${now && stampNow ? 'stamp' : ''}">${lb}<i>${on ? '✓' : d.getDate()}</i></div>`; }).join('');
   const weekDays = DAYS.filter((_, k) => studied(dayOf(k))).length;
   const [next] = nextLessons(s, P.lessons);
   const xt = s.xp?.total || 0, lv = levelOf(xt);
@@ -62,7 +75,7 @@ export default async function home2(view) {
     <div class="aio-hero">${mascot(64, 'data-hello')}<h1>Chào ${esc(CONFIG.learner)}, học tiếp nhé.</h1>
       <div class="row" style="gap:14px;align-items:center;flex-wrap:wrap">
         <span class="kpi" style="padding:6px 10px"><b>${d0.getDate()}</b><span>Tháng ${d0.getMonth() + 1}</span></span>
-        <span class="kpi" style="padding:6px 10px"><b>🔥 ${st}</b><span>Chuỗi ngày</span></span>
+        <span class="kpi" style="padding:6px 10px"><b>${flame(st)} ${st}</b><span>Chuỗi ngày</span></span>
         <div class="week" style="flex:1;min-width:260px">${week}</div>
         <span class="meta">Tuần này <b>${weekDays}/7</b> ngày</span></div></div>
 

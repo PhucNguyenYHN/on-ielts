@@ -72,31 +72,104 @@ body.aio {
 .aio .result-big.pass::after { content: ""; position: absolute; z-index: 0; top: -20px; left: 50%; width: 120px; height: 120px; margin-left: -60px; border-radius: 50%; pointer-events: none;
   border: 3px solid rgb(250 204 21 / .8); animation: m-burst .9s var(--ease-soft) both; }
 
-/* linh vật Tim */
-.tim { width: 64px; height: 64px; display: block; overflow: visible; }
-.tim .rig, .tim .body, .tim .eyes, .tim .arm-r { transform-box: view-box; }
-.tim .rig { transform-origin: 50px 92px; }
-.tim .body { transform-origin: 50px 88px; }
-.tim .eyes { transform-origin: 50px 38px; }
-.tim .arm-r { transform-origin: 89px 50px; }
-.tim .o-mouth, .tim .sad-mouth { display: none; }
-.tim-ngac .o-mouth { display: inline; } .tim-ngac .smile { display: none; }
-.tim-buon .sad-mouth { display: inline; } .tim-buon .smile { display: none; }
-.tim-mung .o-mouth { display: inline; } .tim-mung .smile { display: none; }
-.aio .tim .body { animation: m-breathe 3s var(--ease-soft) infinite; }
-.aio .tim .eyes { animation: m-blink 4s linear infinite; }
-.aio .tim-vui .rig { animation: m-hop .6s var(--ease-soft); }
-.aio .tim-mung .rig { animation: m-jump .8s var(--ease-soft) 2; }
-.aio .tim-ngac .rig { animation: m-startle .7s var(--ease-soft); }
-.aio .tim-buon .rig { animation: m-droop .4s var(--ease-soft) forwards; }
-.aio .tim-chao .arm-r { animation: m-wave .5s var(--ease-soft) 3; }
+/* linh vật Gà Bông (viewBox 100x100) */
+.ga { width: 64px; height: 64px; display: block; overflow: visible; }
+.ga .rig, .ga .body, .ga .eyes, .ga .m-comb, .ga .wing-l, .ga .wing-r { transform-box: view-box; }
+.ga .rig { transform-origin: 50px 94px; }
+.ga .body { transform-origin: 50px 88px; }
+.ga .eyes { transform-origin: 50px 41px; }
+.ga .m-comb { transform-origin: 50px 26px; }
+.ga .wing-l { transform-origin: 19px 56px; --fl: 1; }
+.ga .wing-r { transform-origin: 81px 56px; --fl: -1; }
+.ga .o-mouth, .ga .sad-mouth { display: none; }
+.ga-ngac .o-mouth, .ga-mung .o-mouth { display: inline; }
+.ga-buon .sad-mouth { display: inline; }
+.aio .ga .body { animation: m-breathe 3s var(--ease-soft) infinite; }
+.aio .ga .eyes { animation: m-blink 4s linear infinite; }
+.aio .ga-vui .rig { animation: m-hop .6s var(--ease-soft); }
+.aio .ga-vui .m-comb { animation: m-comb .5s var(--ease-soft) 2; }
+.aio .ga-mung .rig { animation: m-jump .8s var(--ease-soft) 2; }
+.aio .ga-mung .wing-l, .aio .ga-mung .wing-r { animation: m-flap .3s var(--ease-soft) 8; }
+.aio .ga-mung .m-comb { animation: m-comb .4s var(--ease-soft) 5; }
+.aio .ga-ngac .rig { animation: m-startle .7s var(--ease-soft); }
+.aio .ga-buon .rig { animation: m-droop .4s var(--ease-soft) forwards; }
+.aio .ga-chao .wing-r { animation: m-wave .5s var(--ease-soft) 3; }
 .aio .aio-hero { position: relative; padding-right: 92px; }
-.aio .aio-hero > .tim { position: absolute; right: 14px; top: 10px; }
-.tim-float { position: fixed; right: 14px; bottom: calc(86px + env(safe-area-inset-bottom)); width: 44px; height: 44px; z-index: 30; pointer-events: none; }
-.tim-float .tim { width: 100%; height: 100%; }
-@media (min-width: 900px) { .tim-float { width: 56px; height: 56px; right: 22px; bottom: 22px; } }
+.aio .aio-hero > .ga { position: absolute; right: 14px; top: 10px; }
+.ga-float { position: fixed; right: 14px; bottom: calc(86px + env(safe-area-inset-bottom)); width: 44px; height: 44px; z-index: 30; pointer-events: none; }
+.ga-float .ga { width: 100%; height: 100%; }
+@media (min-width: 900px) { .ga-float { width: 56px; height: 56px; right: 22px; bottom: 22px; } }
+
+/* lộ trình dạng bản đồ */
+.aio .aio-dots { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 6px; }
+.aio .aio-dots i { width: 9px; height: 9px; border-radius: 50%; background: #e6dccb; }
+.aio .aio-dots i.on { background: var(--c); }
+.aio .aio-map { --amp: 90px; --mw: 180px; position: relative; margin-top: 12px; }
+.aio .aio-road { position: absolute; top: 0; left: 50%; width: var(--mw); height: 100%; margin-left: calc(var(--mw) / -2); overflow: visible; pointer-events: none; z-index: 0; }
+.aio .aio-road path { stroke: #d6c9b1; stroke-width: 4; stroke-dasharray: 3 9; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.aio .aio-stop { position: relative; z-index: 1; height: 96px; display: flex; align-items: center; justify-content: center; text-decoration: none; color: inherit; }
+.aio .aio-pin { position: relative; width: 64px; height: 64px; transform: translateX(calc(var(--f) * var(--amp))); }
+.aio .aio-node { position: relative; display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; box-sizing: border-box;
+  background: var(--cs); border: 3px solid var(--c); color: var(--c); font: 800 1.25rem 'Bricolage Grotesque', sans-serif; box-shadow: 0 4px 0 var(--ce); opacity: .65;
+  transition: transform var(--dur-base) var(--ease-spring); }
+.aio .aio-stop:hover .aio-node { transform: scale(1.06); opacity: 1; }
+.aio .aio-stop.done .aio-node { background: var(--c); color: #fff; opacity: 1; }
+.aio .aio-stop.next .aio-node { transform: scale(1.15); opacity: 1; background: #fff; }
+.aio .aio-stop.next:hover .aio-node { transform: scale(1.2); }
+.aio .aio-lab { position: absolute; top: 50%; width: 150px; transform: translateY(-50%); display: grid; gap: 2px; line-height: 1.25; }
+.aio .aio-pin.to-r .aio-lab { left: calc(100% + 12px); }
+.aio .aio-pin.to-l .aio-lab { right: calc(100% + 12px); text-align: right; }
+.aio .aio-lab b { font-size: .92rem; }
+.aio .aio-lab small { font-size: .74rem; color: var(--c); font-weight: 600; }
+.aio .aio-start { position: absolute; z-index: 2; left: 50%; top: -36px; margin-left: -34px; width: 68px; padding: 4px 0; text-align: center; border-radius: 10px; background: var(--ink); color: #fff; font-size: .75rem; font-weight: 800; animation: m-bob 1.6s var(--ease-soft) infinite; }
+.aio .aio-start::after { content: ""; position: absolute; left: 50%; bottom: -5px; margin-left: -5px; border: 5px solid transparent; border-bottom: 0; border-top-color: var(--ink); }
+.aio .aio-ping { position: absolute; inset: 0; border-radius: 50%; border: 3px solid var(--c); opacity: 0; pointer-events: none; animation: m-ping 1.8s ease-out infinite; }
+.aio .aio-chick { position: absolute; left: -38px; bottom: -6px; width: 40px; height: 40px; pointer-events: none; }
+.aio details.aio-ch[open] .aio-stop { animation: m-pop-in var(--dur-hero) var(--ease-spring) backwards; animation-delay: calc(var(--k, 0) * 60ms); }
+@media (max-width: 520px) { .aio .aio-map { --amp: 58px; --mw: 116px; } .aio .aio-lab { width: 112px; } }
+
+/* điểm XP bay lên */
+.aio-xpfly { position: fixed; z-index: 99; pointer-events: none; transform: translate(-50%, -50%); font: 800 1.35rem 'Bricolage Grotesque', sans-serif; color: #f59e0b; text-shadow: 0 2px 0 #fff, 0 0 8px rgb(255 255 255 / .8); animation: m-xp-float .9s ease-out forwards; }
+
+/* ngọn lửa chuỗi ngày */
+.aio .flame { position: relative; display: inline-block; vertical-align: -.2em; width: 1em; height: 1em; font-size: 1.1rem; }
+.aio .flame.m { font-size: 1.5rem; } .aio .flame.l { font-size: 2rem; }
+.aio .flame svg { width: 100%; height: 100%; overflow: visible; display: block; }
+.aio .flame .f-out, .aio .flame .f-in { transform-box: view-box; transform-origin: 50% 100%; }
+.aio .flame .f-out { animation: m-flicker .9s ease-in-out infinite; }
+.aio .flame .f-in { animation: m-flicker .9s ease-in-out -.45s infinite; }
+.aio .flame.off { filter: grayscale(1); opacity: .55; }
+.aio .flame.off .f-out, .aio .flame.off .f-in { animation: none; }
+.aio .flame .spark { position: absolute; left: 50%; bottom: 55%; width: 4px; height: 4px; margin-left: -2px; border-radius: 50%; background: #fbbf24; opacity: 0; animation: m-spark 1.6s ease-out infinite; animation-delay: calc(var(--s) * .5s); --dx: calc((var(--s) - 1) * 9px); }
+.aio .week .d.stamp i { animation: m-stamp .35s var(--ease-spring) both; }
+
+/* ăn mừng lên cấp */
+.lvup { position: fixed; inset: 0; z-index: 120; display: grid; place-items: center; background: rgb(30 25 15 / .6); animation: m-fade .25s ease-out; }
+.lvup-card { position: relative; width: min(320px, 88vw); padding: 24px 20px 20px; text-align: center; border-radius: 20px; background: #fffaf0; box-shadow: 0 8px 0 #e8c99a, 0 24px 50px rgb(0 0 0 / .3); overflow: hidden; }
+.lvup-card > * { position: relative; z-index: 1; }
+.lvup-card > .lvup-rays { position: absolute; z-index: 0; top: -60px; left: 50%; width: 360px; height: 360px; margin-left: -180px; border-radius: 50%;
+  background: repeating-conic-gradient(rgb(250 204 21 / .45) 0 12deg, transparent 12deg 30deg);
+  -webkit-mask-image: radial-gradient(circle, #000 25%, transparent 70%); mask-image: radial-gradient(circle, #000 25%, transparent 70%); animation: m-rays 20s linear infinite; }
+.lvup-card .ga { margin: 0 auto; }
+.lvup-title { margin: 6px 0 14px; font: 800 2rem 'Bricolage Grotesque', sans-serif; color: #c2410c; animation: m-pop-in .5s var(--ease-spring) .15s backwards; }
+
+@keyframes m-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes m-ping { from { transform: scale(1); opacity: .5; } to { transform: scale(1.6); opacity: 0; } }
+@keyframes m-comb { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(8deg); } 75% { transform: rotate(-8deg); } }
+@keyframes m-flap { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(calc(var(--fl) * 35deg)); } }
+@keyframes m-xp-float { 0% { opacity: 0; transform: translate(-50%, -50%) scale(.8); } 15% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, calc(-50% - 60px)) scale(1.25); } }
+@keyframes m-flicker { 0%, 100% { transform: scale(1, 1) skewX(0); } 30% { transform: scale(.92, 1.08) skewX(3deg); } 60% { transform: scale(1.05, .93) skewX(-3deg); } }
+@keyframes m-spark { 0% { opacity: 0; transform: translate(0, 0) scale(1); } 20% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--dx), -26px) scale(.3); } }
+@keyframes m-stamp { from { opacity: 0; transform: scale(1.6) rotate(-12deg); } to { opacity: 1; transform: scale(1) rotate(0); } }
+@keyframes m-fade { from { opacity: 0; } to { opacity: 1; } }
 
 /* giảm chuyển động */
-html[data-motion="reduce"] .aio *, html[data-motion="reduce"] .aio *::before, html[data-motion="reduce"] .aio *::after,
-html[data-motion="reduce"] .tim-float *, html[data-motion="reduce"] .tim-float *::before {
+html[data-motion="reduce"] .aio *, html[data-motion="reduce"] .lvup *, html[data-motion="reduce"] .aio-xpfly, html[data-motion="reduce"] .aio *::before, html[data-motion="reduce"] .aio *::after,
+html[data-motion="reduce"] .ga-float *, html[data-motion="reduce"] .ga-float *::before {
   animation: none !important; transition-duration: 0s !important; transition-delay: 0s !important; }
+
+/* pháo giấy phải nằm trên lớp phủ lên cấp */
+.lvup ~ .confetti { z-index: 130; }
+
+/* số đếm nằm trong ô .kpi: không nhận kiểu nhãn của .kpi span */
+.aio [data-count] { display: inline; font: inherit; color: inherit; text-transform: none; letter-spacing: inherit; margin: 0; padding: 0; }

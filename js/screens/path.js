@@ -1,6 +1,7 @@
 // Màn Lộ trình (hồ sơ CONFIG.aio): cấp → chương → bài, có "Tiếp theo", % chặng và dự báo số tuần.
 import * as store from '../store.js';
 import { esc } from '../util.js';
+import { mascot } from '../motion.js';
 import { loadPath, lessonMins, isDone, nextLessons, summary, DAILY_MINUTES, KINDS as KIND, lessonHref, setLevel } from '../path.js';
 
 export { lessonHref };
@@ -38,16 +39,41 @@ export default async function pathScreen(view, [sub, id]) {
       const ls = c.lessons, d = ls.filter(l => isDone(s, l)).length;
       return `<details class="card aio-ch" ${c.id === curCh || (!curCh && ci === 0) ? 'open' : ''}>
         <summary><span class="muted small">Chương ${ci + 1}/${P.path.chapters.length} · ${esc(c.note)}</span>
-          <span class="row" style="justify-content:space-between"><b>${esc(c.title)}</b><span class="badge ${d === ls.length ? 'done' : ''}">${d}/${ls.length}</span></span></summary>
-        <div class="aio-grid">${ls.map(l => {
-          const done = isDone(s, l), isNext = next && l.id === next.id;
-          return `<a class="aio-lesson ${done ? 'done' : ''} ${isNext ? 'next' : ''}" data-skill="${KIND[l.type][1]}" href="${lessonHref(l)}">
-            <span class="muted small">${KIND[l.type][0]}${done && s.path[l.id].acc != null ? ` · ${s.path[l.id].acc}%` : ''}</span>
-            <b>${esc(l.title)}</b>
-            <span class="aio-tag">${done ? '✓ Đã học' : isNext ? 'Tiếp theo' : `${lessonMins(l)} phút`}</span></a>`;
-        }).join('')}</div></details>`;
+          <span class="row" style="justify-content:space-between"><b>${esc(c.title)}</b><span class="badge ${d === ls.length ? 'done' : ''}">${d}/${ls.length}</span></span>
+          <span class="aio-dots">${ls.map(l => `<i class="${isDone(s, l) ? 'on' : ''}" data-skill="${KIND[l.type][1]}"></i>`).join('')}</span></summary>
+        ${mapHtml(s, ls, next)}</details>`;
     }).join('')}`;
   view.querySelectorAll('[data-lvl]').forEach(b => { b.onclick = () => { setLevel(b.dataset.lvl); pathScreen(view, []); }; });
+}
+
+// Con đường uốn lượn của một chương: nút tròn so le theo sóng sin, nối bằng đường cong nét đứt.
+// Tọa độ SVG là hệ viền ảo rộng 180 (biên độ 90); CSS co theo bề ngang (--amp, --mw) trên điện thoại.
+const ROW = 96, AMP = 90;
+function mapHtml(s, ls, next) {
+  const xs = ls.map((_, i) => Math.round(Math.sin(i * Math.PI / 2)));
+  const pt = i => [xs[i] * AMP, i * ROW + ROW / 2];
+  let d = '';
+  ls.forEach((_, i) => {
+    const [x, y] = pt(i);
+    if (!i) { d = `M${x} ${y}`; return; }
+    const [px, py] = pt(i - 1), my = (py + y) / 2;
+    d += `C${px} ${my} ${x} ${my} ${x} ${y}`;
+  });
+  const stops = ls.map((l, i) => {
+    const done = isDone(s, l), isNext = next && l.id === next.id, f = xs[i];
+    const side = f > 0 ? 'to-l' : 'to-r';
+    const sub = done ? `✓ Đã học${s.path[l.id].acc != null ? ` · ${s.path[l.id].acc}%` : ''}` : `${lessonMins(l)} phút`;
+    return `<a class="aio-stop ${done ? 'done' : ''} ${isNext ? 'next' : ''}" style="--f:${f};--k:${Math.min(i, 10)}" data-skill="${KIND[l.type][1]}" href="${lessonHref(l)}">
+      <span class="aio-pin ${side}">
+        ${isNext ? '<span class="aio-start">Bắt đầu</span><span class="aio-ping"></span>' : ''}
+        <span class="aio-node">${done ? '✓' : i + 1}</span>
+        ${isNext ? `<span class="aio-chick">${mascot(40)}</span>` : ''}
+        <span class="aio-lab"><b>${esc(l.title)}</b><small>${KIND[l.type][0]} · ${sub}</small></span>
+      </span></a>`;
+  }).join('');
+  const h = ls.length * ROW;
+  return `<div class="aio-map" style="height:${h}px">
+    <svg class="aio-road" viewBox="${-AMP} 0 ${AMP * 2} ${h}" preserveAspectRatio="none" aria-hidden="true"><path d="${d}" fill="none"/></svg>${stops}</div>`;
 }
 
 // Bài nhóm từ: chọn Nạp sâu ghi nhớ hoặc Nạp nhanh với Flashcard
