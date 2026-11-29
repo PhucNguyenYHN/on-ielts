@@ -89,18 +89,28 @@ body.aio[data-sec="test"] { --sec: var(--s-test); --sec-e: var(--e-test); --sec-
   body.aio main { grid-column: 2; max-width: 1180px; width: 100%; margin: 0; padding: 0 0 24px; }
   .aio-nav { display: flex; flex-direction: column; gap: 2px; position: sticky; top: 12px; height: calc(100vh - 24px); grid-row: 1 / span 2;
     background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow); padding: 14px 10px; overflow-y: auto; }
-  .aio-nav .brand2 { display: flex; align-items: center; gap: 8px; font: 800 1.15rem 'Bricolage Grotesque', sans-serif; color: var(--ink); text-decoration: none; padding: 4px 8px 14px; }
-  .aio-nav .brand2 img { width: 30px; height: 30px; border-radius: 8px; }
-  .aio-nav a.it { display: flex; align-items: center; gap: 10px; padding: 7px 8px; border-radius: 12px; color: var(--ink-2); text-decoration: none; font-size: .88rem; font-weight: 500; border: 1px solid transparent; }
-  .aio-nav a.it .ico { width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; background: var(--cs, #eee); color: var(--c, var(--ink)); flex: none; }
-  .aio-nav a.it .ico svg { width: 16px; height: 16px; }
-  .aio-nav a.it:hover { background: var(--card-2); }
-  .aio-nav a.it.on { background: var(--cs, var(--sec)); border-color: var(--ce, var(--sec-e)); box-shadow: 0 2px 0 var(--ce, var(--sec-e)); font-weight: 700; }
-  .aio-nav hr { border: 0; border-top: 1px dashed var(--line); margin: 8px 4px; }
-  .aio-nav .me { margin-top: auto; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 10px; font-size: .78rem; color: var(--muted); }
-  .aio-nav .me b { color: var(--ink); font-size: .9rem; }
-  .aio-nav .me .row { gap: 14px; margin-top: 6px; }
-  .aio-nav .sync { margin-top: 6px; display: inline-block; }
+}
+/* mục menu: dùng chung cho menu trái (máy tính) và ngăn kéo Menu (điện thoại) */
+.aio-nav .brand2 { display: flex; align-items: center; gap: 8px; font: 800 1.15rem 'Bricolage Grotesque', sans-serif; color: var(--ink); text-decoration: none; padding: 4px 8px 14px; }
+.aio-nav .brand2 img { width: 30px; height: 30px; border-radius: 8px; }
+.aio-nav a.it { display: flex; align-items: center; gap: 10px; padding: 7px 8px; border-radius: 12px; color: var(--ink-2); text-decoration: none; font-size: .88rem; font-weight: 500; border: 1px solid transparent; }
+.aio-nav a.it .ico { width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; background: var(--cs, #eee); color: var(--c, var(--ink)); flex: none; }
+.aio-nav a.it .ico svg { width: 16px; height: 16px; }
+.aio-nav a.it:hover { background: var(--card-2); }
+.aio-nav a.it.on { background: var(--cs, var(--sec)); border-color: var(--ce, var(--sec-e)); box-shadow: 0 2px 0 var(--ce, var(--sec-e)); font-weight: 700; }
+.aio-nav hr { border: 0; border-top: 1px dashed var(--line); margin: 8px 4px; }
+.aio-nav .me { margin-top: auto; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 10px; font-size: .78rem; color: var(--muted); }
+.aio-nav .me b { color: var(--ink); font-size: .9rem; }
+.aio-nav .me .row { gap: 14px; margin-top: 6px; }
+.aio-nav .sync { margin-top: 6px; display: inline-block; }
+@media (max-width: 899px) {
+  .aio .aio-scrim { position: fixed; inset: 0; background: rgb(30 25 15 / .35); z-index: 119; opacity: 0; pointer-events: none; transition: opacity .2s; }
+  .aio.nav-open .aio-scrim { opacity: 1; pointer-events: auto; }
+  .aio .aio-nav { display: flex; flex-direction: column; gap: 2px; position: fixed; top: 0; bottom: 0; left: 0; width: min(290px, 84vw); z-index: 120;
+    background: var(--card); border-right: 1px solid var(--line); box-shadow: 8px 0 30px rgb(0 0 0 / .15); padding: 16px 10px calc(16px + env(safe-area-inset-bottom)); overflow-y: auto;
+    transform: translateX(-105%); transition: transform .28s cubic-bezier(.34, 1.3, .64, 1); }
+  .aio.nav-open .aio-nav { transform: none; }
+  .aio.nav-open { overflow: hidden; }
 }
 
 /* Thanh tiêu đề trong bài: dải màu của mảng */

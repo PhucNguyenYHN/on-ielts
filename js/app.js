@@ -41,7 +41,9 @@ const routes = { home: CONFIG.aio ? home2 : home, path, type, deep, flash, gram,
 
 // Thanh tab dưới: biểu tượng + nhãn
 const TAB = { home: ['#/', 'home', 'Hôm nay'], vocab: ['#/vocab', 'cards', 'Từ vựng'], grammar: ['#/grammar', 'grammar', 'Ngữ pháp'], listen: ['#/listen', 'headphones', 'Nghe'], speak: ['#/speak', 'mic', 'Luyện nói'], path: ['#/path', 'target', 'Lộ trình'], video: ['#/video', 'video', 'Video'], settings: ['#/settings', 'gear', 'Cài đặt'] };
-const TABS = CONFIG.tabs.map(r => [r, ...TAB[r]]);
+// Hồ sơ AIO trên điện thoại: thanh dưới khớp menu máy tính (Trang chủ, Lộ trình, Từ vựng mới, Video) + nút Menu mở đủ danh sách
+const TABS = CONFIG.aio ? [['home', '#/', 'home', 'Trang chủ'], ['path', '#/path', 'target', 'Lộ trình'], ['vocab', '#/hub/words', 'cards', 'Từ vựng'], ['video', '#/video', 'video', 'Video'], ['menu', '#menu', 'menu', 'Menu']]
+  : CONFIG.tabs.map(r => [r, ...TAB[r]]);
 document.getElementById('tabs').innerHTML = TABS.map(([r, href, ic, label]) => `<a href="${href}" data-r="${r}">${icon(ic)}<span>${label}</span></a>`).join('');
 // Hồ sơ kiểu AIO: nạp giao diện riêng và menu trái (máy tính)
 const SEC_OF = { type: 'type', deep: 'vocab', flash: 'vocab', vocab: 'vocab', gram: 'grammar', trans: 'read', reader: 'read', video: 'video', speak: 'speak', xp: 'test', dict: 'dict', phon: 'speak', lvtest: 'test' };
@@ -50,10 +52,15 @@ const NAV = [['home', '#/', 'home', 'Trang chủ', 'path'], ['type', '#/hub/type
   ['speak', '#/speak', 'mic', 'Luyện nói', 'speak'], null, ['xp', '#/xp', 'trophy', 'Tiến độ & XP', 'test'], ['path', '#/path', 'route', 'Lộ trình học tập', 'path'], ['settings', '#/settings', 'gear', 'Cài đặt', 'path']];
 if (CONFIG.aio) {
   document.body.classList.add('aio');
-  document.head.insertAdjacentHTML('beforeend', '<link rel="stylesheet" href="aio.css?v=20261128b"><link rel="stylesheet" href="motion.css?v=20261129b"><link rel="stylesheet" href="css/dict.css?v=1"><link rel="stylesheet" href="css/reader.css?v=1"><link rel="stylesheet" href="css/phon.css?v=1">');
+  document.head.insertAdjacentHTML('beforeend', '<link rel="stylesheet" href="aio.css?v=20261129c"><link rel="stylesheet" href="motion.css?v=20261129c"><link rel="stylesheet" href="css/dict.css?v=1"><link rel="stylesheet" href="css/reader.css?v=1"><link rel="stylesheet" href="css/phon.css?v=1">');
   document.body.insertAdjacentHTML('afterbegin', `<aside class="aio-nav"><a class="brand2" href="#/"><img src="icons/icon-180.png?v=1" alt="">Hi-English</a>
     ${NAV.map(n => n ? `<a class="it" data-n="${n[0]}" data-skill="${n[4]}" href="${n[1]}"><span class="ico">${icon(n[2], 16)}</span>${n[3]}</a>` : '<hr>').join('')}
-    <div class="me" data-me></div></aside>`);
+    <div class="me" data-me></div></aside><div class="aio-scrim" data-scrim></div>`);
+  document.querySelector('.brand').firstChild.nextSibling.textContent = 'Hi-English';
+  const navToggle = on => document.body.classList.toggle('nav-open', on);
+  document.querySelector('.tabs a[data-r="menu"]').addEventListener('click', e => { e.preventDefault(); navToggle(!document.body.classList.contains('nav-open')); });
+  document.querySelector('[data-scrim]').addEventListener('click', () => navToggle(false));
+  document.querySelector('.aio-nav').addEventListener('click', e => { if (e.target.closest('a')) navToggle(false); });
 }
 const navOf = (name, args) => name === 'hub' ? ({ type: 'type', words: 'vocab', grammar: 'grammar', read: 'read' })[args[0]]
   : ({ type: 'type', deep: 'vocab', flash: 'vocab', vocab: 'vocab', gram: 'grammar', trans: 'read', reader: 'read', video: 'video', speak: 'speak', book: 'speak', xp: 'xp', dict: 'dict', phon: 'phon', lvtest: 'path', path: 'path', settings: 'settings', mic: 'settings' })[name] || 'home';
@@ -78,7 +85,9 @@ async function render() {
   stopTTS();
   const my = ++token;
   const tabOf = { type: 'path', deep: 'path', flash: 'path', gram: 'path', trans: 'path', hub: 'path', video: 'home', xp: 'home', placement: 'home', mic: 'settings', writing: 'home', exam: 'home', book: CONFIG.tabs.includes('speak') ? 'speak' : 'home', grammar: CONFIG.tabs.includes('grammar') ? 'grammar' : 'home' };
-  document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('on', a.dataset.r === (tabOf[current] || current)));
+  const tabNow = CONFIG.aio ? (t => ['home', 'path', 'vocab', 'video'].includes(t) ? t : 'menu')(navOf(current, args) === 'xp' ? 'menu' : navOf(current, args)) : (tabOf[current] || current);
+  document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('on', a.dataset.r === tabNow));
+  document.body.classList.remove('nav-open');
   if (CONFIG.aio) aioChrome(current, args);
   // Mỗi màn dựng vào một khung riêng, xong mới gắn vào trang, để màn cũ tải chậm không đè màn mới
   const view = document.createElement('div');

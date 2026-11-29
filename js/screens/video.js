@@ -19,9 +19,16 @@ export default async function video(view, [vid, mode = 'dictation']) {
 }
 
 async function list(view) {
-  const vs = store.get().videos || [];
+  // Bỏ video trùng (có thể sinh ra khi đồng bộ giữa các máy): giữ bản có tiến độ nhiều nhất
+  const seen = new Map();
+  for (const v of store.get().videos || []) { const o = seen.get(v.vid); if (!o || (v.done || 0) > (o.done || 0)) seen.set(v.vid, { ...o, ...v }); }
+  const vs = [...seen.values()];
+  if (vs.length !== (store.get().videos || []).length) store.update(s => { s.videos = vs; });
   const lib = await loadContent('videos').catch(() => ({ groups: [] }));
   const mine = new Set(vs.map(v => v.vid));
+  // Gợi ý: không lặp lại video đã nằm trong "Video của tôi", bỏ video trùng giữa các nhóm
+  const shown = new Set(mine);
+  const groups = (lib.groups || []).map(g => ({ ...g, items: g.items.filter(v => !shown.has(v.vid) && shown.add(v.vid)) })).filter(g => g.items.length);
   view.innerHTML = `<div class="aio-hub-head"><p class="eyebrow">Video luyện tập</p><h1>Video.</h1>
       <p>Dán link YouTube có phụ đề tiếng Anh. Mỗi video học được 4 cách: chép chính tả, nhại giọng, quiz hiểu nội dung, xem phụ đề song ngữ.</p>
       <div class="row" style="margin-top:12px"><input class="aio-in" data-url placeholder="Dán link YouTube, ví dụ https://www.youtube.com/watch?v=…" style="flex:1;min-width:240px">
@@ -29,13 +36,13 @@ async function list(view) {
     ${vs.length ? `<div class="aio-vids">${vs.map(v => `<a class="aio-vid" href="#/video/${v.vid}/dictation"><img src="https://i.ytimg.com/vi/${v.vid}/mqdefault.jpg" alt="" loading="lazy">
       <div>${esc(v.title || v.vid)}<br><span class="muted small">${v.done ? `${v.done}/${v.n || '?'} câu đã chép` : 'Chưa học'}</span></div></a>`).join('')}</div>`
       : '<div class="card"><p class="muted">Chưa có video nào. Chọn một video gợi ý bên dưới, hoặc dán link video hội thoại ngắn 2–5 phút có phụ đề tiếng Anh do người làm.</p></div>'}
-    ${(lib.groups || []).map(g => `<h2 class="aio-vhead">${esc(g.title)} <span class="badge">${esc(g.level || '')}</span></h2>
+    ${groups.map(g => `<h2 class="aio-vhead">${esc(g.title)} <span class="badge">${esc(g.level || '')}</span></h2>
       <div class="aio-vids">${g.items.map(v => `<a class="aio-vid" href="#/video/${v.vid}/dictation" data-pick="${v.vid}"><img src="https://i.ytimg.com/vi/${v.vid}/mqdefault.jpg" alt="" loading="lazy">
-        <div>${esc(v.title)}<br><span class="muted small">${esc(v.ch || '')}${v.min ? ` · ${v.min} phút` : ''}${v.cc ? ' · có phụ đề chuẩn' : ''}${mine.has(v.vid) ? ' · đã thêm' : ''}</span>${v.note ? `<br><span class="muted small" style="font-weight:400">${esc(v.note)}</span>` : ''}</div></a>`).join('')}</div>`).join('')}`;
-  const libBy = Object.fromEntries((lib.groups || []).flatMap(g => g.items).map(v => [v.vid, v]));
+        <div>${esc(v.title)}<br><span class="muted small">${esc(v.ch || '')}${v.min ? ` · ${v.min} phút` : ''}${v.cc ? ' · có phụ đề chuẩn' : ''}</span>${v.note ? `<br><span class="muted small" style="font-weight:400">${esc(v.note)}</span>` : ''}</div></a>`).join('')}</div>`).join('')}`;
+  const libBy = Object.fromEntries(groups.flatMap(g => g.items).map(v => [v.vid, v]));
   view.querySelectorAll('[data-pick]').forEach(a => a.addEventListener('click', () => {
     const v = libBy[a.dataset.pick];
-    if (!mine.has(v.vid)) store.update(s => { s.videos = [{ vid: v.vid, title: v.title, ts: Date.now() }, ...(s.videos || [])]; });
+    store.update(s => { if (!(s.videos || []).some(x => x.vid === v.vid)) s.videos = [{ vid: v.vid, title: v.title, ts: Date.now() }, ...(s.videos || [])]; });
   }));
   const add = async () => {
     const id = vidOf(view.querySelector('[data-url]').value.trim());
